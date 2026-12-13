@@ -1,6 +1,6 @@
 # Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data
 
-**Execution bundle for an independent computing agent. Read AGENT_INSTRUCTIONS.md first.**
+**Standalone benchmark instructions. See [RUN_INSTRUCTIONS.md](RUN_INSTRUCTIONS.md). For the integrated project use the [project README](../../../README.md).**
 
 Extract the outer ZIP completely. Keep the two US ZIP archives inside data/raw compressed. In this directory, run the following once using Python 3.12.
 
@@ -25,7 +25,3 @@ If dependencies are already installed in a trusted Python environment with Node 
 ## Recovery
 
 Rerun the original command in the same folder after interruption. Leave RESULTS in place. The benchmark reconstructs each fold's training inputs and skips saved model checkpoints. Partial models are retrained. Signatures prevent silently mixing different code, inputs or major software changes. To change code or dependencies, start in a fresh extraction and record the change. If an external process forcibly ended the job, use `python run_all.py --pack-partial` after the job has stopped to archive its available evidence. Avoid concurrent runs in the same directory.
-
-## For the project team
-
-أرسل الحزمة كاملة إلى وكيل قادر على تشغيل Python. اطلب منه اتباع AGENT_INSTRUCTIONS.md. بعد انتهاء العمل أعد ملف Falls-RESULTS.zip إلى المحادثة. إذا تعذّر الإكمال أعد Falls-PARTIAL.zip فقط مع سبب التوقف. لا حاجة إلى إرسال ملفات البيانات مرة ثانية.
