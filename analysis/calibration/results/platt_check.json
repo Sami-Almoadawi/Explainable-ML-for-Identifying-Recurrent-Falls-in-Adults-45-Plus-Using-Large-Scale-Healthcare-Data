@@ -1,0 +1,8 @@
+{
+  "model": "weighted_XGB",
+  "intercept": -1.983579779100563,
+  "slope": 1.0543235574358627,
+  "raw_equivalent_cut": 0.6368667001096758,
+  "max_difference": 1.5591828939065522e-09,
+  "thresholds_verified": true
+}

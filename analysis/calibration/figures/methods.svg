@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="595.44pt" height="841.68pt" viewBox="0 0 595.44 841.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:39:55.282315</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.68 
+L 595.44 841.68 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 0 23.56704 
+L 595.44 23.56704 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 41.6808 786.9708 
+L 553.7592 786.9708 
+L 553.7592 786.12912 
+L 41.6808 786.12912 
+z
+" style="fill: #c4d7dc"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="52.289314" transform="rotate(-0 41.6808 52.289314)">BRFSS    /    RECURRENT FALLS      +      PHASE 01</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #516c7d" x="553.7592" y="52.289314" transform="rotate(-0 553.7592 52.289314)">METHODS</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #12304b" x="41.08536" y="96.839835" transform="rotate(-0 41.08536 96.839835)">How to interpret and reproduce the analysis</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #516c7d" x="41.6808" y="806.750235" transform="rotate(-0 41.6808 806.750235)">HEALTHCARE DATA ANALYTICS     /     2020 DEVELOPMENT     •     2023 EVALUATION</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00776e" x="553.7592" y="807.35811" transform="rotate(-0 553.7592 807.35811)">08   /   08</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="143.786925" transform="rotate(-0 41.6808 143.786925)">01    Cohort and training</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 171.270131)">The BRFSS 2020 and 2023 public-use releases contributed 260,037 and 288,978 eligible responses. The</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 181.796075)">2020 cohort contained 36,102 recurrent cases. Seventeen inputs were retained. Five stratified folds</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 192.322019)">produced out-of-fold scores. Preprocessing and resampling used training rows only. Each of the 36</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 202.847962)">configurations was also refitted on all 2020 data.</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="272.563965" transform="rotate(-0 41.6808 272.563965)">02    Calibration and selection</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 300.047171)">Platt scaling fits an unpenalized logistic model to clipped log odds. Isotonic regression fits a</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 310.573115)">nondecreasing function. Both use survey weights. Each calibration fold excludes its own labels when</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 321.099059)">fitting the mapping. Base learners across folds share training observations. Development statistics</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 331.625002)">guide selection and are not nested estimates of generalization.</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="400.499325" transform="rotate(-0 41.6808 400.499325)">03    Frozen policies</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 427.982531)">All final calibrators use pooled 2020 out-of-fold scores. The three learned cutoffs maximize F1,</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 438.508475)">maximize sensitivity plus specificity minus one, or take the highest cutoff reaching 80% recall.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 449.034419)">Ties favor the higher cutoff. A fourth rule fixes the threshold at 0.20. All use inclusive</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 459.560362)">comparisons. ECE10 uses ten equal-width bins. AP denotes average precision.</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="528.434685" transform="rotate(-0 41.6808 528.434685)">04    Uncertainty and limitations</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 555.917891)">Paired influence contributions are centered within BRFSS strata. Respondents approximate sampling</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 566.443835)">units. Out-of-domain observations contribute zero and singletons use a conservative proxy.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 576.969779)">Intervals condition on fitted rules and omit training and selection variability. Multiplicity is</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 587.495722)">controlled within families. All claims remain exploratory.</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="656.370045" transform="rotate(-0 41.6808 656.370045)">05    Reproducibility</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 683.853251)">The companion archive contains code, source identifiers, the locked policy and aggregate results.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 694.379195)">Run python verify.py to check the tables and python run.py to retrain. Individual scores stay</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 704.905139)">local. This analysis uses the US survey waves only. The small Brazilian sample does not validate</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 715.431083)">the full models.</text>
+  </g>
+ </g>
+</svg>

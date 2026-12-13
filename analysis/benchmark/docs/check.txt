@@ -1,0 +1,47 @@
+All 17 CSV comparisons and 36 figure presence checks passed.
+Manifest only BDSinfo.xlsx
+Manifest only LLCP2020ASC.zip
+Manifest only LLCP2023ASC.zip
+Hashes OK
+all checks passed 125 fold  cut
+0     0.1    16
+      0.2     7
+1     0.1    16
+      0.2     5
+2     0.1    16
+      0.2     4
+3     0.1    17
+      0.2     3
+4     0.1    16
+      0.2     5
+5     0.1    16
+      0.2     4
+dtype: int64
+          arm model
+769  weighted    LR
+773  weighted  CART
+793       ROS    LR
+797       ROS  CART
+817       RUS    LR
+821       RUS  CART
+841   SMOTENC    LR
+auc ['ROS', 'LGBM', np.float64(0.7855945164327263)]
+ap ['raw', 'XGB', np.float64(0.4114641951736811)]
+brier ['raw', 'XGB', np.float64(0.0936810178881316)]
+F1 ['survey', 'LR', np.float64(0.4405965916290119)]
+MCC ['survey', 'LR', np.float64(0.3483251936503713)]
+ECE10 ['survey', 'LGBM', np.float64(0.0060322881784898)]
+arm       model
+weighted  XGB      0.389580
+ROS       LGBM     0.388889
+raw       XGB      0.388578
+weighted  LGBM     0.388136
+Name: (ap, mean), dtype: float64
+     arm    auc     ap  brier  recall  precision  specificity     F1    MCC
+  survey 0.7833 0.4047 0.0938  0.5692     0.3589       0.8496 0.4402 0.3479
+     raw 0.7854 0.4115 0.0937  0.5958     0.3466       0.8338 0.4383 0.3467
+weighted 0.7855 0.4105 0.2016  0.9951     0.1332       0.0415 0.2349 0.0652
+     ROS 0.7853 0.4107 0.2017  0.9943     0.1330       0.0408 0.2346 0.0629
+     RUS 0.7850 0.4064 0.2022  0.9948     0.1330       0.0406 0.2346 0.0636
+ SMOTENC 0.7691 0.3835 0.1585  0.9613     0.1413       0.1359 0.2464 0.0990
+PASS | archived results and code checked. No models trained.

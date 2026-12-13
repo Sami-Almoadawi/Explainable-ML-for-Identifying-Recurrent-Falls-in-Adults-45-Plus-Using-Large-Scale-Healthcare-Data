@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="595.44pt" height="841.68pt" viewBox="0 0 595.44 841.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:48:31.210375</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.68 
+L 595.44 841.68 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 0 23.56704 
+L 595.44 23.56704 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 41.6808 786.9708 
+L 553.7592 786.9708 
+L 553.7592 786.12912 
+L 41.6808 786.12912 
+z
+" style="fill: #c4d7dc"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 41.6808 569.81736 
+L 553.7592 569.81736 
+L 553.7592 545.40864 
+L 41.6808 545.40864 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 41.6808 594.22608 
+L 553.7592 594.22608 
+L 553.7592 569.81736 
+L 41.6808 569.81736 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 41.6808 618.6348 
+L 553.7592 618.6348 
+L 553.7592 594.22608 
+L 41.6808 594.22608 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 41.6808 643.04352 
+L 553.7592 643.04352 
+L 553.7592 618.6348 
+L 41.6808 618.6348 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 41.6808 667.45224 
+L 553.7592 667.45224 
+L 553.7592 643.04352 
+L 41.6808 643.04352 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 41.6808 691.86096 
+L 553.7592 691.86096 
+L 553.7592 667.45224 
+L 41.6808 667.45224 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 41.6808 716.26968 
+L 553.7592 716.26968 
+L 553.7592 691.86096 
+L 41.6808 691.86096 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_11">
+    <path d="M 86.3388 375.38928 
+L 272.11608 375.38928 
+L 272.11608 249.13728 
+L 86.3388 249.13728 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pbcfca8401c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQMAAACwCAYAAAAL+AukAAACP0lEQVR4nO3WsU1DUQAEwTUF0xMxEgERhRBSgRNEBXZyPbwvMVPBRau7vX5+POJfe3/7Oj2BC3g5PQC4BjEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2BuP7/3x+kRnPX9dz89gQvwDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAqnoC1w4Mk4jBjN0AAAAASUVORK5CYII=" id="image3a65fd7f38" transform="scale(1 -1) translate(0 -126.72)" x="86.3388" y="-248.66928" width="186.48" height="126.72"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="132.78312" y="387.46803" transform="rotate(-0 132.78312 387.46803)">No depression</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.67176" y="387.46803" transform="rotate(-0 225.67176 387.46803)">Depression</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="80.3388" y="283.739655" transform="rotate(-0 80.3388 283.739655)">No difficulty</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="80.3388" y="346.865655" transform="rotate(-0 80.3388 346.865655)">Difficulty</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="132.78312" y="283.459655" transform="rotate(-0 132.78312 283.459655)">6.2%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="225.67176" y="283.459655" transform="rotate(-0 225.67176 283.459655)">17.2%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="132.78312" y="346.585655" transform="rotate(-0 132.78312 346.585655)">26.8%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="225.67176" y="346.585655" transform="rotate(-0 225.67176 346.585655)">47.1%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="179.22744" y="239.13728" transform="rotate(-0 179.22744 239.13728)">2020   /   Walking difficulty</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 357.85944 375.38928 
+L 543.63672 375.38928 
+L 543.63672 249.13728 
+L 357.85944 249.13728 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pd2cf0447f2)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQMAAACwCAYAAAAL+AukAAACPklEQVR4nO3WsU1DUQAEwTUl0w0FkINEKYRU4ARRgZ1cD+9LzFRw0epur18fj/jX3t8+T0/gAl5ODwCuQQyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEAJjbz+/9cXoEZ33/3U9P4AI8A6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyASgyAEQOgEgNgxACoxAAYMQAqMQBGDIBKDIARA6ASA2DEAKjEABgxACoxAEYMgEoMgBEDoBIDYMQAqMQAGDEAKjEARgyAqp7LMwyGO6Qo8gAAAABJRU5ErkJggg==" id="image4a0528834e" transform="scale(1 -1) translate(0 -126.72)" x="357.85944" y="-248.66928" width="186.48" height="126.72"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_3">
+     <g id="line2d_5"/>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="404.30376" y="387.46803" transform="rotate(-0 404.30376 387.46803)">No depression</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_6"/>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="497.1924" y="387.46803" transform="rotate(-0 497.1924 387.46803)">Depression</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_3">
+     <g id="line2d_7"/>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="351.85944" y="283.739655" transform="rotate(-0 351.85944 283.739655)">No difficulty</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8"/>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="351.85944" y="346.865655" transform="rotate(-0 351.85944 346.865655)">Difficulty</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="404.30376" y="283.459655" transform="rotate(-0 404.30376 283.459655)">6.2%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="497.1924" y="283.459655" transform="rotate(-0 497.1924 283.459655)">17.3%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="404.30376" y="346.585655" transform="rotate(-0 404.30376 346.585655)">26.3%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="497.1924" y="346.585655" transform="rotate(-0 497.1924 346.585655)">48.6%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #12304b" x="450.74808" y="239.13728" transform="rotate(-0 450.74808 239.13728)">2023   /   Walking difficulty</text>
+   </g>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="52.289314" transform="rotate(-0 41.6808 52.289314)">BRFSS    /    RECURRENT FALLS      +      FEATURE STUDY</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #516c7d" x="553.7592" y="52.289314" transform="rotate(-0 553.7592 52.289314)">JOINT PATTERNS</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #12304b" x="41.08536" y="96.839835" transform="rotate(-0 41.08536 96.839835)">When walking difficulty and depression overlap</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #516c7d" x="41.6808" y="806.750235" transform="rotate(-0 41.6808 806.750235)">HEALTHCARE DATA ANALYTICS     /     2020 DEVELOPMENT     •     2023 EVALUATION</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00776e" x="553.7592" y="807.35811" transform="rotate(-0 553.7592 807.35811)">01   /   06</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 136.375478)">Among adults aged 45 years and older, the co-occurrence of serious walking difficulty and a</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 147.57329)">history of diagnosed depression identified a group with much higher reported recurrence in two</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 158.771103)">survey years. Each cell shows the age- and sex-standardized prevalence of two or more falls in</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 169.968915)">the past year.</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="442.583325" transform="rotate(-0 41.6808 442.583325)">How much higher than an additive pattern?</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 472.205797)">In 2023, the reference prevalence was 6.2%. Adding the separate excesses for walking difficulty</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 483.40361)">and depression gives 37.3%. The observed joint prevalence was 48.6%, a difference of 11.2</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 494.601422)">percentage points. The corresponding gap in 2020 was 9.3 points.</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="47.03976" y="558.625769" transform="rotate(-0 47.03976 558.625769)">Walking paired with</text>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="310.22424" y="558.560144" transform="rotate(-0 310.22424 558.560144)">2023 gap</text>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="459.08424" y="558.625769" transform="rotate(-0 459.08424 558.625769)">95% interval</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="548.40024" y="558.625769" transform="rotate(-0 548.40024 558.625769)">Holm p</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="583.034489" transform="rotate(-0 47.03976 583.034489)">Depression</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="310.22424" y="583.034489" transform="rotate(-0 310.22424 583.034489)">+11.2 pp</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="459.08424" y="583.034489" transform="rotate(-0 459.08424 583.034489)">9.0 to 13.4 pp</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="583.034489" transform="rotate(-0 548.40024 583.034489)">&lt;.001</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="607.443209" transform="rotate(-0 47.03976 607.443209)">Cognition</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="310.22424" y="607.443209" transform="rotate(-0 310.22424 607.443209)">+8.9 pp</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="459.08424" y="607.443209" transform="rotate(-0 459.08424 607.443209)">6.3 to 11.5 pp</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="607.443209" transform="rotate(-0 548.40024 607.443209)">&lt;.001</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="631.851929" transform="rotate(-0 47.03976 631.851929)">Kidney</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="310.22424" y="631.851929" transform="rotate(-0 310.22424 631.851929)">+4.8 pp</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="459.08424" y="631.851929" transform="rotate(-0 459.08424 631.851929)">1.4 to 8.2 pp</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="631.851929" transform="rotate(-0 548.40024 631.851929)">0.024</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="656.260649" transform="rotate(-0 47.03976 656.260649)">Arthritis</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="310.22424" y="656.260649" transform="rotate(-0 310.22424 656.260649)">+2.3 pp</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="459.08424" y="656.260649" transform="rotate(-0 459.08424 656.260649)">0.3 to 4.3 pp</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="656.260649" transform="rotate(-0 548.40024 656.260649)">0.065</text>
+  </g>
+  <g id="text_47">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="680.669369" transform="rotate(-0 47.03976 680.669369)">COPD</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="310.22424" y="680.669369" transform="rotate(-0 310.22424 680.669369)">+2.8 pp</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="459.08424" y="680.669369" transform="rotate(-0 459.08424 680.669369)">0.1 to 5.5 pp</text>
+  </g>
+  <g id="text_50">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="680.669369" transform="rotate(-0 548.40024 680.669369)">0.086</text>
+  </g>
+  <g id="text_51">
+   <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="705.078089" transform="rotate(-0 47.03976 705.078089)">Diabetes</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="310.22424" y="705.078089" transform="rotate(-0 310.22424 705.078089)">+2.1 pp</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="459.08424" y="705.078089" transform="rotate(-0 459.08424 705.078089)">-0.1 to 4.3 pp</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="705.078089" transform="rotate(-0 548.40024 705.078089)">0.086</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 745.833634)">Six exploratory contrasts. The depression item asks about a diagnosis, not medication use. Cross-</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 755.911665)">sectional differences cannot establish the timing or causes of falls.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbcfca8401c">
+   <rect x="86.3388" y="249.13728" width="185.77728" height="126.252"/>
+  </clipPath>
+  <clipPath id="pd2cf0447f2">
+   <rect x="357.85944" y="249.13728" width="185.77728" height="126.252"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+code/data/raw/*
+!code/data/raw/.gitkeep
+code/RESULTS/
+code/Falls-*.zip
+code/outputs/
+runs/
+!code/data/raw/NOTICE.md

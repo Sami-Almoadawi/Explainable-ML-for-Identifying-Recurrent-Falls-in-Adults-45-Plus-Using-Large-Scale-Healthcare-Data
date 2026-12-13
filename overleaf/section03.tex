@@ -1,0 +1,18 @@
+\clearpage
+\section*{3   Data sources and processing}
+\subsection*{3.1   Why these releases?}
+BRFSS 2020 and 2023 include the same past-year count item, FALL12MN, with compatible core predictors [1, 2]. They provide a three-year separation without linking individuals. The archived 2022 codebook lacks that count field. We fixed the releases for comparability and reproducibility. We make no claim that later files are unavailable. A later compatible wave would be valuable for confirmation.\par
+\captionof{table}{Cohort accounting for the two survey waves.}
+{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.4434\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textbf{Stage} & \textbf{2020} & \textbf{2023}\\[1.6pt]
+Original responses & 401,958 & 433,323\\[1.6pt]
+\rowcolor{black!3}Blank count or survey skip & 137,808 & 140,827\\[1.6pt]
+Unknown count & 3,024 & 2,560\\[1.6pt]
+\rowcolor{black!3}Refused count & 448 & 449\\[1.6pt]
+Valid count, age below 45 & 641 & 509\\[1.6pt]
+\rowcolor{black!3}Eligible responses & 260,037 & 288,978\\[1.6pt]
+Recurrent cases within eligible responses & 36,102 & 40,709\\[1.6pt]
+\bottomrule\end{tabular}\par}\smallskip
+We verified the input digests and read fixed-width records using year-specific field positions. Code 88 means no falls. Counts of 1 through 76 are valid. Blank responses include survey routing. Treating all blanks as either noncases or item refusals would distort the sample. We excluded injury fields from the predictors because they depend on fall history.\par
+\par\smallskip\noindent\includegraphics[width=.98\linewidth]{figures/cohort.pdf}\par\captionof{figure}{Response counts and the five highest missing-input fractions in the 2023 analytic sample. BMI denotes body mass index. Physical and Mental count days of poor health.}\smallskip
+There were 549,015 eligible responses and 76,811 recurrent cases across years. These totals count survey records. There is no verified cross-wave identity link. The weighted share reporting recurrence was 12.42\% in 2020 and 12.89\% in 2023, compared with unweighted shares of 13.88\% and 14.09\%.\par

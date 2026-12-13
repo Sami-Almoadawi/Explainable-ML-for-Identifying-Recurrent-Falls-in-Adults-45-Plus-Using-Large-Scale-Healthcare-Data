@@ -1,0 +1,16 @@
+CDC. Behavioral Risk Factor Surveillance System. 2020 survey data, codebook and documentation. https://www.cdc.gov/brfss/annual_data/annual_2020.html
+CDC. Behavioral Risk Factor Surveillance System. 2023 survey data, codebook and documentation. https://www.cdc.gov/brfss/annual_data/annual_2023.html
+World Health Organization. Falls. Definition and background. https://www.who.int/news-room/fact-sheets/detail/falls
+Amiri A, Dong X, Frith K. Risk of Falls in adults 45-64 years old in the United States. Public Health Nursing. 2022, 39, 1235-1245. https://doi.org/10.1111/phn.13116
+Kakara R, Bergen G, Burns E, Stevens M. Nonfatal and fatal falls among adults aged 65 years or older, United States, 2020-2021. MMWR. 2023, 72, 938-943. https://doi.org/10.15585/mmwr.mm7235a1
+Ankomah PO, Obeng-Gyasi I, Nyanteh SO, et al. Prevalence and risk factors of falls among older adults in the United States: a cross-sectional study. BMC Geriatrics. 2026, 26, 1394. https://doi.org/10.1186/s12877-026-08091-5
+Reyes-Ortiz CA, Payan-Villamizar CM, Campo-Arias A, et al. Adverse childhood experiences are associated with falling among middle-aged and older adults, US 2023 BRFSS data. The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences. 2026, 81, glaf292. https://doi.org/10.1093/gerona/glaf292
+Santos DA, Duarte M. Human Balance Evaluation Database, version 1.0.0. PhysioNet. 2016. https://doi.org/10.13026/C2WW2W
+Pennone J, Aguero NF, Martini DM, et al. Fall prediction in a quiet standing balance test via machine learning: Is it possible? PLOS ONE. 2024, 19, e0296355. https://doi.org/10.1371/journal.pone.0296355
+van den Goorbergh R, van Smeden M, Timmerman D, Van Calster B. The harm of class imbalance corrections for risk prediction models: illustration and simulation using logistic regression. JAMIA. 2022, 29, 1525-1534. https://doi.org/10.1093/jamia/ocac093
+Gao Y, Xu D, Li X, et al. Machine Learning and Deep Learning Models for Predicting Future Falls in Community-Dwelling Older Adults: Systematic Review and Meta-Analysis of Longitudinal Evidence. Journal of Medical Internet Research. 2026, 28, e84844. https://doi.org/10.2196/84844
+Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024, 385, e078378. https://doi.org/10.1136/bmj-2023-078378
+Moons KGM, Damen JAA, Kaul T, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. BMJ. 2025, 388, e082505. https://doi.org/10.1136/bmj-2024-082505
+Lundberg SM, Erion G, Chen H, et al. From local explanations to global understanding with explainable AI for trees. Nature Machine Intelligence. 2020, 2, 56-67. https://doi.org/10.1038/s42256-019-0138-9
+Riley RD, Snell KIE, Archer L, et al. Evaluation of clinical prediction models (part 3): calculating the sample size required for an external validation study. BMJ. 2024, 384, e074821. https://doi.org/10.1136/bmj-2023-074821
+Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age and Ageing. 2022, 51, afac205. https://doi.org/10.1093/ageing/afac205

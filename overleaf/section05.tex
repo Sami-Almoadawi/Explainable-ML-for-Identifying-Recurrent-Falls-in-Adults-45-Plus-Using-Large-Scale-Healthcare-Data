@@ -1,0 +1,10 @@
+\clearpage
+\section*{5   Models and class imbalance}
+We compared logistic regression (LR), a classification tree (CART), random forest (RF), Gaussian naive Bayes (GNB), XGBoost and LightGBM. Our reference XGBoost used 160 boosting rounds, depth four, learning rate 0.05 and row and feature fractions of 0.90. Full settings, including seed 42 and fold-specific seeds, are in the source. This was a fixed comparison, not an exhaustive search.\par
+\subsection*{5.1   Training records and training weights}
+Three strategies retain all rows. The unweighted model gives each record one vote. Survey weights represent the BRFSS sampling design. Inverse-frequency class weights assign equal total weight to the two outcome classes. Survey weighting and class weighting answer different questions and were tested separately.\par
+Random oversampling (ROS) duplicates cases. Random undersampling (RUS) removes comparison rows. Synthetic Minority Oversampling Technique for Nominal and Continuous variables (SMOTENC) uses five neighbors and 13 categorical fields. Synthetic rows may contain fractional day counts. We use them only for training and assign no population interpretation to them.\par
+\par\smallskip\noindent\includegraphics[width=.98\linewidth]{figures/balance.pdf}\par\captionof{figure}{Recurrent share by number of records and effective training weight in full-development fits. The 2023 sample retained the observed distribution for every comparison.}\smallskip
+The original training set contained 223,935 comparison records and 36,102 cases. ROS and SMOTENC increased the case count to 223,935. RUS retained 36,102 records per class. This design separates the effect of changing record counts from changing each record's contribution to the objective.\par
+\subsection*{5.2   Counting experiments}
+Six algorithms times six strategies yielded 36 configurations. Five folds yielded 180 fits, with 36 additional refits. Four cutoffs applied to each fit produced 864 evaluation rows. The subsequent clean-environment reproduction and calibration reruns reuse these specifications. They are not additional independent study samples.\par

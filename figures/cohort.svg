@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="726.95952pt" height="204.95952pt" viewBox="0 0 726.95952 204.95952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T15:13:22.904423</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 204.95952 
+L 726.95952 204.95952 
+L 726.95952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 74.889375 198.47952 
+L 368.474291 198.47952 
+L 368.474291 25.598125 
+L 74.889375 25.598125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.889375 33.45637 
+L 278.124082 33.45637 
+L 278.124082 58.549926 
+L 74.889375 58.549926 
+z
+" clip-path="url(#p2c252a99e0)" style="fill: #abc9d9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 74.889375 77.480153 
+L 206.36715 77.480153 
+L 206.36715 102.573709 
+L 74.889375 102.573709 
+z
+" clip-path="url(#p2c252a99e0)" style="fill: #117a69"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 74.889375 121.503936 
+L 293.982596 121.503936 
+L 293.982596 146.597492 
+L 74.889375 146.597492 
+z
+" clip-path="url(#p2c252a99e0)" style="fill: #abc9d9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 74.889375 165.527719 
+L 221.000061 165.527719 
+L 221.000061 190.621275 
+L 74.889375 190.621275 
+z
+" clip-path="url(#p2c252a99e0)" style="fill: #117a69"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="71.389375" y="49.802367" transform="rotate(-0 71.389375 49.802367)">All 2020</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="71.389375" y="93.82615" transform="rotate(-0 71.389375 93.82615)">Eligible 2020</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="71.389375" y="137.849933" transform="rotate(-0 71.389375 137.849933)">All 2023</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="71.389375" y="181.873715" transform="rotate(-0 71.389375 181.873715)">Eligible 2023</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="282.124082" y="48.486586" transform="rotate(-0 282.124082 48.486586)">401,958</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="210.36715" y="92.510369" transform="rotate(-0 210.36715 92.510369)">260,037</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="297.982596" y="136.534151" transform="rotate(-0 297.982596 136.534151)">433,323</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="225.000061" y="180.557934" transform="rotate(-0 225.000061 180.557934)">288,978</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #153849" x="221.681833" y="15.598125" transform="rotate(-0 221.681833 15.598125)">Survey responses before and after selection</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 426.894604 198.47952 
+L 720.47952 198.47952 
+L 720.47952 25.598125 
+L 426.894604 25.598125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 426.894604 33.45637 
+L 645.987825 33.45637 
+L 645.987825 53.058995 
+L 426.894604 53.058995 
+z
+" clip-path="url(#pfa3c98f4a6)" style="fill: #193e59"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 426.894604 67.84694 
+L 518.219864 67.84694 
+L 518.219864 87.449565 
+L 426.894604 87.449565 
+z
+" clip-path="url(#pfa3c98f4a6)" style="fill: #193e59"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 426.894604 102.23751 
+L 490.068425 102.23751 
+L 490.068425 121.840135 
+L 426.894604 121.840135 
+z
+" clip-path="url(#pfa3c98f4a6)" style="fill: #193e59"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 426.894604 136.62808 
+L 448.575704 136.62808 
+L 448.575704 156.230705 
+L 426.894604 156.230705 
+z
+" clip-path="url(#pfa3c98f4a6)" style="fill: #193e59"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 426.894604 171.01865 
+L 447.070409 171.01865 
+L 447.070409 190.621275 
+L 426.894604 190.621275 
+z
+" clip-path="url(#pfa3c98f4a6)" style="fill: #193e59"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="423.394604" y="47.056901" transform="rotate(-0 423.394604 47.056901)">BMI</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="423.394604" y="81.447471" transform="rotate(-0 423.394604 81.447471)">Physical</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="423.394604" y="115.838041" transform="rotate(-0 423.394604 115.838041)">Mental</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="423.394604" y="150.228611" transform="rotate(-0 423.394604 150.228611)">Cognition</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #244356" x="423.394604" y="184.619181" transform="rotate(-0 423.394604 184.619181)">Arthritis</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="649.987825" y="45.74112" transform="rotate(-0 649.987825 45.74112)">6.2%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="522.219864" y="80.13169" transform="rotate(-0 522.219864 80.13169)">2.6%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="494.068425" y="114.52226" transform="rotate(-0 494.068425 114.52226)">1.8%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="452.575704" y="148.91283" transform="rotate(-0 452.575704 148.91283)">0.6%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="451.070409" y="183.3034" transform="rotate(-0 451.070409 183.3034)">0.6%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #153849" x="573.687062" y="15.598125" transform="rotate(-0 573.687062 15.598125)">Missing inputs before imputation, 2023</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2c252a99e0">
+   <rect x="74.889375" y="25.598125" width="293.584916" height="172.881395"/>
+  </clipPath>
+  <clipPath id="pfa3c98f4a6">
+   <rect x="426.894604" y="25.598125" width="293.584916" height="172.881395"/>
+  </clipPath>
+ </defs>
+</svg>

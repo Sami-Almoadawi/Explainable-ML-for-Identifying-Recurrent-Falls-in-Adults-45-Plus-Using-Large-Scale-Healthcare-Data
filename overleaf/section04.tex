@@ -1,0 +1,20 @@
+\clearpage
+\section*{4   Experimental design}
+\subsection*{4.1   Training and evaluation boundaries}
+The initial baseline analysis used a stratified 80/20 split within 2020. The internal test comprised 52,008 responses, including 7,220 cases. The main experiment used five stratified folds in 2020, followed by one full-development refit per configuration. The 2023 wave supplied the temporal assessment. No 2023 label set a calibration coefficient, training weight or operating threshold. Earlier inspections of 2023 informed the research questions, so these comparisons remain exploratory.\par
+\captionof{table}{Analytical workflow and checks at the boundary of each step.}
+{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.4434\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textbf{Stage} & \textbf{Operation} & \textbf{Verification}\\[1.6pt]
+Input & Read the two CDC archives & Check SHA-256 and field offsets\\[1.6pt]
+\rowcolor{black!3}Cohort & Decode age and past falls & Reconcile exclusions and events\\[1.6pt]
+Training fold & Impute, scale and balance & Keep held-out rows unchanged\\[1.6pt]
+\rowcolor{black!3}Development & Collect out-of-fold scores & One score per eligible record\\[1.6pt]
+Calibration & Compare three score mappings & Freeze Brier choice and cutoff\\[1.6pt]
+\rowcolor{black!3}Evaluation & Apply the 2020 refits to 2023 & Use common weights and rows\\[1.6pt]
+Interpretation & Inspect contributions and errors & Compare subgroup denominators\\[1.6pt]
+\bottomrule\end{tabular}\par}\smallskip
+\subsection*{4.2   Predictors and preprocessing}
+The 17 inputs comprise age, recorded sex, BMI, general health, physically and mentally unhealthy days, inactivity, stroke, depressive disorder, arthritis, diabetes, hearing, vision, cognition, walking, dressing and independent errands. The age field is capped at 80. We recoded unknown or refused responses as missing. The data dictionary records field names, positions and coding differences.\par
+Training medians supplied missing values. For categorical fields whose median was not observed we used the training mode. We fitted scaling on training data only. In 2023, BMI was missing in 18,048 responses and 36,076 respondents lacked at least one original input. Imputation preserved rows but could not restore unobserved information.\par
+\subsection*{4.3   Computing scale}
+The raw surveys contained 835,281 responses. The analysis streamed selected byte ranges and held the reduced feature matrices in memory. A single CPU host sufficed. The experiment demonstrates large-scale tabular processing and repeated evaluation without making a claim about distributed computing.\par

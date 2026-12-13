@@ -1,0 +1,11 @@
+PASS | 216 fit comparisons, 108 development and 108 temporal score sets, 432 decisions, 56 subgroup rows, 406 contrasts
+Max absolute differences vs archived fits
+auc       4.773959e-15
+ap        1.498801e-15
+brier     2.498002e-16
+raw_tn    0.000000e+00
+raw_fp    0.000000e+00
+raw_fn    0.000000e+00
+raw_tp    0.000000e+00
+dtype: float64
+PASS | 6 secondary matched contrasts and archived performance tolerances

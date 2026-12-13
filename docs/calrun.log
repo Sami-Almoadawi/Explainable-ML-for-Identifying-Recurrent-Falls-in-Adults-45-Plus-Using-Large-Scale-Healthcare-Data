@@ -1,0 +1,1019 @@
+Starting fit.py
+Starting the fall history analysis. Large survey files can take a few minutes.
+      Name      Field  Start2020  Start2023  Width
+     State     _STATE          1          1      2
+   Stratum     _STSTR       1410       1410      6
+    Weight    _LLCPWT       1751       1749     10
+       Age     _AGE80       1983       2068      2
+       Sex     SEXVAR         91         88      1
+       BMI      _BMI5       1997       2082      4
+     Falls   FALL12MN        226        221      2
+    Injury FALLINJ4/5        228        223      2
+   General    GENHLTH        101        101      1
+  Physical   PHYSHLTH        102        102      2
+    Mental   MENTHLTH        104        104      2
+  Exercise   EXERANY2        112        113      1
+    Stroke   CVDSTRK3        117        140      1
+Depression   ADDEPEV3        124        146      1
+ Arthritis   HAVARTH4        123        148      1
+  Diabetes   DIABETE4        126        149      1
+Reading BRFSS 2020 and 2023 ...
+ Year  Total  Blank  Unknown  Refused  Under45  Eligible  Events  InjuryConflicts
+ 2020 401958 137808     3024      448      641    260037   36102              159
+ 2023 433323 140827     2560      449      509    288978   40709               74
+ Year    Feature  Count  Fraction
+ 2020        Age      0   0.00000
+ 2020     Female      0   0.00000
+ 2020        BMI  18495   0.07112
+ 2020    General    631   0.00243
+ 2020   Physical   5804   0.02232
+ 2020     Mental   4797   0.01845
+ 2020   Inactive    436   0.00168
+ 2020     Stroke    791   0.00304
+ 2020 Depression   1114   0.00428
+ 2020  Arthritis   1473   0.00566
+ 2020   Diabetes    446   0.00172
+ 2020    Hearing   1005   0.00386
+ 2020     Vision    869   0.00334
+ 2020  Cognition   1493   0.00574
+ 2020    Walking   1049   0.00403
+ 2020   Dressing    361   0.00139
+ Year  Falls      N   Share
+ 2020      0 191433 0.75967
+ 2020      1  32502 0.11608
+ 2020      2  17114 0.05848
+ 2020      3   7271 0.02553
+ 2020      4   3261 0.01116
+ 2020      5   8456 0.02908
+ 2023      0 211188 0.75585
+ 2023      1  37081 0.11526
+ 2023      2  19104 0.05937
+ 2023      3   8666 0.02802
+ 2023      4   3845 0.01226
+ 2023      5   9094 0.02925
+ Year  Group  Known  Injured  Proportion
+ 2020      1  32225    10171     0.32724
+ 2020      2  35623    14605     0.43160
+ 2023      1  36759    12352     0.35128
+ 2023      2  40189    18173     0.47037
+ Year  Group      N  Events     Raw  Weighted
+ 2020    All 260037   36102 0.13883   0.12425
+ 2020 Female 145963   20605 0.14117   0.13082
+ 2020   Male 114074   15497 0.13585   0.11678
+ 2020  45-54  56459    6667 0.11809   0.10684
+ 2020  55-64  72499   10283 0.14184   0.12338
+ 2020  65-74  76625   10386 0.13554   0.12580
+ 2020    75+  54454    8766 0.16098   0.15374
+ 2023    All 288978   40709 0.14087   0.12889
+ 2023 Female 158592   22803 0.14378   0.13455
+ 2023   Male 130386   17906 0.13733   0.12249
+ 2023  45-54  57857    6682 0.11549   0.10577
+ 2023  55-64  73725   10760 0.14595   0.13436
+ 2023  65-74  87316   12290 0.14075   0.13272
+ 2023    75+  70080   10977 0.15664   0.15000
+ Year  AgeBand  Health     N    Rate
+ 2020        0       1 12724 0.04487
+ 2020        0       2 19688 0.06832
+ 2020        0       3 16108 0.10774
+ 2020        0       4  5883 0.22808
+ 2020        0       5  1949 0.43641
+ 2020        1       1 13402 0.05150
+ 2020        1       2 24532 0.07297
+ 2020        1       3 21196 0.10993
+ 2020        1       4  9543 0.23954
+ 2020        1       5  3674 0.43428
+ 2020        2       1 11767 0.06370
+ 2020        2       2 26408 0.08288
+ 2020        2       3 24216 0.11476
+ 2020        2       4 10467 0.21913
+ 2020        2       5  3596 0.34562
+ 2020        3       1  6367 0.06616
+ Year    Feature  Level      N    Rate
+ 2020   Inactive      0 191742 0.09877
+ 2020   Inactive      1  67859 0.19158
+ 2020     Stroke      0 245716 0.11440
+ 2020     Stroke      1  13530 0.29913
+ 2020 Depression      0 212903 0.09201
+ 2020 Depression      1  46020 0.28101
+ 2020  Arthritis      0 152137 0.07798
+ 2020  Arthritis      1 106427 0.19653
+ 2020   Diabetes      0 214624 0.11051
+ 2020   Diabetes      1  44967 0.18605
+ 2020    Hearing      0 229729 0.11342
+ 2020    Hearing      1  29303 0.22028
+ 2020     Vision      0 243604 0.11309
+ 2020     Vision      1  15564 0.28160
+ 2020  Cognition      0 234784 0.09896
+ 2020  Cognition      1  23760 0.35214
+Completed 1_survey_LR
+Completed 0_survey_LR
+Completed 1_survey_CART
+Completed 0_survey_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 1_survey_RF
+Completed 1_survey_GNB
+Completed 1_survey_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 1_survey_LGBM
+Completed 1_raw_LR
+Completed 1_raw_CART
+Completed 0_survey_RF
+Completed 0_survey_GNB
+Completed 0_survey_XGB
+Completed 0_survey_LGBM
+Completed 0_raw_LR
+Completed 0_raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 1_raw_RF
+Completed 1_raw_GNB
+Completed 1_raw_XGB
+Completed 1_raw_LGBM
+Completed 1_weighted_LR
+Completed 1_weighted_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 0_raw_RF
+Completed 1_weighted_RF
+Completed 0_raw_GNB
+Completed 1_weighted_GNB
+Completed 1_weighted_XGB
+Completed 0_raw_XGB
+Completed 1_weighted_LGBM
+Completed 1_ROS_LR
+Completed 0_raw_LGBM
+Completed 0_weighted_LR
+Completed 1_ROS_CART
+Completed 0_weighted_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 1_ROS_RF
+Completed 1_ROS_GNB
+Completed 0_weighted_RF
+Completed 0_weighted_GNB
+Completed 0_weighted_XGB
+Completed 1_ROS_XGB
+Completed 0_weighted_LGBM
+Completed 0_ROS_LR
+Completed 1_ROS_LGBM
+Completed 1_RUS_LR
+Completed 1_RUS_CART
+Completed 0_ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 1_RUS_RF
+Completed 1_RUS_GNB
+Completed 1_RUS_XGB
+Completed 1_RUS_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 0_ROS_RF
+Completed 0_ROS_GNB
+Completed 0_ROS_XGB
+Completed 0_ROS_LGBM
+Completed 0_RUS_LR
+Completed 0_RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 0_RUS_RF
+Completed 0_RUS_GNB
+Completed 0_RUS_XGB
+Completed 0_RUS_LGBM
+Completed 1_SMOTENC_LR
+Completed 1_SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 1_SMOTENC_RF
+Completed 1_SMOTENC_GNB
+Completed 1_SMOTENC_XGB
+Completed 1_SMOTENC_LGBM
+Completed 2_survey_LR
+Completed 2_survey_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 2_survey_RF
+Completed 2_survey_GNB
+Completed 2_survey_XGB
+Completed 2_survey_LGBM
+Completed 2_raw_LR
+Completed 2_raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 2_raw_RF
+Completed 2_raw_GNB
+Completed 2_raw_XGB
+Completed 2_raw_LGBM
+Completed 2_weighted_LR
+Completed 2_weighted_CART
+Completed 0_SMOTENC_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 2_weighted_RF
+Completed 2_weighted_GNB
+Completed 0_SMOTENC_CART
+Completed 2_weighted_XGB
+Completed 2_weighted_LGBM
+Completed 2_ROS_LR
+Completed 2_ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 0_SMOTENC_RF
+Completed 0_SMOTENC_GNB
+Completed 0_SMOTENC_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 2_ROS_RF
+Completed 2_ROS_GNB
+Completed 0_SMOTENC_LGBM
+Completed 3_survey_LR
+Completed 3_survey_CART
+Completed 2_ROS_XGB
+Completed 2_ROS_LGBM
+Completed 2_RUS_LR
+Completed 2_RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 3_survey_RF
+Completed 3_survey_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 2_RUS_RF
+Completed 2_RUS_GNB
+Completed 3_survey_XGB
+Completed 2_RUS_XGB
+Completed 2_RUS_LGBM
+Completed 3_survey_LGBM
+Completed 3_raw_LR
+Completed 3_raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 3_raw_RF
+Completed 3_raw_GNB
+Completed 3_raw_XGB
+Completed 3_raw_LGBM
+Completed 3_weighted_LR
+Completed 3_weighted_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 3_weighted_RF
+Completed 3_weighted_GNB
+Completed 3_weighted_XGB
+Completed 3_weighted_LGBM
+Completed 3_ROS_LR
+Completed 3_ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 3_ROS_RF
+Completed 3_ROS_GNB
+Completed 3_ROS_XGB
+Completed 3_ROS_LGBM
+Completed 3_RUS_LR
+Completed 3_RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 3_RUS_RF
+Completed 3_RUS_GNB
+Completed 2_SMOTENC_LR
+Completed 3_RUS_XGB
+Completed 3_RUS_LGBM
+Completed 2_SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 2_SMOTENC_RF
+Completed 2_SMOTENC_GNB
+Completed 2_SMOTENC_XGB
+Completed 2_SMOTENC_LGBM
+Completed 4_survey_LR
+Completed 4_survey_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_survey_RF
+Completed 4_survey_GNB
+Completed 4_survey_XGB
+Completed 4_survey_LGBM
+Completed 4_raw_LR
+Completed 4_raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_raw_RF
+Completed 4_raw_GNB
+Completed 4_raw_XGB
+Completed 4_raw_LGBM
+Completed 4_weighted_LR
+Completed 4_weighted_CART
+Completed 3_SMOTENC_LR
+Completed 3_SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_weighted_RF
+Completed 4_weighted_GNB
+Completed 4_weighted_XGB
+Completed 4_weighted_LGBM
+Completed 4_ROS_LR
+Completed 4_ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 3_SMOTENC_RF
+Completed 3_SMOTENC_GNB
+Completed 3_SMOTENC_XGB
+Completed 3_SMOTENC_LGBM
+Completed 5_survey_LR
+Completed 5_survey_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_ROS_RF
+Completed 4_ROS_GNB
+Completed 4_ROS_XGB
+Completed 4_ROS_LGBM
+Completed 4_RUS_LR
+Completed 4_RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_RUS_RF
+Completed 4_RUS_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_RUS_XGB
+Completed 5_survey_RF
+Completed 5_survey_GNB
+Completed 4_RUS_LGBM
+Completed 5_survey_XGB
+Completed 5_survey_LGBM
+Completed 5_raw_LR
+Completed 5_raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 5_raw_RF
+Completed 5_raw_GNB
+Completed 5_raw_XGB
+Completed 5_raw_LGBM
+Completed 5_weighted_LR
+Completed 5_weighted_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 5_weighted_RF
+Completed 5_weighted_GNB
+Completed 5_weighted_XGB
+Completed 5_weighted_LGBM
+Completed 5_ROS_LR
+Completed 5_ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 5_ROS_RF
+Completed 5_ROS_GNB
+Completed 5_ROS_XGB
+Completed 5_ROS_LGBM
+Completed 5_RUS_LR
+Completed 5_RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 5_RUS_RF
+Completed 5_RUS_GNB
+Completed 4_SMOTENC_LR
+Completed 5_RUS_XGB
+Completed 5_RUS_LGBM
+Completed 4_SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 4_SMOTENC_RF
+Completed 4_SMOTENC_GNB
+Completed 4_SMOTENC_XGB
+Completed 4_SMOTENC_LGBM
+Completed 5_SMOTENC_LR
+Completed 5_SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Completed 5_SMOTENC_RF
+Completed 5_SMOTENC_GNB
+Completed 5_SMOTENC_XGB
+Completed 5_SMOTENC_LGBM
+Starting develop.py
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_LGBM
+{'tag': 'weighted_XGB', 'calibration': 'platt', 'policy': 'f1_opt', 'threshold': np.float64(0.19920493615331028), 'sha256': '853a6f64d07bba02b5ea459c058be4ad87bc813d05be44ba21b4c2ee4159ba7f'}
+Starting evaluate.py
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+raw_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+survey_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+weighted_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+ROS_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+RUS_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_XGB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_LR
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_CART
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_RF
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_GNB
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+SMOTENC_LGBM
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+Starting crosscheck.py
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+Independent checks passed
+-1.983579779100563 1.0543235574358627 1.5591828939065522e-09
+Starting matched.py
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+<workspace>/clean/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1170: UserWarning: Setting penalty=None will ignore the C and l1_ratio parameters
+  warnings.warn(
+         candidate       reference metric  estimate  comparator     delta        lo        hi        p   p_holm
+weighted_XGB/platt survey_LR/platt recall  0.567135    0.527366  0.039769  0.035064  0.044474 0.000000 0.000000
+weighted_XGB/platt survey_LR/platt  brier  0.093282    0.094120 -0.000838 -0.001077 -0.000599 0.000000 0.000000
+weighted_XGB/platt   raw_XGB/platt recall  0.567135    0.559552  0.007584  0.005071  0.010096 0.000000 0.000000
+weighted_XGB/platt survey_LR/platt     f1  0.442182    0.440173  0.002008 -0.001929  0.005946 0.317437 0.952311
+weighted_XGB/platt   raw_XGB/platt  brier  0.093282    0.093261  0.000021 -0.000036  0.000079 0.466994 0.952311
+weighted_XGB/platt   raw_XGB/platt     f1  0.442182    0.442312 -0.000130 -0.001902  0.001642 0.885601 0.952311
+Starting verify.py
+PASS | 216 fit comparisons, 108 development and 108 temporal score sets, 432 decisions, 56 subgroup rows, 406 contrasts
+Max absolute differences vs archived fits
+auc       4.773959e-15
+ap        1.498801e-15
+brier     2.498002e-16
+raw_tn    0.000000e+00
+raw_fp    0.000000e+00
+raw_fn    0.000000e+00
+raw_tp    0.000000e+00
+dtype: float64
+PASS | 6 secondary matched contrasts and archived performance tolerances
+Starting graphics.py
+Complete. See <workspace>/cleanrun/calibration/rerun/Phase1-Report.pdf

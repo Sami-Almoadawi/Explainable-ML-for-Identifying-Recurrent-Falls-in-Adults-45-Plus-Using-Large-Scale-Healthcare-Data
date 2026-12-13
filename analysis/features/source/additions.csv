@@ -1,0 +1,8 @@
+Feature,Code2020,Column2020,Code2023,Column2023,Encoding
+HeartAttack,CVDINFR4,115,CVDINFR4,138,1 yes 2 no
+Coronary,CVDCRHD4,116,CVDCRHD4,139,1 yes 2 no
+Asthma,ASTHMA3,118,ASTHMA3,141,1 yes 2 no
+COPD,CHCCOPD2,122,CHCCOPD3,145,COPD emphysema or chronic bronchitis 1 yes 2 no
+Kidney,CHCKDNY2,125,CHCKDNY2,147,1 yes 2 no
+Partnered,MARITAL,167,MARITAL,186,Married or unmarried couple 1 and 6 versus codes 2 through 5
+Education,EDUCA,168,EDUCA,187,Ordinal values 1 through 6

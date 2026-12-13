@@ -1,0 +1,11 @@
+Raw confusion counts [[211379, 36890], [19053, 21656]]
+weighted results
+roc_auc_score 0.7854510220197232
+average_precision_score 0.4104743993675267
+brier_score_loss 0.09328233716503538
+recall_score 0.5671354050024224
+precision_score 0.3623476605112966
+f1_score 0.4421816702645914
+matthews_corrcoef 0.3502468968115699
+specificity 0.852325447198042
+unweighted sensitivity 0.5319708172639956

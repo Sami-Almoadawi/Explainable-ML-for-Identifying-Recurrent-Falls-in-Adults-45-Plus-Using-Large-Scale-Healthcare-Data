@@ -1,0 +1,10 @@
+const input=[{"Cohort":"Internal","Cut":0.1,"Count":18798,"Flag":0.3536567383,"Sens":0.7107768495,"Spec":0.6978843728,"PPV":0.2534788244,"FP1000":264.0122440474,"FN1000":36.4773600656},{"Cohort":"Internal","Cut":0.2,"Count":9163,"Flag":0.1750777944,"Sens":0.5068467386,"Spec":0.8728045272,"PPV":0.3651202642,"FP1000":111.153343864,"FN1000":62.197403802},{"Cohort":"Internal","Cut":0.3,"Count":4946,"Flag":0.0976984963,"Sens":0.3628961937,"Spec":0.9405759765,"PPV":0.46847334,"FP1000":51.9293554364,"FN1000":80.3527134639},{"Cohort":"Internal","Cut":0.5,"Count":1560,"Flag":0.0340012811,"Sens":0.1655919397,"Spec":0.984990449,"PPV":0.6142345762,"FP1000":13.1165186197,"FN1000":105.2370918526},{"Cohort":"Temporal","Cut":0.1,"Count":118212,"Flag":0.3953743107,"Sens":0.7592088519,"Spec":0.658460642,"PPV":0.2475052382,"FP1000":297.5170977538,"FN1000":31.03645407},{"Cohort":"Temporal","Cut":0.2,"Count":59947,"Flag":0.2043996292,"Sens":0.5691711496,"Spec":0.8495739641,"PPV":0.3589172687,"FP1000":131.0370725557,"FN1000":55.5311103805},{"Cohort":"Temporal","Cut":0.3,"Count":31741,"Flag":0.1127897497,"Sens":0.3964675434,"Spec":0.9291847713,"PPV":0.4530744652,"FP1000":61.6875941674,"FN1000":77.7915114926},{"Cohort":"Temporal","Cut":0.5,"Count":10023,"Flag":0.0384931446,"Sens":0.1740240558,"Spec":0.9815607518,"PPV":0.582716714,"FP1000":16.0625458492,"FN1000":106.4630683148}];
+const evaluate=(cohort,cost)=>[...input.filter(r=>r.Cohort===cohort).map(r=>({cut:r.Cut,fp:r.FP1000,fn:r.FN1000})),{cut:'none',fp:0,fn:cohort==='Temporal'?128.89366702073968:126.12185434778428},{cut:'all',fp:cohort==='Temporal'?871.1063329792603:873.8781456522157,fn:0}].map(a=>({...a,loss:a.fp+cost*a.fn}));
+const results=[1,2,4,9].map(cost=>{
+ const best=evaluate('Internal',cost).sort((a,b)=>a.loss-b.loss)[0];
+ const test=evaluate('Temporal',cost);
+ const fixed=test.find(r=>r.cut===best.cut);
+ return {cost,cut:best.cut,internal:best.loss,temporal:fixed.loss,none:test[4].loss,all:test[5].loss,gain:Math.min(test[4].loss,test[5].loss)-fixed.loss};
+});
+console.log(JSON.stringify(results,null,2));
+

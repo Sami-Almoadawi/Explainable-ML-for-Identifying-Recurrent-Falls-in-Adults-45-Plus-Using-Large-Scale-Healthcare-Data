@@ -1,0 +1,1 @@
+full: 216 fits, 848.4 s including preparation. Fold 0 = 2023 evaluation.

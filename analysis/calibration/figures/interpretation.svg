@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="595.44pt" height="841.68pt" viewBox="0 0 595.44 841.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:39:55.222489</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.68 
+L 595.44 841.68 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 0 23.56704 
+L 595.44 23.56704 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 41.6808 786.9708 
+L 553.7592 786.9708 
+L 553.7592 786.12912 
+L 41.6808 786.12912 
+z
+" style="fill: #c4d7dc"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 41.6808 212.10336 
+L 553.7592 212.10336 
+L 553.7592 179.27784 
+L 41.6808 179.27784 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 41.6808 244.92888 
+L 553.7592 244.92888 
+L 553.7592 212.10336 
+L 41.6808 212.10336 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 41.6808 277.7544 
+L 553.7592 277.7544 
+L 553.7592 244.92888 
+L 41.6808 244.92888 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 41.6808 310.57992 
+L 553.7592 310.57992 
+L 553.7592 277.7544 
+L 41.6808 277.7544 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 41.6808 491.54112 
+L 553.7592 491.54112 
+L 553.7592 462.924 
+L 41.6808 462.924 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 41.6808 520.15824 
+L 553.7592 520.15824 
+L 553.7592 491.54112 
+L 41.6808 491.54112 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 41.6808 548.77536 
+L 553.7592 548.77536 
+L 553.7592 520.15824 
+L 41.6808 520.15824 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 41.6808 577.39248 
+L 553.7592 577.39248 
+L 553.7592 548.77536 
+L 41.6808 548.77536 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="52.289314" transform="rotate(-0 41.6808 52.289314)">BRFSS    /    RECURRENT FALLS      +      PHASE 01</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #516c7d" x="553.7592" y="52.289314" transform="rotate(-0 553.7592 52.289314)">INTERPRETATION</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #12304b" x="41.08536" y="96.839835" transform="rotate(-0 41.08536 96.839835)">Calibration explains most of the change</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #516c7d" x="41.6808" y="806.750235" transform="rotate(-0 41.6808 806.750235)">HEALTHCARE DATA ANALYTICS     /     2020 DEVELOPMENT     •     2023 EVALUATION</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00776e" x="553.7592" y="807.35811" transform="rotate(-0 553.7592 807.35811)">07   /   08</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="145.470285" transform="rotate(-0 41.6808 145.470285)">Keep the training method and threshold fixed</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="47.03976" y="195.307579" transform="rotate(-0 47.03976 195.307579)">At 0.20</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="234.00792" y="195.307579" transform="rotate(-0 234.00792 195.307579)">Sensitivity</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="323.32392" y="195.307579" transform="rotate(-0 323.32392 195.307579)">Specificity</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="403.11288" y="195.307579" transform="rotate(-0 403.11288 195.307579)">Precision</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="465.03864" y="195.307579" transform="rotate(-0 465.03864 195.307579)">F1</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="548.40024" y="195.307579" transform="rotate(-0 548.40024 195.307579)">Flagged</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="228.133099" transform="rotate(-0 47.03976 228.133099)">Original</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="234.00792" y="228.133099" transform="rotate(-0 234.00792 228.133099)">99.5%</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="323.32392" y="228.133099" transform="rotate(-0 323.32392 228.133099)">4.2%</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="403.11288" y="228.133099" transform="rotate(-0 403.11288 228.133099)">13.3%</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="465.03864" y="228.133099" transform="rotate(-0 465.03864 228.133099)">0.2349</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="228.133099" transform="rotate(-0 548.40024 228.133099)">96.3%</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="260.958619" transform="rotate(-0 47.03976 260.958619)">Platt</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="234.00792" y="260.958619" transform="rotate(-0 234.00792 260.958619)">56.6%</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="323.32392" y="260.958619" transform="rotate(-0 323.32392 260.958619)">85.3%</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="403.11288" y="260.958619" transform="rotate(-0 403.11288 260.958619)">36.3%</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="465.03864" y="260.958619" transform="rotate(-0 465.03864 260.958619)">0.4421</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="260.958619" transform="rotate(-0 548.40024 260.958619)">20.1%</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="293.784139" transform="rotate(-0 47.03976 293.784139)">Isotonic</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="234.00792" y="293.784139" transform="rotate(-0 234.00792 293.784139)">56.6%</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="323.32392" y="293.784139" transform="rotate(-0 323.32392 293.784139)">85.3%</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="403.11288" y="293.784139" transform="rotate(-0 403.11288 293.784139)">36.3%</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="465.03864" y="293.784139" transform="rotate(-0 465.03864 293.784139)">0.4421</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="293.784139" transform="rotate(-0 548.40024 293.784139)">20.1%</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 340.903717)">Platt scaling reduced the fraction flagged from 96.3% to 20.1%. It also increased missed cases.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 352.10153)">The calibrated threshold of 0.199205 corresponds to about 0.637 on the original score scale.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 363.299342)">Applying 0.199205 to the original scores would reverse much of this gain.</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="435.008205" transform="rotate(-0 41.6808 435.008205)">Hold the calibration method constant</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="47.03976" y="477.47145" transform="rotate(-0 47.03976 477.47145)">Comparison</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="278.07048" y="477.47145" transform="rotate(-0 278.07048 477.47145)">Difference</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="465.03864" y="477.47145" transform="rotate(-0 465.03864 477.47145)">95% interval</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="548.40024" y="477.47145" transform="rotate(-0 548.40024 477.47145)">Holm p</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="506.08857" transform="rotate(-0 47.03976 506.08857)">brier</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="278.07048" y="506.08857" transform="rotate(-0 278.07048 506.08857)">+0.00002</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="465.03864" y="506.08857" transform="rotate(-0 465.03864 506.08857)">[-0.00004, +0.00008]</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="506.08857" transform="rotate(-0 548.40024 506.08857)">0.952</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="534.70569" transform="rotate(-0 47.03976 534.70569)">f1</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="278.07048" y="534.70569" transform="rotate(-0 278.07048 534.70569)">-0.00013</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="465.03864" y="534.70569" transform="rotate(-0 465.03864 534.70569)">[-0.00190, +0.00164]</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="534.70569" transform="rotate(-0 548.40024 534.70569)">0.952</text>
+  </g>
+  <g id="text_45">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="563.32281" transform="rotate(-0 47.03976 563.32281)">recall</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="278.07048" y="563.32281" transform="rotate(-0 278.07048 563.32281)">+0.00758</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="465.03864" y="563.32281" transform="rotate(-0 465.03864 563.32281)">[+0.00507, +0.01010]</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="563.32281" transform="rotate(-0 548.40024 563.32281)">&lt;.001</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 608.557957)">Class-weighted XGBoost minus unweighted XGBoost, both with Platt scaling and their own</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 619.75577)">development-selected F1 cutoffs. These differences use a separate exploratory family of six</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 630.953583)">tests. Brier and F1 showed no clear advantage for class weighting. Sensitivity improved by 0.76</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 642.151395)">percentage points.</text>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="702.662445" transform="rotate(-0 41.6808 702.662445)">Reporting recommendation</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 729.917698)">Keep the development-selected rule as the primary analysis. Report unweighted XGBoost with the same</text>
+   <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 740.107707)">calibration as a simpler comparator. Do not claim class weighting solved imbalance.</text>
+  </g>
+ </g>
+</svg>

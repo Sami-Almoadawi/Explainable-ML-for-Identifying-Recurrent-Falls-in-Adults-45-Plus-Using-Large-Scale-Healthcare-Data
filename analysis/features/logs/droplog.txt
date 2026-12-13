@@ -1,0 +1,14 @@
+Limitations
+Conditions8
+Conditions4
+JointBurden
+WalkInteractions
+DualDistress
+Kidney
+COPD
+Asthma
+Cardiac
+Education
+Partnered
+Walking
+Depression

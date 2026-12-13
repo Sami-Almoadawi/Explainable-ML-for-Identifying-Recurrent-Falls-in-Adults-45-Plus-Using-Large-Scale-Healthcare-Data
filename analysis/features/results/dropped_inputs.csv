@@ -1,0 +1,15 @@
+group,removed
+Limitations,Limitations JointBurden
+Conditions8,Conditions8 JointBurden
+Conditions4,Conditions4 Conditions8 JointBurden
+JointBurden,JointBurden
+WalkInteractions,Walk_Age Walk_Female Walk_Cognition Walk_Depression
+DualDistress,DualDistress
+Kidney,Kidney Conditions8 JointBurden
+COPD,COPD Conditions8 JointBurden
+Asthma,Asthma Conditions8 JointBurden
+Cardiac,HeartAttack Coronary Conditions8 JointBurden
+Education,Education
+Partnered,Partnered
+Walking,Walking Walk_Age Walk_Female Walk_Cognition Walk_Depression Limitations JointBurden
+Depression,Depression Conditions4 Conditions8 JointBurden Walk_Depression

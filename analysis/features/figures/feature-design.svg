@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="595.44pt" height="841.68pt" viewBox="0 0 595.44 841.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:48:33.515668</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.68 
+L 595.44 841.68 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 0 23.56704 
+L 595.44 23.56704 
+L 595.44 0 
+L 0 0 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 41.6808 786.9708 
+L 553.7592 786.9708 
+L 553.7592 786.12912 
+L 41.6808 786.12912 
+z
+" style="fill: #c4d7dc"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 41.6808 271.86264 
+L 553.7592 271.86264 
+L 553.7592 242.40384 
+L 41.6808 242.40384 
+z
+" style="fill: #12304b"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 41.6808 301.32144 
+L 553.7592 301.32144 
+L 553.7592 271.86264 
+L 41.6808 271.86264 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 41.6808 330.78024 
+L 553.7592 330.78024 
+L 553.7592 301.32144 
+L 41.6808 301.32144 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 41.6808 360.23904 
+L 553.7592 360.23904 
+L 553.7592 330.78024 
+L 41.6808 330.78024 
+z
+" style="fill: #edf4f6"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 41.6808 389.69784 
+L 553.7592 389.69784 
+L 553.7592 360.23904 
+L 41.6808 360.23904 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="52.289314" transform="rotate(-0 41.6808 52.289314)">BRFSS    /    RECURRENT FALLS      +      FEATURE STUDY</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #516c7d" x="553.7592" y="52.289314" transform="rotate(-0 553.7592 52.289314)">FEATURE DESIGN</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #12304b" x="41.08536" y="96.839835" transform="rotate(-0 41.08536 96.839835)">A candidate feature worth reporting</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #516c7d" x="41.6808" y="806.750235" transform="rotate(-0 41.6808 806.750235)">HEALTHCARE DATA ANALYTICS     /     2020 DEVELOPMENT     •     2023 EVALUATION</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00776e" x="553.7592" y="807.35811" transform="rotate(-0 553.7592 807.35811)">06   /   06</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="135.370125" transform="rotate(-0 41.6808 135.370125)">Count of functional and sensory difficulties   /   0 to 6</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 170.042677)">Count positive responses for hearing, vision, cognition, walking or climbing stairs, dressing</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 181.24049)">or bathing, and doing errands alone. Give each domain one point. This summary is an exploratory</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 192.438302)">input. It has no validated clinical cutoff.</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="47.03976" y="257.490898" transform="rotate(-0 47.03976 257.490898)">Single addition</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="437.6484" y="257.490898" transform="rotate(-0 437.6484 257.490898)">AUROC change</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="548.40024" y="257.490898" transform="rotate(-0 548.40024 257.490898)">Holm p</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="286.949698" transform="rotate(-0 47.03976 286.949698)">Count with measured additions</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="437.6484" y="286.949698" transform="rotate(-0 437.6484 286.949698)">+0.000864</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="286.949698" transform="rotate(-0 548.40024 286.949698)">0.019</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="316.408498" transform="rotate(-0 47.03976 316.408498)">Count alone</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="437.6484" y="316.408498" transform="rotate(-0 437.6484 316.408498)">+0.000406</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="316.408498" transform="rotate(-0 548.40024 316.408498)">0.317</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="345.867298" transform="rotate(-0 47.03976 345.867298)">Product without other summaries</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="437.6484" y="345.867298" transform="rotate(-0 437.6484 345.867298)">+0.000360</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="345.867298" transform="rotate(-0 548.40024 345.867298)">0.471</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213d51" x="47.03976" y="375.326098" transform="rotate(-0 47.03976 375.326098)">Walking-depression only</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="437.6484" y="375.326098" transform="rotate(-0 437.6484 375.326098)">-0.000024</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #213d51" x="548.40024" y="375.326098" transform="rotate(-0 548.40024 375.326098)">0.860</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 427.596757)">The difficulty count added a small amount of information beyond 24 measured inputs. The</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 438.79457)">evidence was weaker when adding it to the 17 original inputs. The depression and walking</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 449.992382)">combination was informative descriptively, but the explicit interaction added little to the</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 461.190195)">base tree model.</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776e" x="41.6808" y="522.542925" transform="rotate(-0 41.6808 522.542925)">Study boundaries</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 554.690437)">Development used 260,037 responses in 2020. Five-fold training produced out-of-fold scores for</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 565.88825)">Platt calibration and F1 cutoffs. The later wave had 288,978 responses. This feature study</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 577.086063)">followed prior inspection of both waves, so all findings require replication on fresh data.</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 635.491717)">Age and sex standardization uses eight strata with common within-year survey weights. It does</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 646.68953)">not remove all confounding. Temporal comparisons use paired, stratified linearization with</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 657.887342)">respondents as approximate sampling units. See METHODS.md for the design and four families of</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 669.085155)">Holm corrections.</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 716.526802)">The outcome is past-year recurrence, not a future fall. No common direct measure of psychiatric</text>
+   <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 726.82879)">medication use was identified in the two release codebooks. Do not infer exposure from depression or</text>
+   <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #213d51" transform="translate(41.6808 737.130778)">poor mental health days.</text>
+  </g>
+ </g>
+</svg>

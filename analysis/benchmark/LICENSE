@@ -1,0 +1,21 @@
+Rights and source-specific terms
+
+No blanket open-source license is granted for the team's original material.
+The project owners may select one before public release. This notice does
+not remove rights already granted by upstream sources.
+
+US CDC: Behavioral Risk Factor Surveillance System, public-use survey
+releases and documentation. Source terms and exceptions apply.
+https://www.cdc.gov/other/agencymaterials.html
+Use of these materials and links does not imply endorsement by CDC, ATSDR,
+HHS or the US Government. This project is independent of those agencies.
+
+Santos DA and Duarte M. Human Balance Evaluation Database, v1.0.0.
+PhysioNet, 2016. https://doi.org/10.13026/C2WW2W
+Contains information from HBEDB, made available under the Open Data
+Commons Attribution License v1.0 (ODC-By).
+https://opendatacommons.org/licenses/by/1-0/
+Retain this attribution and the data directory notices with redistributions.
+No endorsement by the dataset creators or PhysioNet is implied.
+
+Third-party software and cited publications retain their own rights.

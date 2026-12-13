@@ -1,0 +1,145 @@
+from pathlib import Path
+import os,pandas as pd,numpy as np,json,textwrap
+import matplotlib as mpl
+mpl.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.backends.backend_pdf import PdfPages
+from matplotlib.patches import Rectangle
+mpl.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'svg.fonttype':'none','pdf.fonttype':42,'axes.spines.top':False,'axes.spines.right':False})
+os.chdir(Path(__file__).resolve().parent)
+Path('figures').mkdir(exist_ok=True)
+navy='#12304B';teal='#00776E';gold='#B55322';ink='#213D51';grey='#516C7D';light='#EDF4F6'
+def get(s):return pd.read_csv('results/'+s+'.csv')
+def f4(v):return f'{v:.4f}'
+def pct(v):return f'{v:.1%}'
+def prob(v):return '<.001' if v<.001 else f'{v:.3f}'
+def txt(x,y,s,size=10,col=ink,b=False,align='left'):
+ fig.text(x,y,s,fontsize=size,color=col,weight='bold' if b else 'normal',va='top',ha=align)
+def para(y,s,width=95,size=10):
+ txt(.07,y,textwrap.fill(s,width),size)
+def rect(x,y,w,h,col):fig.add_artist(Rectangle((x,y),w,h,fc=col,ec='none',transform=fig.transFigure,zorder=-2))
+def page(i,label,title):
+ global fig,slug
+ slug=label.lower().replace(' ','-')
+ fig=plt.figure(figsize=(8.27,11.69))
+ rect(0,.972,1,.028,navy)
+ txt(.07,.946,'BRFSS    /    RECURRENT FALLS      +      FEATURE STUDY',9,teal,True)
+ txt(.93,.946,label.upper(),9,grey,True,'right')
+ txt(.069,.903,title,20,navy,True)
+ rect(.07,.065,.86,.001,'#C4D7DC')
+ txt(.07,.048,'HEALTHCARE DATA ANALYTICS     /     2020 DEVELOPMENT     •     2023 EVALUATION',7.2,grey,True)
+ txt(.93,.048,f'{i:02}   /   06',8,teal,True,'right')
+def end():
+ pdf.savefig(fig)
+ fig.savefig("figures/"+slug+".pdf")
+ fig.savefig('figures/'+slug+'.svg')
+ plt.close(fig)
+def table(y,headers,rows,widths,step=.035,size=9):
+ for i,row in enumerate([headers]+rows):
+  yy=y-step*i
+  rect(.07,yy-step,.86,step,navy if i==0 else light if i%2 else '#FAFCFD')
+  x=.07
+  for j,(s,wid) in enumerate(zip(row,widths)):
+   txt(x+.009 if j==0 else x+wid-.009,yy-step*.28,str(s),size,'white' if not i else ink,not i or not j,'left' if j==0 else 'right')
+   x+=wid
+def head(y,s):txt(.07,y,s,12,teal,True)
+def axstyle(ax):
+ ax.tick_params(length=0,labelsize=8,labelcolor=grey,pad=5)
+ for sp in ax.spines.values():sp.set_color('#C7D5D9')
+ ax.grid(axis='x',color=light);ax.set_axisbelow(True)
+from matplotlib.colors import LinearSegmentedColormap
+cmap=LinearSegmentedColormap.from_list('sea',['#f4f8f6','#acdfd2','#277d84','#103550'])
+def heat(ax,a,xs,ys,cap=.55):
+ ax.imshow(a,aspect='auto',cmap=cmap,vmin=0,vmax=cap)
+ for (i,j),v in np.ndenumerate(a):ax.text(j,i,pct(v),ha='center',va='center',color='white' if v>.55*cap else navy,fontsize=10,weight='bold')
+ ax.set_xticks(range(len(xs)),xs);ax.set_yticks(range(len(ys)),ys);ax.tick_params(length=0,pad=6,labelsize=8)
+ for sp in ax.spines.values():sp.set_visible(False)
+prof=get('profiles');joint=get('joint_prevalence');inter=get('additive_interactions')
+pdf=PdfPages('Falls-Features.pdf')
+page(1,'Joint patterns','When walking difficulty and depression overlap')
+para(.847,'Among adults aged 45 years and older, the co-occurrence of serious walking difficulty and a history of diagnosed depression identified a group with much higher reported recurrence in two survey years. Each cell shows the age- and sex-standardized prevalence of two or more falls in the past year.',97)
+for i,yr in enumerate([2020,2023]):
+ ax=fig.add_axes([.145+.456*i,.554,.312,.15])
+ a=joint.query("year==@yr and feature=='Depression'").iloc[0,2:6].astype(float).to_numpy().reshape(2,2)
+ heat(ax,a,['No depression','Depression'],['No difficulty','Difficulty'])
+ ax.set_title(str(yr)+'   /   Walking difficulty',fontsize=10,pad=10,color=navy,weight='bold')
+head(.485,'How much higher than an additive pattern?')
+para(.448,'In 2023, the reference prevalence was 6.2%. Adding the separate excesses for walking difficulty and depression gives 37.3%. The observed joint prevalence was 48.6%, a difference of 11.2 percentage points. The corresponding gap in 2020 was 9.3 points.')
+table(.352,['Walking paired with','2023 gap','95% interval','Holm p'],[[r.contrast,f'{100*r.delta:+.1f} pp',f'{r.lo*100:.1f} to {r.hi*100:.1f} pp',prob(r.holm)] for r in inter.itertuples()],[.295,.165,.25,.15],.029,8.4)
+para(.122,'Six exploratory contrasts. The depression item asks about a diagnosis, not medication use. Cross-sectional differences cannot establish the timing or causes of falls.',102,9)
+end()
+page(2,'Heatmaps','How common was recurrent falling?')
+para(.845,'The first heatmap counts eight reported condition domains and six activity or sensory difficulties. It uses complete responses to the component questions. Each cell is survey weighted, without age or sex standardization.')
+def matrix(group,shape):
+ x=prof.query('year==2023 and group==@group').sort_values('level')
+ return x.prevalence.to_numpy().reshape(shape)
+ax=fig.add_axes([.177,.519,.70,.224])
+heat(ax,matrix('burdens',(4,4)),['None','One','Two','Three or more'],['None','One','Two','Three or more'])
+ax.set_ylabel('Condition domains',fontsize=9);ax.set_xlabel('Reported difficulties',fontsize=9)
+head(.44,'Age and recorded sex   /   2023')
+ax=fig.add_axes([.164,.24,.38,.145]);heat(ax,matrix('age_sex',(4,2)),['Male','Female'],['45–54','55–64','65–74','75+'],.18)
+txt(.596,.385,'Different color scales',10,teal,True)
+txt(.596,.346,'The upper panel spans 0–55%.\nThe lower panel spans 0–18%.\nCompare the printed percentages\nacross panels. Age alone misses\nthe wide variation seen above.',9.3)
+para(.159,'In the upper panel, the bottom-right cell includes 9,373 respondents and the top-left cell includes 78,837. Their weighted prevalence estimates are 53.2% and 4.0%. The cells combine different populations. They are descriptive comparisons.',99,9.3)
+end()
+page(3,'Principal components','What does PCA capture?')
+pca=get('pca').query('fold==0')
+n=int(pca.keep.sum())
+para(.85,f'Weighted principal component analysis used the 24 measured inputs after imputation and standardization in the 2020 training data. PC1 explains {pct(pca.variance.iloc[0])} of the variance. Keeping {n} of 24 components retains {pct(pca.cumulative.iloc[n-1])}. No fall labels enter the decomposition.')
+ax=fig.add_axes([.14,.57,.76,.19]);axstyle(ax)
+ax.plot(pca.component,100*pca.cumulative,'o-',color=teal,ms=4)
+ax.axhline(90,color=gold,ls='--');ax.axvline(n,color=grey,ls=':')
+ax.set(ylim=(0,105),xlim=(1,24),ylabel='Cumulative variance (%)',xlabel='Number of components',xticks=[1,5,10,15,20,24])
+head(.49,'Loadings   /   leading components')
+mat=pd.read_csv('results/loadings.csv',index_col=0)
+ax=fig.add_axes([.19,.125,.31,.315])
+im=ax.imshow(mat.iloc[:,:5],aspect='auto',cmap='RdBu_r',vmin=-.8,vmax=.8)
+ax.set_xticks(range(5),mat.columns[:5]);ax.set_yticks(range(len(mat)),mat.index);ax.tick_params(labelsize=6.8,length=0)
+fig.colorbar(im,cax=fig.add_axes([.53,.125,.012,.315])).ax.tick_params(labelsize=7)
+txt(.615,.43,'Reading the map',10,teal,True)
+txt(.615,.39,'Red indicates positive loadings.\nBlue indicates negative loadings.\nThe sign of an entire component\ncan be reversed without changing\nits information.',9)
+txt(.615,.285,'PC1 mainly reflects health and\nfunction. General health, walking\ndifficulty and days of poor physical\nhealth have the largest absolute\nloadings.',9)
+txt(.615,.179,'A large loading describes shared\nvariation. It does not establish\nimportance for recurrent falls.',9,navy,True)
+end()
+page(4,'Feature importance','Which features did XGBoost use?')
+para(.846,'The two rankings answer different questions. TreeSHAP measures the average size of each contribution to the model score. Permutation measures the loss of ranking accuracy when one input is shuffled. Both use the same 20,000 randomly sampled 2023 responses with survey weights.')
+imp=get('importance').query("model=='Combined'")
+for i,(key,title) in enumerate([('shap','Mean absolute SHAP'),('auc_drop','AUROC loss on shuffling')]):
+ ax=fig.add_axes([.197+.443*i,.50,.27,.23]);axstyle(ax)
+ x=imp.nlargest(9,key).iloc[::-1]
+ ax.barh(np.arange(9),x[key],color=[teal if c in ['Limitations','JointBurden','Conditions4','Conditions8'] else navy for c in x.feature],height=.64)
+ ax.set_yticks(range(9),x.feature,fontsize=7.8);ax.set_title(title,fontsize=9,pad=10,fontweight='bold',color=navy)
+head(.444,'What happens when we retrain without the feature?')
+para(.41,'The product of condition and difficulty counts ranked first by SHAP. Removing only that product yielded no clear loss after multiplicity correction. A feature can shape a fitted model even when other inputs can replace it.')
+ab=get('ablation').set_index('contrast')
+table(.321,['Removed group','AUROC decrease','95% interval','Holm p'],[[s,f'{r.delta:.5f}',f'{r.lo:.5f} to {r.hi:.5f}',prob(r.holm)] for s,r in ab.loc[['Walking','Depression','Limitations','Asthma','JointBurden']].iterrows()],[.225,.193,.293,.149],.03,8)
+para(.122,'Group removal also excludes features built from that input. The Limitations row removes the difficulty count and its product. These 14 refits were evaluated on the full 2023 wave.',103,8.8)
+end()
+page(5,'Model comparisons','Do the extra features improve identification?')
+para(.843,'The reference includes 17 original inputs. Extended adds seven measured variables. Derived adds seven constructed variables to the reference. Combined uses all 24 measured inputs and nine constructed variables. PCA90 compresses the 24 measured inputs.')
+m=get('models')
+table(.756,['Model','AUROC','AP','Brier','F1','Recall','Precision'],[[r.tag]+[f4(getattr(r,k)) for k in ['auc','ap','brier','f1','recall','precision']] for r in m.itertuples()],[.197,.113,.10,.115,.1,.112,.123],.031,8.1)
+head(.375,'Small gains in ranking and probability accuracy')
+para(.336,'Compared with Base, Combined XGBoost increased AUROC by 0.00157 (95% CI 0.00068 to 0.00246, Holm p = 0.0146). Brier loss fell by 0.00026 (adjusted p = 0.0066). The F1 gain of 0.0050 did not survive correction (p = 0.0985). Sensitivity fell from 56.7% to 54.2% at the respective development cutoffs.')
+head(.224,'Keep PCA for exploration')
+para(.185,'PCA90 reduced XGBoost AUROC by 0.00504 relative to Extended (adjusted p < 0.001). High variance retention did not guarantee strong identification. Keep the original model as a reproducible reference and the expanded analysis as an exploratory extension.')
+end()
+page(6,'Feature design','A candidate feature worth reporting')
+head(.85,'Count of functional and sensory difficulties   /   0 to 6')
+para(.807,'Count positive responses for hearing, vision, cognition, walking or climbing stairs, dressing or bathing, and doing errands alone. Give each domain one point. This summary is an exploratory input. It has no validated clinical cutoff.')
+table(.712,['Single addition','AUROC change','Holm p'],[[r.contrast,f'{r.delta:+.6f}',prob(r.holm)] for r in get('single_additions').itertuples()],[.414,.26,.186],.035)
+para(.501,'The difficulty count added a small amount of information beyond 24 measured inputs. The evidence was weaker when adding it to the 17 original inputs. The depression and walking combination was informative descriptively, but the explicit interaction added little to the base tree model.')
+head(.39,'Study boundaries')
+para(.35,'Development used 260,037 responses in 2020. Five-fold training produced out-of-fold scores for Platt calibration and F1 cutoffs. The later wave had 288,978 responses. This feature study followed prior inspection of both waves, so all findings require replication on fresh data.')
+para(.254,'Age and sex standardization uses eight strata with common within-year survey weights. It does not remove all confounding. Temporal comparisons use paired, stratified linearization with respondents as approximate sampling units. See METHODS.md for the design and four families of Holm corrections.')
+para(.157,'The outcome is past-year recurrence, not a future fall. No common direct measure of psychiatric medication use was identified in the two release codebooks. Do not infer exposure from depression or poor mental health days.',100,9.2)
+end()
+pdf.close()
+fig,ax=plt.subplots(figsize=(10,9))
+mat=pd.read_csv('results/correlations.csv',index_col=0)
+im=ax.imshow(mat,cmap='RdBu_r',vmin=-1,vmax=1)
+ax.set_xticks(range(24),mat.columns,rotation=60,ha='right',fontsize=8)
+ax.set_yticks(range(24),mat.index,fontsize=8)
+ax.set_title('BRFSS 2020    /    Weighted input correlations',color=navy,fontsize=15,pad=20)
+fig.colorbar(im,ax=ax,shrink=.8,label='Weighted Pearson correlation')
+for e in ['pdf','svg']:fig.savefig('figures/correlations.'+e,bbox_inches='tight')

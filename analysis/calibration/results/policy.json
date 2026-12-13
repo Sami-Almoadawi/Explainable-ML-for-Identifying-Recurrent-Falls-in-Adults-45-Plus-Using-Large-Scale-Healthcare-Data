@@ -1,0 +1,7 @@
+{
+  "tag": "weighted_XGB",
+  "calibration": "platt",
+  "policy": "f1_opt",
+  "threshold": 0.19920493615331028,
+  "sha256": "853a6f64d07bba02b5ea459c058be4ad87bc813d05be44ba21b4c2ee4159ba7f"
+}

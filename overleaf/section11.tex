@@ -1,0 +1,18 @@
+\clearpage
+\section*{11   Demographic bias and representation}
+\subsection*{11.1   Who is visible in the data?}
+Telephone coverage, nonresponse and the exclusion of institutional settings can change which histories enter BRFSS. Survey weights address measured differences in representation. They cannot reconstruct every missing response. The 2023 release excludes Kentucky and Pennsylvania [2]. Consequently, a change between waves can reflect differences in geographic coverage as well as time.\par
+We evaluated the same calibrated rule and cutoff for every group. Sensitivity was 53.75\% among men and 59.10\% among women. The gap was 5.35 percentage points (95\% interval 3.13 to 7.57). Across eight age-by-sex groups, sensitivity ranged from 45.1\% for men aged 45 to 54 to 63.1\% for women aged 55 to 64. These extremes were identified after inspecting the results.\par
+\subsection*{11.2   Audit of the BRFSS race and ethnicity field}
+The field \_IMPRACE combines reported and imputed categories [2]. We used it only for auditing. It was absent from training, calibration and threshold selection. We retained the six published categories to avoid silently excluding a group. The labels describe survey coding and do not identify biological mechanisms.\par
+\captionof{table}{2023 audit. NH means non-Hispanic. AI/AN denotes American Indian or Alaska Native. Gap is mean model probability minus observed prevalence in percentage points.}
+{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.241\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textbf{Survey group} & \textbf{N} & \textbf{Cases} & \textbf{Recall} & \textbf{Specificity} & \textbf{Gap}\\[1.6pt]
+White NH & 230,889 & 32,969 & 54.3\% & 86.1\% & -0.26\\[1.6pt]
+\rowcolor{black!3}Black NH & 20,993 & 2,514 & 65.9\% & 82.4\% & +2.96\\[1.6pt]
+Asian NH & 5,140 & 277 & 40.9\% & 91.7\% & +4.62\\[1.6pt]
+\rowcolor{black!3}AI/AN NH & 4,209 & 851 & 64.0\% & 79.8\% & -2.96\\[1.6pt]
+Hispanic & 18,881 & 2,462 & 59.1\% & 82.3\% & +2.44\\[1.6pt]
+\rowcolor{black!3}Other NH & 8,866 & 1,636 & 65.8\% & 81.9\% & -2.83\\[1.6pt]
+\bottomrule\end{tabular}\par}\smallskip
+The Asian NH sensitivity interval was wide (27.6\% to 54.3\%). Relative to White NH, the sensitivity contrast did not survive the new audit's 36-test correction (p = 0.253). The 4.89-point difference in probability gaps did (p below 0.001). The largest group is a statistical reference only. Imputation, grouping, differential reporting and case mix limit interpretation.\par

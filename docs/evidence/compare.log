@@ -1,0 +1,14 @@
+phase
+audit          0.000000e+00
+benchmark      1.179612e-14
+calibration    0.000000e+00
+features       0.000000e+00
+Name: max_absolute_difference, dtype: float64
+        phase    table   field  rows  max_absolute_difference
+4   benchmark  metrics     auc   864             0.000000e+00
+5   benchmark  metrics      ap   864             0.000000e+00
+6   benchmark  metrics   brier   864             2.220446e-16
+28  benchmark  metrics  raw_TN   864             0.000000e+00
+29  benchmark  metrics  raw_FP   864             0.000000e+00
+30  benchmark  metrics  raw_FN   864             0.000000e+00
+31  benchmark  metrics  raw_TP   864             0.000000e+00

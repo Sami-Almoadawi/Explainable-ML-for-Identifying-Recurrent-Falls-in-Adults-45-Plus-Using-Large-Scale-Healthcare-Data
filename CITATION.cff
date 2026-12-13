@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this coursework and the underlying survey and data sources separately."
+title: "Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data"
+type: software
+authors:
+  - name: Abdullah Alanazi
+  - name: Ahmad Silmi Alofi
+  - name: Hassan Hashem
+  - name: Ahmed Aljohani
+  - name: Sami Al-moadawi
+date-released: 2026-12-13

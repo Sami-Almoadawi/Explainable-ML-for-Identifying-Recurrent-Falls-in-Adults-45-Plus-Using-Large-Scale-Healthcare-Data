@@ -1,0 +1,16 @@
+**/__pycache__/
+*.pyc
+.venv/
+.env
+private/
+rerun/
+runs/
+analysis/benchmark/code/RESULTS/
+analysis/benchmark/code/outputs/
+analysis/benchmark/code/Falls-*.zip
+**/data/raw/*.zip
+**/data/raw/*.xlsx
+*.npy
+*.npz
+*.pkl
+.ipynb_checkpoints/

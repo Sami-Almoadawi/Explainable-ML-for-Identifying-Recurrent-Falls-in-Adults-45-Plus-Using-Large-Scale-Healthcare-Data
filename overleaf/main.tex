@@ -1,0 +1,100 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=.72in,top=.73in,bottom=.66in,columnsep=.26in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx,amsmath,amssymb,booktabs,array,tabularx,graphicx,tikz,fancyhdr,url,multicol}
+\usepackage{colortbl,caption,microtype}
+\usepackage{needspace,longtable,enumitem}
+\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+\definecolor{ink}{HTML}{202C26}\definecolor{sea}{HTML}{235E34}\definecolor{gold}{HTML}{3D4541}
+\renewcommand{\figurename}{Fig.}
+\DeclareCaptionFont{journalcaption}{\fontsize{9.5bp}{11.5bp}\selectfont}
+\captionsetup{font=journalcaption,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false,hypcap=false,skip=3pt}
+\usepackage[breaklinks=true,colorlinks=true,linkcolor=ink,citecolor=sea!75!black,urlcolor=sea!75!black]{hyperref}
+\hypersetup{pdftitle={Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data},pdfauthor={Abdullah Alanazi, Ahmad Silmi Alofi, Hassan Hashem, Ahmed Aljohani, Sami Al-moadawi}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\tbl}[1]{\par\smallskip\noindent{\fontsize{9bp}{11bp}\selectfont #1}}
+\newcommand{\subhead}[1]{\par\smallskip\noindent\textbf{#1.}\ }
+\makeatletter
+\renewcommand\normalsize{\@setfontsize\normalsize{12bp}{15.2bp}\abovedisplayskip=7pt\belowdisplayskip=7pt}
+\renewcommand\section{\@startsection{section}{1}{\z@}{-11pt plus -2pt minus -1pt}{5pt}{\normalfont\fontsize{13bp}{15bp}\selectfont\bfseries\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-8pt plus -1pt minus -1pt}{3.5pt}{\normalfont\fontsize{12bp}{14bp}\selectfont\bfseries\raggedright}}
+\makeatother
+\setlength{\parindent}{1em}\setlength{\multicolsep}{5pt plus 1pt minus 1pt}
+\setlength{\columnsep}{.26in}\setlength{\tabcolsep}{3.6pt}\renewcommand{\arraystretch}{1.14}
+\setlength{\emergencystretch}{1.35em}\widowpenalty=9000\clubpenalty=9000
+\lefthyphenmin=3\righthyphenmin=3\hyphenpenalty=900
+\pagestyle{fancy}\fancyhf{}\lhead{\fontsize{8bp}{9bp}\selectfont Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older}\cfoot{\thepage}\setlength{\headheight}{13pt}
+\newif\ifbodycols\bodycolsfalse
+\newcommand{\startcolumns}{}
+\newcommand{\stopcolumns}{}
+\newcommand{\figasset}[1]{\input{figures/#1.tex}}
+
+\urlstyle{same}
+
+\definecolor{headerfill}{HTML}{E6F4EA}
+\definecolor{headerink}{HTML}{14532D}
+\definecolor{headrulegreen}{HTML}{1B5E20}
+\definecolor{rowline}{HTML}{D8E0E5}
+\setlength{\textfloatsep}{7pt plus 1pt minus 1pt}
+\setlength{\dbltextfloatsep}{7pt plus 1pt minus 1pt}
+\setlength{\floatsep}{7pt plus 1pt minus 1pt}
+\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+\setlength{\dblfloatsep}{7pt plus 1pt minus 1pt}
+\setlength{\LTpre}{4bp}\setlength{\LTpost}{5bp}
+\newcommand{\exhibitspace}{\par\addvspace{5bp plus 1pt minus 1pt}}
+\newcommand{\rowhair}{\arrayrulecolor{rowline}\specialrule{.3bp}{1.2bp}{1.2bp}\arrayrulecolor{headrulegreen}}
+\renewcommand{\UrlBreaks}{\do\/\do\-\do\_\do\.\do\?\do\=\do\&\do\#}
+\renewcommand{\UrlBigBreaks}{\do\:\do\/}
+\Urlmuskip=0mu plus 1mu
+\pdfstringdefDisableCommands{\def\acr#1#2{#2}\def\acrtarget#1#2{#2}}
+\newcommand{\layoutmark}[1]{\pdfdest name {layout.#1} xyz\relax}
+
+\makeatletter
+\newcommand{\apphead}[3]{\section*{#2}\def\@currentlabel{#1}\label{#3}}
+\makeatother
+\newcommand{\hstrut}{\rule[-3.2bp]{0pt}{9.6bp}}
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\renewcommand{\rowhair}{\arrayrulecolor{rowline}\specialrule{.28bp}{1.6bp}{1.5bp}\arrayrulecolor{headrulegreen}}
+\setlength{\parskip}{1.5pt}\begin{document}\normalsize\raggedbottom
+\begin{center}
+
+{\fontsize{16bp}{20bp}\selectfont\bfseries Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data\par}
+\vspace{4pt}
+{\fontsize{10bp}{12bp}\selectfont\bfseries Abdullah Alanazi\textsuperscript{1}, Ahmad Silmi Alofi\textsuperscript{1}, Hassan Hashem\textsuperscript{1}, Ahmed Aljohani\textsuperscript{1}, Sami Al-moadawi\textsuperscript{1}\par}
+\vspace{2pt}
+{\fontsize{8bp}{10bp}\selectfont\textsuperscript{1}Department of Information Systems (Big Data Analytics), Taibah University, Madinah, Saudi Arabia\par}
+\end{center}
+
+\input{section01.tex}
+\input{section02.tex}
+\input{section03.tex}
+\input{section04.tex}
+\input{section05.tex}
+\input{section06.tex}
+\input{section07.tex}
+\input{section08.tex}
+\input{section09.tex}
+\input{section10.tex}
+\input{section11.tex}
+\input{section12.tex}
+\input{section13.tex}
+\input{section14.tex}
+\clearpage\section*{References}\begingroup\fontsize{9.5bp}{11.6bp}\selectfont
+\noindent [1] CDC. Behavioral Risk Factor Surveillance System. 2020 survey data, codebook and documentation. \url{https://www.cdc.gov/brfss/annual_data/annual_2020.html}\par\smallskip
+\noindent [2] CDC. Behavioral Risk Factor Surveillance System. 2023 survey data, codebook and documentation. \url{https://www.cdc.gov/brfss/annual_data/annual_2023.html}\par\smallskip
+\noindent [3] World Health Organization. Falls. Definition and background. \url{https://www.who.int/news-room/fact-sheets/detail/falls}\par\smallskip
+\noindent [4] Amiri A, Dong X, Frith K. Risk of Falls in adults 45-64 years old in the United States. Public Health Nursing. 2022, 39, 1235-1245. \url{https://doi.org/10.1111/phn.13116}\par\smallskip
+\noindent [5] Kakara R, Bergen G, Burns E, Stevens M. Nonfatal and fatal falls among adults aged 65 years or older, United States, 2020-2021. MMWR. 2023, 72, 938-943. \url{https://doi.org/10.15585/mmwr.mm7235a1}\par\smallskip
+\noindent [6] Ankomah PO, Obeng-Gyasi I, Nyanteh SO, et al. Prevalence and risk factors of falls among older adults in the United States: a cross-sectional study. BMC Geriatrics. 2026, 26, 1394. \url{https://doi.org/10.1186/s12877-026-08091-5}\par\smallskip
+\noindent [7] Reyes-Ortiz CA, Payan-Villamizar CM, Campo-Arias A, et al. Adverse childhood experiences are associated with falling among middle-aged and older adults, US 2023 BRFSS data. The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences. 2026, 81, glaf292. \url{https://doi.org/10.1093/gerona/glaf292}\par\smallskip
+\noindent [8] Santos DA, Duarte M. Human Balance Evaluation Database, version 1.0.0. PhysioNet. 2016. \url{https://doi.org/10.13026/C2WW2W}\par\smallskip
+\noindent [9] Pennone J, Aguero NF, Martini DM, et al. Fall prediction in a quiet standing balance test via machine learning: Is it possible? PLOS ONE. 2024, 19, e0296355. \url{https://doi.org/10.1371/journal.pone.0296355}\par\smallskip
+\noindent [10] van den Goorbergh R, van Smeden M, Timmerman D, Van Calster B. The harm of class imbalance corrections for risk prediction models: illustration and simulation using logistic regression. JAMIA. 2022, 29, 1525-1534. \url{https://doi.org/10.1093/jamia/ocac093}\par\smallskip
+\noindent [11] Gao Y, Xu D, Li X, et al. Machine Learning and Deep Learning Models for Predicting Future Falls in Community-Dwelling Older Adults: Systematic Review and Meta-Analysis of Longitudinal Evidence. Journal of Medical Internet Research. 2026, 28, e84844. \url{https://doi.org/10.2196/84844}\par\smallskip
+\noindent [12] Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024, 385, e078378. \url{https://doi.org/10.1136/bmj-2023-078378}\par\smallskip
+\noindent [13] Moons KGM, Damen JAA, Kaul T, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. BMJ. 2025, 388, e082505. \url{https://doi.org/10.1136/bmj-2024-082505}\par\smallskip
+\noindent [14] Lundberg SM, Erion G, Chen H, et al. From local explanations to global understanding with explainable AI for trees. Nature Machine Intelligence. 2020, 2, 56-67. \url{https://doi.org/10.1038/s42256-019-0138-9}\par\smallskip
+\noindent [15] Riley RD, Snell KIE, Archer L, et al. Evaluation of clinical prediction models (part 3): calculating the sample size required for an external validation study. BMJ. 2024, 384, e074821. \url{https://doi.org/10.1136/bmj-2023-074821}\par\smallskip
+\noindent [16] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age and Ageing. 2022, 51, afac205. \url{https://doi.org/10.1093/ageing/afac205}\par\smallskip
+\endgroup\end{document}

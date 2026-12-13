@@ -1,0 +1,15 @@
+\clearpage
+\section*{7   Thresholds and statistical comparisons}
+\subsection*{7.1   What does a positive flag mean?}
+We selected the highest cutoff among ties maximizing the harmonic mean of precision and recall (F1) on cross-fitted development probabilities. The threshold was 0.199205 after calibration, equivalent to approximately 0.63687 on the original score. Applying the smaller number to the original scores would produce a different decision.\par
+\par\smallskip\noindent\includegraphics[width=.98\linewidth]{figures/cutoffs.pdf}\par\captionof{figure}{Operating points for class-weighted XGBoost. Before and Platt use 0.20. The remaining rows use calibrated thresholds maximizing F1, maximizing Youden's index or targeting 80\% development sensitivity.}\smallskip
+\captionof{table}{Raw 2023 counts for the development-selected rule. Percentages in the text use survey weights.}
+{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.3181\linewidth}>{\raggedright\arraybackslash}p{0.2153\linewidth}>{\raggedright\arraybackslash}p{0.2153\linewidth}>{\raggedright\arraybackslash}p{0.2153\linewidth}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textbf{Reported falls} & \textbf{Flag negative} & \textbf{Flag positive} & \textbf{Total}\\[1.6pt]
+Zero or one & 211,379 & 36,890 & 248,269\\[1.6pt]
+\rowcolor{black!3}At least two & 19,053 & 21,656 & 40,709\\[1.6pt]
+Total & 230,432 & 58,546 & 288,978\\[1.6pt]
+\bottomrule\end{tabular}\par}\smallskip
+The selected rule yielded 56.71\% sensitivity, 85.23\% specificity, 36.23\% precision, F1 of 0.4422 and a Matthews correlation coefficient (MCC) of 0.3502. The higher-sensitivity policy reached 84.12\% sensitivity while flagging 52.43\% of respondents. In 125 of 864 benchmark rows all scores cleared the cutoff. MCC and negative predictive value were undefined there.\par
+\subsection*{7.2   Uncertainty and matched comparisons}
+Paired influence calculations center respondent contributions within survey strata, with zero contributions outside the eligible domain and a singleton approximation. The pointwise intervals condition on fitted models and omit training uncertainty. We applied Holm corrections within comparison families. Six secondary comparisons held Platt scaling constant. Relative to unweighted XGBoost, the class-weighted score changed Brier by +0.000021 and F1 by -0.000130 (adjusted p = 0.952 for each). The analysis supports recalibration but gives little evidence of a weighting advantage here.\par

@@ -1,0 +1,824 @@
+
+Stage requirements.txt
+
+Stage Falls.py
+Starting the fall history analysis. Large survey files can take a few minutes.
+      Name      Field  Start2020  Start2023  Width
+     State     _STATE          1          1      2
+   Stratum     _STSTR       1410       1410      6
+    Weight    _LLCPWT       1751       1749     10
+       Age     _AGE80       1983       2068      2
+       Sex     SEXVAR         91         88      1
+       BMI      _BMI5       1997       2082      4
+     Falls   FALL12MN        226        221      2
+    Injury FALLINJ4/5        228        223      2
+   General    GENHLTH        101        101      1
+  Physical   PHYSHLTH        102        102      2
+    Mental   MENTHLTH        104        104      2
+  Exercise   EXERANY2        112        113      1
+    Stroke   CVDSTRK3        117        140      1
+Depression   ADDEPEV3        124        146      1
+ Arthritis   HAVARTH4        123        148      1
+  Diabetes   DIABETE4        126        149      1
+Reading BRFSS 2020 and 2023 ...
+ Year  Total  Blank  Unknown  Refused  Under45  Eligible  Events  InjuryConflicts
+ 2020 401958 137808     3024      448      641    260037   36102              159
+ 2023 433323 140827     2560      449      509    288978   40709               74
+ Year    Feature  Count  Fraction
+ 2020        Age      0   0.00000
+ 2020     Female      0   0.00000
+ 2020        BMI  18495   0.07112
+ 2020    General    631   0.00243
+ 2020   Physical   5804   0.02232
+ 2020     Mental   4797   0.01845
+ 2020   Inactive    436   0.00168
+ 2020     Stroke    791   0.00304
+ 2020 Depression   1114   0.00428
+ 2020  Arthritis   1473   0.00566
+ 2020   Diabetes    446   0.00172
+ 2020    Hearing   1005   0.00386
+ 2020     Vision    869   0.00334
+ 2020  Cognition   1493   0.00574
+ 2020    Walking   1049   0.00403
+ 2020   Dressing    361   0.00139
+ Year  Falls      N   Share
+ 2020      0 191433 0.75967
+ 2020      1  32502 0.11608
+ 2020      2  17114 0.05848
+ 2020      3   7271 0.02553
+ 2020      4   3261 0.01116
+ 2020      5   8456 0.02908
+ 2023      0 211188 0.75585
+ 2023      1  37081 0.11526
+ 2023      2  19104 0.05937
+ 2023      3   8666 0.02802
+ 2023      4   3845 0.01226
+ 2023      5   9094 0.02925
+ Year  Group  Known  Injured  Proportion
+ 2020      1  32225    10171     0.32724
+ 2020      2  35623    14605     0.43160
+ 2023      1  36759    12352     0.35128
+ 2023      2  40189    18173     0.47037
+ Year  Group      N  Events     Raw  Weighted
+ 2020    All 260037   36102 0.13883   0.12425
+ 2020 Female 145963   20605 0.14117   0.13082
+ 2020   Male 114074   15497 0.13585   0.11678
+ 2020  45-54  56459    6667 0.11809   0.10684
+ 2020  55-64  72499   10283 0.14184   0.12338
+ 2020  65-74  76625   10386 0.13554   0.12580
+ 2020    75+  54454    8766 0.16098   0.15374
+ 2023    All 288978   40709 0.14087   0.12889
+ 2023 Female 158592   22803 0.14378   0.13455
+ 2023   Male 130386   17906 0.13733   0.12249
+ 2023  45-54  57857    6682 0.11549   0.10577
+ 2023  55-64  73725   10760 0.14595   0.13436
+ 2023  65-74  87316   12290 0.14075   0.13272
+ 2023    75+  70080   10977 0.15664   0.15000
+ Year  AgeBand  Health     N    Rate
+ 2020        0       1 12724 0.04487
+ 2020        0       2 19688 0.06832
+ 2020        0       3 16108 0.10774
+ 2020        0       4  5883 0.22808
+ 2020        0       5  1949 0.43641
+ 2020        1       1 13402 0.05150
+ 2020        1       2 24532 0.07297
+ 2020        1       3 21196 0.10993
+ 2020        1       4  9543 0.23954
+ 2020        1       5  3674 0.43428
+ 2020        2       1 11767 0.06370
+ 2020        2       2 26408 0.08288
+ 2020        2       3 24216 0.11476
+ 2020        2       4 10467 0.21913
+ 2020        2       5  3596 0.34562
+ 2020        3       1  6367 0.06616
+ Year    Feature  Level      N    Rate
+ 2020   Inactive      0 191742 0.09877
+ 2020   Inactive      1  67859 0.19158
+ 2020     Stroke      0 245716 0.11440
+ 2020     Stroke      1  13530 0.29913
+ 2020 Depression      0 212903 0.09201
+ 2020 Depression      1  46020 0.28101
+ 2020  Arthritis      0 152137 0.07798
+ 2020  Arthritis      1 106427 0.19653
+ 2020   Diabetes      0 214624 0.11051
+ 2020   Diabetes      1  44967 0.18605
+ 2020    Hearing      0 229729 0.11342
+ 2020    Hearing      1  29303 0.22028
+ 2020     Vision      0 243604 0.11309
+ 2020     Vision      1  15564 0.28160
+ 2020  Cognition      0 234784 0.09896
+ 2020  Cognition      1  23760 0.35214
+Train / test / cases 208029 52008 28882 7220
+  Cohort         Model      N  Events    Rate    Mean     AUC      AP   Brier
+Internal     Age + sex  52008    7220 0.12612 0.12392 0.53368 0.13902 0.11008
+Internal    Shared BMI  52008    7220 0.12612 0.12391 0.55826 0.15793 0.10959
+Internal Full logistic  52008    7220 0.12612 0.12362 0.76658 0.39457 0.09328
+Internal       XGBoost  52008    7220 0.12612 0.12371 0.77226 0.39434 0.09301
+Temporal     Age + sex 288978   40709 0.12889 0.12510 0.54103 0.14125 0.11206
+Temporal    Shared BMI 288978   40709 0.12889 0.12597 0.56545 0.16574 0.11145
+Temporal Full logistic 288978   40709 0.12889 0.13195 0.78038 0.40146 0.09412
+Temporal       XGBoost 288978   40709 0.12889 0.13507 0.78333 0.40469 0.09377
+  Cohort      Model  Bin    N   Score  Observed
+Internal  Age + sex    1 5201 0.09932   0.11689
+Internal  Age + sex    2 5201 0.10792   0.10568
+Internal  Age + sex    3 5201 0.11331   0.09974
+Internal  Age + sex    4 5201 0.11850   0.12980
+Internal  Age + sex    5 5201 0.12377   0.15048
+Internal  Age + sex    6 5201 0.12920   0.13055
+Internal  Age + sex    7 5201 0.13463   0.11373
+Internal  Age + sex    8 5201 0.14087   0.13677
+Internal  Age + sex    9 5200 0.14714   0.15553
+Internal  Age + sex   10 5200 0.15811   0.14854
+Internal Shared BMI    1 5201 0.08696   0.10422
+Internal Shared BMI    2 5201 0.09889   0.08824
+Internal Shared BMI    3 5201 0.10678   0.12245
+Internal Shared BMI    4 5201 0.11384   0.11987
+Internal Shared BMI    5 5201 0.12058   0.12231
+Internal Shared BMI    6 5201 0.12733   0.12866
+  Cohort        Group      N  Events    Rate    Mean     AUC      AP   Brier
+Internal       Female  29104    4061 0.12978 0.13111 0.77898 0.40375 0.09463
+Internal         Male  22904    3159 0.12191 0.11519 0.76382 0.38396 0.09116
+Internal        45-64  25728    3384 0.12007 0.11410 0.77783 0.42140 0.08666
+Internal          65+  26280    3836 0.13488 0.13762 0.76001 0.35589 0.10222
+Internal     Complete  45370    6138 0.12060 0.12199 0.77027 0.38488 0.08986
+Internal Shared areas  50897    7044 0.12371 0.12234 0.77077 0.38655 0.09188
+Internal   Unweighted  52008    7220 0.13882 0.12380 0.75338 0.38833 0.10290
+Temporal       Female 158592   22803 0.13455 0.14242 0.78972 0.40965 0.09697
+Temporal         Male 130386   17906 0.12249 0.12677 0.77426 0.39790 0.09015
+Temporal        45-64 131582   17442 0.12046 0.12723 0.79870 0.42625 0.08598
+Temporal          65+ 157396   23267 0.13991 0.14532 0.76026 0.37704 0.10396
+Temporal     Complete 252902   34750 0.12457 0.13272 0.78434 0.40342 0.09084
+Temporal Shared areas 287424   40564 0.12890 0.13508 0.78333 0.40472 0.09378
+Temporal   Unweighted 288978   40709 0.14087 0.13577 0.76813 0.39814 0.10293
+  Cohort  Cut  Count    Flag    Sens    Spec     PPV    FP1000    FN1000
+Internal  0.1  18798 0.35366 0.71078 0.69788 0.25348 264.01224  36.47736
+Internal  0.2   9163 0.17508 0.50685 0.87280 0.36512 111.15334  62.19740
+Internal  0.3   4946 0.09770 0.36290 0.94058 0.46847  51.92936  80.35271
+Internal  0.5   1560 0.03400 0.16559 0.98499 0.61423  13.11652 105.23709
+Temporal  0.1 118212 0.39537 0.75921 0.65846 0.24751 297.51710  31.03645
+Temporal  0.2  59947 0.20440 0.56917 0.84957 0.35892 131.03707  55.53111
+Temporal  0.3  31741 0.11279 0.39647 0.92918 0.45307  61.68759  77.79151
+Temporal  0.5  10023 0.03849 0.17402 0.98156 0.58272  16.06255 106.46307
+                   Metric  Estimate      SE    Lower    Upper
+                Age + sex   0.54103 0.00349  0.53418  0.54788
+               Shared BMI   0.56545 0.00371  0.55818  0.57272
+            Full logistic   0.78038 0.00317  0.77416  0.78660
+                  XGBoost   0.78333 0.00312  0.77722  0.78943
+  AUC tree minus logistic   0.00294 0.00097  0.00105  0.00483
+               Recurrence   0.12889 0.00139  0.12617  0.13162
+Brier tree minus logistic  -0.00035 0.00014 -0.00062 -0.00008
+Tree score minus observed   0.00618 0.00127  0.00370  0.00866
+     Model  Ages  N  Events    Rate    Mean     AUC      AP   Brier
+ Age + sex   45+ 80       4 0.05000 0.13824 0.33717 0.04755 0.05624
+ Age + sex 45-79 72       4 0.05556 0.13628 0.37316 0.05947 0.05979
+Shared BMI   45+ 80       4 0.05000 0.12870 0.47368 0.07230 0.05410
+Shared BMI 45-79 72       4 0.05556 0.12716 0.49632 0.08796 0.05784
+ Recurrent  N    Q1  Median    Q3
+         0 76 16.75    18.0 21.00
+         1  4 13.00    16.5 17.75
+ConfidenceInterval(low=0.013789393976344369, high=0.12309873644363983)
+Largest SHAP residual 2.3841858e-06
+   Feature  MeanAbs
+       Age  0.05062
+    Female  0.05113
+       BMI  0.04289
+   General  0.06571
+  Physical  0.24151
+    Mental  0.14990
+  Inactive  0.01698
+    Stroke  0.04906
+Depression  0.20176
+ Arthritis  0.19192
+  Diabetes  0.01079
+   Hearing  0.03962
+    Vision  0.02517
+ Cognition  0.08640
+   Walking  0.43592
+  Dressing  0.03805
+       Feature   MeanAbs
+14     Walking  0.435920
+4     Physical  0.241505
+8   Depression  0.201764
+9    Arthritis  0.191917
+5       Mental  0.149898
+13   Cognition  0.086399
+3      General  0.065713
+1       Female  0.051127
+All tables and plots are in /home/user/workspace/falls_run/RESULTS/baseline
+Dashboard: /home/user/workspace/falls_run/RESULTS/baseline/Dashboard-AR.html
+
+Stage tests/compare.py
+All 17 CSV comparisons and 36 figure presence checks passed.
+
+Stage src/age.js
+
+Stage src/cost.js
+
+Stage benchmark.py
+Starting the fall history analysis. Large survey files can take a few minutes.
+      Name      Field  Start2020  Start2023  Width
+     State     _STATE          1          1      2
+   Stratum     _STSTR       1410       1410      6
+    Weight    _LLCPWT       1751       1749     10
+       Age     _AGE80       1983       2068      2
+       Sex     SEXVAR         91         88      1
+       BMI      _BMI5       1997       2082      4
+     Falls   FALL12MN        226        221      2
+    Injury FALLINJ4/5        228        223      2
+   General    GENHLTH        101        101      1
+  Physical   PHYSHLTH        102        102      2
+    Mental   MENTHLTH        104        104      2
+  Exercise   EXERANY2        112        113      1
+    Stroke   CVDSTRK3        117        140      1
+Depression   ADDEPEV3        124        146      1
+ Arthritis   HAVARTH4        123        148      1
+  Diabetes   DIABETE4        126        149      1
+Reading BRFSS 2020 and 2023 ...
+ Year  Total  Blank  Unknown  Refused  Under45  Eligible  Events  InjuryConflicts
+ 2020 401958 137808     3024      448      641    260037   36102              159
+ 2023 433323 140827     2560      449      509    288978   40709               74
+ Year    Feature  Count  Fraction
+ 2020        Age      0   0.00000
+ 2020     Female      0   0.00000
+ 2020        BMI  18495   0.07112
+ 2020    General    631   0.00243
+ 2020   Physical   5804   0.02232
+ 2020     Mental   4797   0.01845
+ 2020   Inactive    436   0.00168
+ 2020     Stroke    791   0.00304
+ 2020 Depression   1114   0.00428
+ 2020  Arthritis   1473   0.00566
+ 2020   Diabetes    446   0.00172
+ 2020    Hearing   1005   0.00386
+ 2020     Vision    869   0.00334
+ 2020  Cognition   1493   0.00574
+ 2020    Walking   1049   0.00403
+ 2020   Dressing    361   0.00139
+ Year  Falls      N   Share
+ 2020      0 191433 0.75967
+ 2020      1  32502 0.11608
+ 2020      2  17114 0.05848
+ 2020      3   7271 0.02553
+ 2020      4   3261 0.01116
+ 2020      5   8456 0.02908
+ 2023      0 211188 0.75585
+ 2023      1  37081 0.11526
+ 2023      2  19104 0.05937
+ 2023      3   8666 0.02802
+ 2023      4   3845 0.01226
+ 2023      5   9094 0.02925
+ Year  Group  Known  Injured  Proportion
+ 2020      1  32225    10171     0.32724
+ 2020      2  35623    14605     0.43160
+ 2023      1  36759    12352     0.35128
+ 2023      2  40189    18173     0.47037
+ Year  Group      N  Events     Raw  Weighted
+ 2020    All 260037   36102 0.13883   0.12425
+ 2020 Female 145963   20605 0.14117   0.13082
+ 2020   Male 114074   15497 0.13585   0.11678
+ 2020  45-54  56459    6667 0.11809   0.10684
+ 2020  55-64  72499   10283 0.14184   0.12338
+ 2020  65-74  76625   10386 0.13554   0.12580
+ 2020    75+  54454    8766 0.16098   0.15374
+ 2023    All 288978   40709 0.14087   0.12889
+ 2023 Female 158592   22803 0.14378   0.13455
+ 2023   Male 130386   17906 0.13733   0.12249
+ 2023  45-54  57857    6682 0.11549   0.10577
+ 2023  55-64  73725   10760 0.14595   0.13436
+ 2023  65-74  87316   12290 0.14075   0.13272
+ 2023    75+  70080   10977 0.15664   0.15000
+ Year  AgeBand  Health     N    Rate
+ 2020        0       1 12724 0.04487
+ 2020        0       2 19688 0.06832
+ 2020        0       3 16108 0.10774
+ 2020        0       4  5883 0.22808
+ 2020        0       5  1949 0.43641
+ 2020        1       1 13402 0.05150
+ 2020        1       2 24532 0.07297
+ 2020        1       3 21196 0.10993
+ 2020        1       4  9543 0.23954
+ 2020        1       5  3674 0.43428
+ 2020        2       1 11767 0.06370
+ 2020        2       2 26408 0.08288
+ 2020        2       3 24216 0.11476
+ 2020        2       4 10467 0.21913
+ 2020        2       5  3596 0.34562
+ 2020        3       1  6367 0.06616
+ Year    Feature  Level      N    Rate
+ 2020   Inactive      0 191742 0.09877
+ 2020   Inactive      1  67859 0.19158
+ 2020     Stroke      0 245716 0.11440
+ 2020     Stroke      1  13530 0.29913
+ 2020 Depression      0 212903 0.09201
+ 2020 Depression      1  46020 0.28101
+ 2020  Arthritis      0 152137 0.07798
+ 2020  Arthritis      1 106427 0.19653
+ 2020   Diabetes      0 214624 0.11051
+ 2020   Diabetes      1  44967 0.18605
+ 2020    Hearing      0 229729 0.11342
+ 2020    Hearing      1  29303 0.22028
+ 2020     Vision      0 243604 0.11309
+ 2020     Vision      1  15564 0.28160
+ 2020  Cognition      0 234784 0.09896
+ 2020  Cognition      1  23760 0.35214
+Fitting 1 survey LR
+Fitting 1 survey CART
+Fitting 1 survey RF
+Fitting 1 survey GNB
+Fitting 1 survey XGB
+Fitting 1 survey LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 1 raw LR
+Fitting 1 raw CART
+Fitting 1 raw RF
+Fitting 1 raw GNB
+Fitting 1 raw XGB
+Fitting 1 raw LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 1 weighted LR
+Fitting 1 weighted CART
+Fitting 1 weighted RF
+Fitting 1 weighted GNB
+Fitting 1 weighted XGB
+Fitting 1 weighted LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 1 ROS LR
+Fitting 1 ROS CART
+Fitting 1 ROS RF
+Fitting 1 ROS GNB
+Fitting 1 ROS XGB
+Fitting 1 ROS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 1 RUS LR
+Fitting 1 RUS CART
+Fitting 1 RUS RF
+Fitting 1 RUS GNB
+Fitting 1 RUS XGB
+Fitting 1 RUS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 1 SMOTENC LR
+Fitting 1 SMOTENC CART
+Fitting 1 SMOTENC RF
+Fitting 1 SMOTENC GNB
+Fitting 1 SMOTENC XGB
+Fitting 1 SMOTENC LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 2 survey LR
+Fitting 2 survey CART
+Fitting 2 survey RF
+Fitting 2 survey GNB
+Fitting 2 survey XGB
+Fitting 2 survey LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 2 raw LR
+Fitting 2 raw CART
+Fitting 2 raw RF
+Fitting 2 raw GNB
+Fitting 2 raw XGB
+Fitting 2 raw LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 2 weighted LR
+Fitting 2 weighted CART
+Fitting 2 weighted RF
+Fitting 2 weighted GNB
+Fitting 2 weighted XGB
+Fitting 2 weighted LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 2 ROS LR
+Fitting 2 ROS CART
+Fitting 2 ROS RF
+Fitting 2 ROS GNB
+Fitting 2 ROS XGB
+Fitting 2 ROS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 2 RUS LR
+Fitting 2 RUS CART
+Fitting 2 RUS RF
+Fitting 2 RUS GNB
+Fitting 2 RUS XGB
+Fitting 2 RUS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 2 SMOTENC LR
+Fitting 2 SMOTENC CART
+Fitting 2 SMOTENC RF
+Fitting 2 SMOTENC GNB
+Fitting 2 SMOTENC XGB
+Fitting 2 SMOTENC LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 3 survey LR
+Fitting 3 survey CART
+Fitting 3 survey RF
+Fitting 3 survey GNB
+Fitting 3 survey XGB
+Fitting 3 survey LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 3 raw LR
+Fitting 3 raw CART
+Fitting 3 raw RF
+Fitting 3 raw GNB
+Fitting 3 raw XGB
+Fitting 3 raw LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 3 weighted LR
+Fitting 3 weighted CART
+Fitting 3 weighted RF
+Fitting 3 weighted GNB
+Fitting 3 weighted XGB
+Fitting 3 weighted LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 3 ROS LR
+Fitting 3 ROS CART
+Fitting 3 ROS RF
+Fitting 3 ROS GNB
+Fitting 3 ROS XGB
+Fitting 3 ROS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 3 RUS LR
+Fitting 3 RUS CART
+Fitting 3 RUS RF
+Fitting 3 RUS GNB
+Fitting 3 RUS XGB
+Fitting 3 RUS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 3 SMOTENC LR
+Fitting 3 SMOTENC CART
+Fitting 3 SMOTENC RF
+Fitting 3 SMOTENC GNB
+Fitting 3 SMOTENC XGB
+Fitting 3 SMOTENC LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 4 survey LR
+Fitting 4 survey CART
+Fitting 4 survey RF
+Fitting 4 survey GNB
+Fitting 4 survey XGB
+Fitting 4 survey LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 4 raw LR
+Fitting 4 raw CART
+Fitting 4 raw RF
+Fitting 4 raw GNB
+Fitting 4 raw XGB
+Fitting 4 raw LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 4 weighted LR
+Fitting 4 weighted CART
+Fitting 4 weighted RF
+Fitting 4 weighted GNB
+Fitting 4 weighted XGB
+Fitting 4 weighted LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 4 ROS LR
+Fitting 4 ROS CART
+Fitting 4 ROS RF
+Fitting 4 ROS GNB
+Fitting 4 ROS XGB
+Fitting 4 ROS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 4 RUS LR
+Fitting 4 RUS CART
+Fitting 4 RUS RF
+Fitting 4 RUS GNB
+Fitting 4 RUS XGB
+Fitting 4 RUS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 4 SMOTENC LR
+Fitting 4 SMOTENC CART
+Fitting 4 SMOTENC RF
+Fitting 4 SMOTENC GNB
+Fitting 4 SMOTENC XGB
+Fitting 4 SMOTENC LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 5 survey LR
+Fitting 5 survey CART
+Fitting 5 survey RF
+Fitting 5 survey GNB
+Fitting 5 survey XGB
+Fitting 5 survey LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 5 raw LR
+Fitting 5 raw CART
+Fitting 5 raw RF
+Fitting 5 raw GNB
+Fitting 5 raw XGB
+Fitting 5 raw LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 5 weighted LR
+Fitting 5 weighted CART
+Fitting 5 weighted RF
+Fitting 5 weighted GNB
+Fitting 5 weighted XGB
+Fitting 5 weighted LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 5 ROS LR
+Fitting 5 ROS CART
+Fitting 5 ROS RF
+Fitting 5 ROS GNB
+Fitting 5 ROS XGB
+Fitting 5 ROS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 5 RUS LR
+Fitting 5 RUS CART
+Fitting 5 RUS RF
+Fitting 5 RUS GNB
+Fitting 5 RUS XGB
+Fitting 5 RUS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 5 SMOTENC LR
+Fitting 5 SMOTENC CART
+Fitting 5 SMOTENC RF
+Fitting 5 SMOTENC GNB
+Fitting 5 SMOTENC XGB
+Fitting 5 SMOTENC LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 0 survey LR
+Fitting 0 survey CART
+Fitting 0 survey RF
+Fitting 0 survey GNB
+Fitting 0 survey XGB
+Fitting 0 survey LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 0 raw LR
+Fitting 0 raw CART
+Fitting 0 raw RF
+Fitting 0 raw GNB
+Fitting 0 raw XGB
+Fitting 0 raw LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 0 weighted LR
+Fitting 0 weighted CART
+Fitting 0 weighted RF
+Fitting 0 weighted GNB
+Fitting 0 weighted XGB
+Fitting 0 weighted LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 0 ROS LR
+Fitting 0 ROS CART
+Fitting 0 ROS RF
+Fitting 0 ROS GNB
+Fitting 0 ROS XGB
+Fitting 0 ROS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 0 RUS LR
+Fitting 0 RUS CART
+Fitting 0 RUS RF
+Fitting 0 RUS GNB
+Fitting 0 RUS XGB
+Fitting 0 RUS LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Fitting 0 SMOTENC LR
+Fitting 0 SMOTENC CART
+Fitting 0 SMOTENC RF
+Fitting 0 SMOTENC GNB
+Fitting 0 SMOTENC XGB
+Fitting 0 SMOTENC LGBM
+/home/user/workspace/falls_run/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+     arm model      auc       ap    brier       F1      MCC   seconds
+     raw   XGB 0.785406 0.411464 0.093681 0.438281 0.346662  1.541844
+     raw  LGBM 0.785442 0.410906 0.093700 0.438224 0.346709  2.481932
+     ROS   XGB 0.785345 0.410728 0.201747 0.234590 0.062922  2.573441
+weighted   XGB 0.785451 0.410474 0.201567 0.234892 0.065178  1.590812
+     ROS  LGBM 0.785595 0.410303 0.201734 0.237486 0.075663  4.134311
+weighted  LGBM 0.785476 0.410075 0.201634 0.237749 0.076580  2.611186
+     RUS   XGB 0.785040 0.406362 0.202246 0.234648 0.063569  0.413426
+     RUS  LGBM 0.785488 0.405727 0.202551 0.237434 0.074860  0.848381
+  survey   XGB 0.783326 0.404694 0.093774 0.440228 0.347947  1.361209
+  survey  LGBM 0.782870 0.403941 0.093848 0.437740 0.344848  2.138463
+     raw    RF 0.784171 0.403491 0.094164 0.434912 0.342938  8.547871
+     raw    LR 0.780574 0.403203 0.094298 0.438079 0.345233  0.540994
+weighted    LR 0.780851 0.402785 0.198688 0.228354      NaN  0.486321
+     ROS    LR 0.780869 0.402690 0.198933 0.228354      NaN  0.621104
+     RUS    LR 0.780782 0.402668 0.198882 0.228354      NaN  0.166145
+weighted    RF 0.782002 0.401780 0.190139 0.235353 0.065599  9.661897
+  survey    LR 0.780383 0.401465 0.094123 0.440597 0.348325  0.536695
+     ROS    RF 0.781413 0.398671 0.192292 0.234691 0.063843 19.721972
+  survey    RF 0.782301 0.398401 0.094159 0.435612 0.342841  8.677351
+     RUS    RF 0.783216 0.397340 0.203333 0.234943 0.063625  2.065626
+ SMOTENC    LR 0.777332 0.393044 0.200995 0.228354      NaN  0.923642
+ SMOTENC    RF 0.772662 0.384155 0.169229 0.245521 0.099558 21.501180
+ SMOTENC   XGB 0.769118 0.383463 0.158493 0.246449 0.099028  2.504974
+weighted  CART 0.774959 0.381090 0.203621 0.228354      NaN  0.452966
+     raw  CART 0.776008 0.380669 0.095469 0.428723 0.334645  0.476243
+     ROS  CART 0.774201 0.376799 0.203232 0.228354      NaN  1.148854
+  survey   GNB 0.772291 0.375052 0.183178 0.412535 0.316571  0.086006
+     RUS  CART 0.772583 0.373824 0.206245 0.228354      NaN  0.113957
+ SMOTENC   GNB 0.772537 0.373457 0.213461 0.389631 0.296778  0.173346
+ SMOTENC  LGBM 0.750298 0.373408 0.134339 0.274706 0.150590  4.229373
+     raw   GNB 0.771629 0.372284 0.186369 0.408877 0.312986  0.082095
+weighted   GNB 0.771618 0.371546 0.214348 0.391083 0.297290  0.123092
+     ROS   GNB 0.771621 0.371451 0.214420 0.391378 0.297855  0.194931
+     RUS   GNB 0.771613 0.370925 0.214467 0.391066 0.297341  0.023341
+  survey  CART 0.765799 0.364944 0.096995 0.421481 0.324793  0.464126
+ SMOTENC  CART 0.737635 0.335973 0.172397 0.255550 0.116004  1.245783
+Finished /home/user/workspace/falls_run/RESULTS/benchmark
+
+Stage verify.py
+All full-run checks passed.
