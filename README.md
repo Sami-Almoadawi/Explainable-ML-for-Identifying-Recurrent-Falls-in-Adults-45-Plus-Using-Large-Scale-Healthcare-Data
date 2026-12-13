@@ -121,4 +121,4 @@ Self-reported cross-sectional histories cannot establish future prediction or ca
 
 [Full bibliography](references/references.txt) · [Data attribution](analysis/benchmark/code/data/raw/NOTICE.md) · [Terms](LICENSE) · [Citation](CITATION.cff)
 
-The team should verify all claims and follow course rules for AI disclosure. Generative AI assisted with code, execution, visualizations, drafting and checking. The original benchmark was run in another AI environment. The release documents a separate computational rerun. The archived phase reports preserve earlier analyses. Use the manuscript in reports/ for the integrated interpretation.
+The release documents a separate computational rerun. The archived phase reports preserve earlier analyses. Use the manuscript in reports/ for the integrated interpretation.
