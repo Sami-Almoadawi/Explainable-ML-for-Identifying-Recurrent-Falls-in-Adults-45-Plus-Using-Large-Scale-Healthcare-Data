@@ -1,20 +1,21 @@
 \clearpage
-\section*{4   Experimental design}
-\subsection*{4.1   Training and evaluation boundaries}
-The initial baseline analysis used a stratified 80/20 split within 2020. The internal test comprised 52,008 responses, including 7,220 cases. The main experiment used five stratified folds in 2020, followed by one full-development refit per configuration. The 2023 wave supplied the temporal assessment. No 2023 label set a calibration coefficient, training weight or operating threshold. Earlier inspections of 2023 informed the research questions, so these comparisons remain exploratory.\par
-\captionof{table}{Analytical workflow and checks at the boundary of each step.}
-{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.4434\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}}\arrayrulecolor{headrulegreen}\toprule
-\rowcolor{headerfill}\textbf{Stage} & \textbf{Operation} & \textbf{Verification}\\[1.6pt]
-Input & Read the two CDC archives & Check SHA-256 and field offsets\\[1.6pt]
-\rowcolor{black!3}Cohort & Decode age and past falls & Reconcile exclusions and events\\[1.6pt]
-Training fold & Impute, scale and balance & Keep held-out rows unchanged\\[1.6pt]
-\rowcolor{black!3}Development & Collect out-of-fold scores & One score per eligible record\\[1.6pt]
-Calibration & Compare three score mappings & Freeze Brier choice and cutoff\\[1.6pt]
-\rowcolor{black!3}Evaluation & Apply the 2020 refits to 2023 & Use common weights and rows\\[1.6pt]
-Interpretation & Inspect contributions and errors & Compare subgroup denominators\\[1.6pt]
+\phantomsection\hypertarget{Section4}{}\pdfbookmark[0]{4   Experimental design}{bmSection4}\section*{4   Experimental design}
+\phantomsection\hypertarget{Section4_1}{}\pdfbookmark[1]{4.1   Training and evaluation boundaries}{bmSection4_1}\subsection*{4.1   Training and evaluation boundaries}
+\jump{Table2}{Table 2} summarizes the workflow. The initial baseline analysis used a stratified 80/20 split within 2020. The internal test comprised 52,008 responses, including 7,220 cases. The main experiment used five stratified folds in 2020, followed by one full-development refit per configuration. The 2023 wave supplied the temporal assessment. No 2023 label set a calibration coefficient, training weight or operating threshold. Earlier inspections of 2023 informed the research questions, so these comparisons remain exploratory.\par
+\par\noindent\begin{minipage}{\linewidth}\hypertarget{Table2}{}\captionof{table}{Analytical workflow and checks at the boundary of each step.}
+{\setlength{\tabcolsep}{3pt}\fontsize{9.5bp}{11.9bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.17\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.43\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.4\linewidth-2\tabcolsep\relax}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textcolor{headerink}{\textbf{Stage}} & \textcolor{headerink}{\textbf{Operation}} & \textcolor{headerink}{\textbf{Verification}}\\[2.6pt]
+Input & Read the two CDC archives & Check digests and field offsets\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}Cohort & Decode age and past falls & Reconcile exclusions and events\\[2.6pt]
+Training fold & Impute, scale and balance & Keep held-out rows unchanged\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}Development & Collect out-of-fold scores & One score per eligible record\\[2.6pt]
+Calibration & Compare three score mappings & Freeze Brier choice and cutoff\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}Evaluation & Apply the 2020 refits to 2023 & Use common weights and rows\\[2.6pt]
+Interpretation & Inspect contributions and errors & Compare subgroup denominators\\[2.6pt]
 \bottomrule\end{tabular}\par}\smallskip
-\subsection*{4.2   Predictors and preprocessing}
+\end{minipage}\par
+\phantomsection\hypertarget{Section4_2}{}\pdfbookmark[1]{4.2   Predictors and preprocessing}{bmSection4_2}\subsection*{4.2   Predictors and preprocessing}
 The 17 inputs comprise age, recorded sex, BMI, general health, physically and mentally unhealthy days, inactivity, stroke, depressive disorder, arthritis, diabetes, hearing, vision, cognition, walking, dressing and independent errands. The age field is capped at 80. We recoded unknown or refused responses as missing. The data dictionary records field names, positions and coding differences.\par
 Training medians supplied missing values. For categorical fields whose median was not observed we used the training mode. We fitted scaling on training data only. In 2023, BMI was missing in 18,048 responses and 36,076 respondents lacked at least one original input. Imputation preserved rows but could not restore unobserved information.\par
-\subsection*{4.3   Computing scale}
-The raw surveys contained 835,281 responses. The analysis streamed selected byte ranges and held the reduced feature matrices in memory. A single CPU host sufficed. The experiment demonstrates large-scale tabular processing and repeated evaluation without making a claim about distributed computing.\par
+\phantomsection\hypertarget{Section4_3}{}\pdfbookmark[1]{4.3   Computing scale}{bmSection4_3}\subsection*{4.3   Computing scale}
+The raw surveys contained 835,281 responses. The analysis streamed selected byte ranges and held the reduced feature matrices in memory. One computer with a central processing unit~(CPU) sufficed. The experiment demonstrates large-scale tabular processing and repeated evaluation without making a claim about distributed computing.\par

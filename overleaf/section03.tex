@@ -1,18 +1,19 @@
 \clearpage
-\section*{3   Data sources and processing}
-\subsection*{3.1   Why these releases?}
-BRFSS 2020 and 2023 include the same past-year count item, FALL12MN, with compatible core predictors [1, 2]. They provide a three-year separation without linking individuals. The archived 2022 codebook lacks that count field. We fixed the releases for comparability and reproducibility. We make no claim that later files are unavailable. A later compatible wave would be valuable for confirmation.\par
-\captionof{table}{Cohort accounting for the two survey waves.}
-{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.4434\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}>{\raggedright\arraybackslash}p{0.2603\linewidth}}\arrayrulecolor{headrulegreen}\toprule
-\rowcolor{headerfill}\textbf{Stage} & \textbf{2020} & \textbf{2023}\\[1.6pt]
-Original responses & 401,958 & 433,323\\[1.6pt]
-\rowcolor{black!3}Blank count or survey skip & 137,808 & 140,827\\[1.6pt]
-Unknown count & 3,024 & 2,560\\[1.6pt]
-\rowcolor{black!3}Refused count & 448 & 449\\[1.6pt]
-Valid count, age below 45 & 641 & 509\\[1.6pt]
-\rowcolor{black!3}Eligible responses & 260,037 & 288,978\\[1.6pt]
-Recurrent cases within eligible responses & 36,102 & 40,709\\[1.6pt]
+\phantomsection\hypertarget{Section3}{}\pdfbookmark[0]{3   Data sources and processing}{bmSection3}\section*{3   Data sources and processing}
+\phantomsection\hypertarget{Section3_1}{}\pdfbookmark[1]{3.1   Why these releases?}{bmSection3_1}\subsection*{3.1   Why these releases?}
+BRFSS 2020 and 2023 include the same past-year count item, FALL12MN, with compatible core predictors~\mbox{\jump{Ref1}{[1},~\jump{Ref2}{2]}}. They provide a three-year separation without linking individuals. We fixed the releases for comparability and reproducibility. We make no claim that later files are unavailable. A later compatible wave would be valuable for confirmation. \jump{Table1}{Table 1} traces the exclusions.\par
+\par\noindent\begin{minipage}{\linewidth}\hypertarget{Table1}{}\captionof{table}{Cohort accounting for the two survey waves.}
+{\setlength{\tabcolsep}{3pt}\fontsize{9.5bp}{11.9bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.52\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.24\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.24\linewidth-2\tabcolsep\relax}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textcolor{headerink}{\textbf{Stage}} & \textcolor{headerink}{\textbf{2020}} & \textcolor{headerink}{\textbf{2023}}\\[2.6pt]
+Original responses & 401,958 & 433,323\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}Blank count or survey skip & 137,808 & 140,827\\[2.6pt]
+Unknown count & 3,024 & 2,560\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}Refused count & 448 & 449\\[2.6pt]
+Valid count, age below 45 & 641 & 509\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}Eligible responses & 260,037 & 288,978\\[2.6pt]
+Recurrent cases within eligible responses & 36,102 & 40,709\\[2.6pt]
 \bottomrule\end{tabular}\par}\smallskip
-We verified the input digests and read fixed-width records using year-specific field positions. Code 88 means no falls. Counts of 1 through 76 are valid. Blank responses include survey routing. Treating all blanks as either noncases or item refusals would distort the sample. We excluded injury fields from the predictors because they depend on fall history.\par
-\par\smallskip\noindent\includegraphics[width=.98\linewidth]{figures/cohort.pdf}\par\captionof{figure}{Response counts and the five highest missing-input fractions in the 2023 analytic sample. BMI denotes body mass index. Physical and Mental count days of poor health.}\smallskip
+\end{minipage}\par
+We verified the input digests and read fixed-width records using year-specific field positions. Code 88 means no falls. Counts of 1 through 76 are valid. Blank responses include survey routing. Treating all blanks as either noncases or item refusals would distort the sample. We excluded injury fields from the predictors because they depend on fall history. \jump{Figure1}{Figure 1} shows missingness, including body mass index~(BMI).\par
+\par\smallskip\noindent\begin{minipage}{\linewidth}\hypertarget{Figure1}{}\includegraphics[width=\linewidth]{figures/cohort.pdf}\par\captionof{figure}{Response counts and the five highest missing-input fractions in the 2023 analytic sample. Physical and Mental count days of poor health.}\end{minipage}\par
 There were 549,015 eligible responses and 76,811 recurrent cases across years. These totals count survey records. There is no verified cross-wave identity link. The weighted share reporting recurrence was 12.42\% in 2020 and 12.89\% in 2023, compared with unweighted shares of 13.88\% and 14.09\%.\par

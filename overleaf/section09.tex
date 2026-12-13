@@ -1,16 +1,18 @@
 \clearpage
-\section*{9   Dimensionality and incremental value}
-\subsection*{9.1   Principal component analysis}
-Weighted principal component analysis (PCA) used centered and scaled measured inputs. Each training fold supplied its own means, scales and correlation matrix. We retained the fewest components explaining at least 90\% of variance. The first component mainly reflected general health, walking difficulty and poor physical health days. The 2020 refit required 20 of 24 components for 91.52\% variance retention.\par
-\par\smallskip\noindent\includegraphics[width=.98\linewidth]{figures/pca.pdf}\par\captionof{figure}{Cumulative variance and selected component loadings. Red denotes positive and blue negative correlations with each component. The overall sign of any component is arbitrary.}\smallskip
-\captionof{table}{Class-weighted XGBoost after Platt calibration. Each variant has its own 2020 F1 cutoff.}
-{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.241\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}}\arrayrulecolor{headrulegreen}\toprule
-\rowcolor{headerfill}\textbf{Inputs} & \textbf{AUROC} & \textbf{AP} & \textbf{Brier} & \textbf{F1} & \textbf{Recall}\\[1.6pt]
-Original 17 & 0.78545 & 0.41047 & 0.09328 & 0.44218 & 0.56714\\[1.6pt]
-\rowcolor{black!3}17 plus 7 derived & 0.78583 & 0.41079 & 0.09326 & 0.44527 & 0.54605\\[1.6pt]
-24 measured & 0.78580 & 0.41186 & 0.09316 & 0.44640 & 0.53892\\[1.6pt]
-\rowcolor{black!3}33 combined & 0.78702 & 0.41301 & 0.09303 & 0.44716 & 0.54170\\[1.6pt]
-20 components & 0.78077 & 0.40067 & 0.09401 & 0.44374 & 0.54376\\[1.6pt]
+\phantomsection\hypertarget{Section9}{}\pdfbookmark[0]{9   Dimensionality and incremental value}{bmSection9}\section*{9   Dimensionality and incremental value}
+\phantomsection\hypertarget{Section9_1}{}\pdfbookmark[1]{9.1   Principal component analysis}{bmSection9_1}\subsection*{9.1   Principal component analysis}
+We centered and scaled the 24 measured inputs for weighted principal component analysis~(PCA). \jump{Figure6}{Figure 6} shows the loadings for the first principal component~(PC1) through the fifth~(PC5). Each training fold supplied its own means, scales and correlation matrix. We retained the fewest components explaining at least 90\% of variance. The first component mainly reflected general health, walking difficulty and poor physical health days. The 2020 refit required 20 of 24 components for 91.52\% variance retention.\par
+\par\smallskip\noindent\begin{minipage}{\linewidth}\hypertarget{Figure6}{}\includegraphics[width=\linewidth]{figures/pca.pdf}\par\captionof{figure}{Cumulative variance and selected component loadings. Red denotes positive and blue negative correlations with each component. The overall sign of any component is arbitrary.}\end{minipage}\par
+\phantomsection\hypertarget{Section9_2}{}\pdfbookmark[1]{9.2   Is more information useful?}{bmSection9_2}\subsection*{9.2   Is more information useful?}
+\jump{Table5}{Table 5} compares the input sets at their respective development cutoffs.\par
+\par\noindent\begin{minipage}{\linewidth}\hypertarget{Table5}{}\captionof{table}{Class-weighted XGBoost after Platt calibration. Each variant has its own 2020 F1 cutoff.}
+{\setlength{\tabcolsep}{3pt}\fontsize{9.5bp}{11.9bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.25\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textcolor{headerink}{\textbf{Inputs}} & \textcolor{headerink}{\textbf{AUROC}} & \textcolor{headerink}{\textbf{AP}} & \textcolor{headerink}{\textbf{Brier}} & \textcolor{headerink}{\textbf{F1}} & \textcolor{headerink}{\textbf{Recall}}\\[2.6pt]
+Original 17 & 0.78545 & 0.41047 & 0.09328 & 0.44218 & 0.56714\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}17 plus 7 derived & 0.78583 & 0.41079 & 0.09326 & 0.44527 & 0.54605\\[2.6pt]
+24 measured & 0.78580 & 0.41186 & 0.09316 & 0.44640 & 0.53892\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}33 combined & 0.78702 & 0.41301 & 0.09303 & 0.44716 & 0.54170\\[2.6pt]
+20 components & 0.78077 & 0.40067 & 0.09401 & 0.44374 & 0.54376\\[2.6pt]
 \bottomrule\end{tabular}\par}\smallskip
-\subsection*{9.2   Is more information useful?}
+\end{minipage}\par
 The combined model improved AUROC by 0.00157 (95\% interval 0.00068 to 0.00246, adjusted p = 0.0146). Its F1 gain did not survive correction across 36 comparisons (p = 0.0985). Sensitivity declined by 2.54 points. PCA reduced AUROC by 0.00504 versus the measured inputs. Retaining variance does not guarantee retention of outcome information. The 17-input rule therefore remains the primary reference. The repository includes parallel LR results and summaries of all 78 feature-study fits, including 18 targeted refits.\par

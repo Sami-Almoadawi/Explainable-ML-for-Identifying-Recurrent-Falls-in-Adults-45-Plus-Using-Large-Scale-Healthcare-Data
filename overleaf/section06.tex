@@ -1,18 +1,19 @@
 \clearpage
-\section*{6   Discrimination and probability calibration}
-\subsection*{6.1   How performance was assessed}
-AUROC measures how often a score ranks a case above a comparison response, giving half credit for ties. Average precision (AP) summarizes precision over recall increments. Weighted prevalence provides the no-skill reference for precision. Brier loss is the survey-weighted mean squared difference between a probability and its binary outcome. Smaller values indicate lower error.\par
-\captionof{table}{Survey-weighted training and evaluation on the 2023 wave before recalibration. Recall and F1 use 0.20.}
-{\setlength{\tabcolsep}{1.5pt}\fontsize{9.4bp}{11.8bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.241\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}>{\raggedright\arraybackslash}p{0.1446\linewidth}}\arrayrulecolor{headrulegreen}\toprule
-\rowcolor{headerfill}\textbf{Classifier} & \textbf{AUROC} & \textbf{AP} & \textbf{Brier} & \textbf{Recall} & \textbf{F1}\\[1.6pt]
-LR & 0.7804 & 0.4015 & 0.0941 & 0.5299 & 0.4406\\[1.6pt]
-\rowcolor{black!3}CART & 0.7658 & 0.3649 & 0.0970 & 0.5396 & 0.4215\\[1.6pt]
-RF & 0.7823 & 0.3984 & 0.0942 & 0.5821 & 0.4356\\[1.6pt]
-\rowcolor{black!3}GNB & 0.7723 & 0.3751 & 0.1832 & 0.6066 & 0.4125\\[1.6pt]
-XGBoost & 0.7833 & 0.4047 & 0.0938 & 0.5692 & 0.4402\\[1.6pt]
-\rowcolor{black!3}LightGBM & 0.7829 & 0.4039 & 0.0938 & 0.5646 & 0.4377\\[1.6pt]
+\phantomsection\hypertarget{Section6}{}\pdfbookmark[0]{6   Discrimination and probability calibration}{bmSection6}\section*{6   Discrimination and probability calibration}
+\phantomsection\hypertarget{Section6_1}{}\pdfbookmark[1]{6.1   How performance was assessed}{bmSection6_1}\subsection*{6.1   How performance was assessed}
+\jump{Table3}{Table 3} compares the six classifiers. AUROC measures the probability of ranking a case higher than a noncase, with half credit for ties. Average precision~(AP) summarizes precision over recall increments. Weighted prevalence provides the no-skill reference for precision. Brier loss is the survey-weighted mean squared difference between a probability and its binary outcome. The harmonic mean of precision and recall is the equally weighted F-measure~(F1).\par
+\par\noindent\begin{minipage}{\linewidth}\hypertarget{Table3}{}\captionof{table}{Survey-weighted training and evaluation on the 2023 wave before recalibration. Recall and F1 use 0.20.}
+{\setlength{\tabcolsep}{3pt}\fontsize{9.5bp}{11.9bp}\selectfont\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.25\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr 0.15\linewidth-2\tabcolsep\relax}}\arrayrulecolor{headrulegreen}\toprule
+\rowcolor{headerfill}\textcolor{headerink}{\textbf{Classifier}} & \textcolor{headerink}{\textbf{AUROC}} & \textcolor{headerink}{\textbf{AP}} & \textcolor{headerink}{\textbf{Brier}} & \textcolor{headerink}{\textbf{Recall}} & \textcolor{headerink}{\textbf{F1}}\\[2.6pt]
+LR & 0.7804 & 0.4015 & 0.0941 & 0.5299 & 0.4406\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}CART & 0.7658 & 0.3649 & 0.0970 & 0.5396 & 0.4215\\[2.6pt]
+RF & 0.7823 & 0.3984 & 0.0942 & 0.5821 & 0.4356\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}GNB & 0.7723 & 0.3751 & 0.1832 & 0.6066 & 0.4125\\[2.6pt]
+XGBoost & 0.7833 & 0.4047 & 0.0938 & 0.5692 & 0.4402\\[2.6pt]
+\rowcolor[HTML]{F5F8F7}LightGBM & 0.7829 & 0.4039 & 0.0938 & 0.5646 & 0.4377\\[2.6pt]
 \bottomrule\end{tabular}\par}\smallskip
-\subsection*{6.2   Choosing the probability mapping}
-We compared unchanged scores, logistic recalibration of clipped log odds (Platt scaling) and isotonic regression. A calibration fold used scores from the other four folds. The underlying learners share observations, so these development estimates are not fully nested. We minimized pooled weighted Brier loss among 108 variants and fitted the final mapping to all out-of-fold scores.\par
-\par\smallskip\noindent\includegraphics[width=.98\linewidth]{figures/performance.pdf}\par\captionof{figure}{Class-weighted XGBoost on 2023. The dashed lines represent chance ranking, the base rate and perfect calibration. Points on the right summarize ten equal-width bins.}\smallskip
+\end{minipage}\par
+\phantomsection\hypertarget{Section6_2}{}\pdfbookmark[1]{6.2   Choosing the probability mapping}{bmSection6_2}\subsection*{6.2   Choosing the probability mapping}
+\jump{Figure3}{Figure 3} shows the receiver operating characteristic~(ROC) curve, precision and calibration. We compared unchanged scores, logistic recalibration of clipped log odds (Platt scaling) and isotonic regression. A calibration fold used scores from the other four folds. Base models share training observations, so this comparison is not fully nested. We minimized pooled weighted Brier loss among 108 variants and fitted the final mapping to all out-of-fold scores.\par
+\par\smallskip\noindent\begin{minipage}{\linewidth}\hypertarget{Figure3}{}\includegraphics[width=\linewidth]{figures/performance.pdf}\par\captionof{figure}{Class-weighted XGBoost on 2023. The dashed lines represent chance ranking, the base rate and perfect calibration. Points on the right summarize ten equal-width bins.}\end{minipage}\par
 The development choice was class-weighted XGBoost with Platt scaling. Its temporal AUROC was 0.78545 (95\% interval 0.77931 to 0.79160) and AP was 0.41047. Brier loss fell from 0.20157 to 0.09328. The monotone mapping improved probabilities while preserving the ranking.\par
