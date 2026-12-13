@@ -1,0 +1,21 @@
+name: Restore verified project v1.0
+on:
+  push:
+    paths: ['.github/workflows/restore-v1.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify bundle and publish exact release commit without overwriting refs
+        run: |
+          set -eu
+          echo '7c1e92aa27d170ae117ba89af6cd7329374c425b846cdfbd931b916b290ebf71  Recurrent-Falls.bundle' | sha256sum -c -
+          git bundle verify Recurrent-Falls.bundle
+          git fetch --no-tags ./Recurrent-Falls.bundle refs/heads/main
+          test "$(git rev-parse FETCH_HEAD)" = '165f00c8067631481d770022d4535a65239855ae'
+          git ls-tree -r FETCH_HEAD | wc -l
+          git push --atomic origin FETCH_HEAD:refs/heads/release-v1 FETCH_HEAD:refs/tags/v1.0
