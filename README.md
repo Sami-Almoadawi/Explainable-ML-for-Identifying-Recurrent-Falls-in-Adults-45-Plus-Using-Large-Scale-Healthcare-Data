@@ -1,13 +1,14 @@
-# Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data
+# Identifying Self-Reported Recurrent Falls in Adults Aged 45 Years and Older: A Cross-Sectional Comparison of Classifiers in Two US Survey Waves
+
 
 **Taibah University · Information Systems · Big Data Analytics**  
-Abdullah Alanazi, Ahmad Silmi Alofi, Hassan Hashem, Ahmed Aljohani and Sami Al-moadawi
+Abdullah Alanazi, Ahmad Silmi Alofi, Hassan Hashem, Ahmed Aljohani and Sami Almoadawi
 
-[Read the report](reports/Falls-Report.pdf) · [View the slides](presentation/Falls-Presentation.pdf) · [Open the notebook](notebooks/Review.ipynb) · [Inspect the measurements](analysis/benchmark/code/data/data_dictionary.csv)
+[Report (PDF)](reports/Falls-Report.pdf) · [Word](reports/Falls-Report.docx) · [PowerPoint](presentation/Falls-Presentation.pptx) · [Overleaf ZIP](overleaf/Falls-Overleaf.zip) · [Python source and frozen model](falls_source.py)
 
 **549,015 eligible responses** · **76,811 recurrent cases** · **6 classifiers** · **6 training strategies** · **2020 development → 2023 evaluation**
 
-[Final audit](reports/Falls-Final-Audit.pdf) · [Full Linux execution](docs/evidence/README.md) · [Reconstructed metrics](docs/reconstruction.txt)
+[All 26 report tables and extended results](analysis/extension) · [Full Linux execution](docs/evidence/README.md) · [Reconstructed metrics](docs/reconstruction.txt)
 
 ## Research question
 
@@ -48,9 +49,19 @@ python run.py quick
 
 Quick trains survey-weighted logistic regression and XGBoost. Inspect `analysis/benchmark/runs/quick/benchmark/metrics.csv` at fold 0 and cutoff 0.20. Expected AUROCs are 0.78038 and 0.78333. This run leaves out recalibration and feature expansion.
 
-On Windows keep the one-worker setting for the full run. The calibration code uses fork when workers exceed one. Windows remains untested.
+On Windows keep the one-worker setting for the full run. The calibration code uses fork when workers exceed one. The Windows replication used separate checks. See the platform comparison below.
 
 For the full experiment, put Node.js on PATH for two supplementary checks. In the same environment use `python run.py full` or on Windows `.\.venv\Scripts\python.exe run.py full`. Use a fresh extraction for each full run. [Execution details and checks](docs/REPRODUCIBILITY.md) · [Clean-run comparison](docs/comparison.csv).
+
+## Python analysis and platform comparison
+
+Run `python falls_source.py` to verify 83 source modules and the frozen Linux model without fitting. Use `python falls_source.py --list` to inspect the module index and `python falls_source.py --show 8` to read the extended analysis. The [notebook](notebooks/Review.ipynb) offers a second entry point.
+
+The Linux reference selected class-weighted XGBoost with Platt scaling at 0.199205. The [Windows calibration](analysis/extension/windows-Calibration-Review.json) selected raw XGBoost with Platt scaling at 0.202987. Within-Windows checks passed. [Six benchmark files differed across platforms](analysis/extension/windows-comparison.csv). Keep each model with its own calibration and threshold. The [feature recheck](analysis/extension/windows-Features-Recheck.json) records the initial failure and subsequent checks.
+
+[Survey summaries](analysis/extension/stats.csv) · [Scoring policies](analysis/extension/policies.csv) · [Interaction ranking](analysis/extension/pairs.csv) · [Learning curves](analysis/extension/learning.csv) · [Prediction sets](analysis/extension/sets.csv)
+
+Run `python analysis/extension/verify_results.py` to check the extended aggregates. After a full Linux run, use `python analysis/extension/descriptive.py` and `python analysis/extension/six.py` in a fresh working copy to regenerate summaries. These commands overwrite corresponding CSVs. The exported table01–table26 CSVs preserve the manuscript's display precision, with blank cells for some merged headings. The Arabic dashboard is generated HTML. Python implements the analysis and Node.js supports supplementary checks.
 
 ## Project structure
 
@@ -69,8 +80,8 @@ Recurrent-Falls/
 ├── results/                  Aggregate audit tables
 ├── figures/                  Eight figures in SVG, PDF and PNG
 ├── reports/                  Final manuscript in Word and PDF
-├── overleaf/                 main.tex, sections and vector figures
-├── presentation/             PowerPoint and PDF
+├── overleaf/                 XeLaTeX archive, pages and vector figures
+├── presentation/             PowerPoint (older PDF archived)
 ├── notebooks/                Hosted or local notebook launcher
 ├── references/               Bibliography and links
 ├── docs/                     Execution evidence and limitations
@@ -119,6 +130,6 @@ Self-reported cross-sectional histories cannot establish future prediction or ca
 
 ## References and credit
 
-[Full bibliography](references/references.txt) · [Data attribution](analysis/benchmark/code/data/raw/NOTICE.md) · [Terms](LICENSE) · [Citation](CITATION.cff)
+[52 references](references/references.txt) · [Data attribution](analysis/benchmark/code/data/raw/NOTICE.md) · [Terms](LICENSE) · [Citation](CITATION.cff)
 
 The release documents a separate computational rerun. The archived phase reports preserve earlier analyses. Use the manuscript in reports/ for the integrated interpretation.
