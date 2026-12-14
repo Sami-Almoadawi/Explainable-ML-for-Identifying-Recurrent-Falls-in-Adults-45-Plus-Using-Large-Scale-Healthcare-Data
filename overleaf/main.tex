@@ -1,18 +1,18 @@
 % !TeX program = xelatex
 \documentclass[12pt,letterpaper]{article}
-\usepackage[margin=.72in,top=.73in,bottom=.66in,columnsep=.26in]{geometry}
+\usepackage[margin=.72in,top=.72in,bottom=.63in,columnsep=.26in]{geometry}
 \usepackage{fix-cm}\usepackage{fontspec}
-\setmainfont{LiberationSerif}[Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic,Ligatures=NoCommon]
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}[Ligatures=NoCommon]}{\setmainfont{LiberationSerif}[Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic,Ligatures=NoCommon]}
 \usepackage{amsmath,amssymb,booktabs,array,tabularx,graphicx,tikz,fancyhdr,url,multicol}
 \usepackage{colortbl,caption}
 \usepackage{needspace,longtable,enumitem}
-\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+
 \definecolor{ink}{HTML}{202C26}\definecolor{sea}{HTML}{235E34}\definecolor{gold}{HTML}{3D4541}
 \renewcommand{\figurename}{Figure}
 \DeclareCaptionFont{journalcaption}{\fontsize{9.5bp}{11.5bp}\selectfont}
 \captionsetup{font=journalcaption,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false,hypcap=false,skip=3pt}
 \usepackage[breaklinks=true,colorlinks=true,linkcolor=ink,citecolor=sea!75!black,urlcolor=sea!75!black]{hyperref}
-\hypersetup{pdftitle={Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data},pdfauthor={Abdullah Alanazi, Ahmad Silmi Alofi, Hassan Hashem, Ahmed Aljohani, Sami Al-moadawi}}
+\hypersetup{pdftitle={Identifying Self-Reported Recurrent Falls in Adults Aged 45 Years and Older: A Cross-Sectional Comparison of Classifiers in Two US Survey Waves},pdfauthor={Abdullah Alanazi, Ahmad Silmi Alofi, Hassan Hashem, Ahmed Aljohani, Sami Almoadawi}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcommand{\tbl}[1]{\par\smallskip\noindent{\fontsize{9bp}{11bp}\selectfont #1}}
@@ -26,7 +26,7 @@
 \setlength{\columnsep}{.26in}\setlength{\tabcolsep}{3.6pt}\renewcommand{\arraystretch}{1.14}
 \setlength{\emergencystretch}{1.35em}\widowpenalty=9000\clubpenalty=9000
 \lefthyphenmin=3\righthyphenmin=3\hyphenpenalty=10000\exhyphenpenalty=10000\emergencystretch=4em
-\pagestyle{fancy}\fancyhf{}\lhead{\fontsize{8bp}{9bp}\selectfont Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older}\cfoot{\thepage}\setlength{\headheight}{13pt}
+\pagestyle{fancy}\fancyhf{}\lhead{\fontsize{8bp}{9bp}\selectfont Identifying Self-Reported Recurrent Falls in Two US Survey Waves}\cfoot{\thepage}\setlength{\headheight}{13pt}
 \newif\ifbodycols\bodycolsfalse
 \newcommand{\startcolumns}{}
 \newcommand{\stopcolumns}{}
@@ -41,7 +41,7 @@
 \setlength{\textfloatsep}{7pt plus 1pt minus 1pt}
 \setlength{\dbltextfloatsep}{7pt plus 1pt minus 1pt}
 \setlength{\floatsep}{7pt plus 1pt minus 1pt}
-\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+
 \setlength{\dblfloatsep}{7pt plus 1pt minus 1pt}
 \setlength{\LTpre}{4bp}\setlength{\LTpost}{5bp}
 \newcommand{\exhibitspace}{\par\addvspace{5bp plus 1pt minus 1pt}}
@@ -61,46 +61,81 @@
 \hypersetup{linkcolor=headerink,urlcolor=headerink}
 \newcommand{\jump}[2]{\mbox{\hyperlink{#1}{#2}}}
 \newcommand{\ext}[2]{\mbox{\href{#1}{#2}}}
-\begin{document}\normalsize\raggedbottom
-\begin{center}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.90}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.80}
+\setcounter{totalnumber}{5}\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}
+\setlength{\intextsep}{7pt plus 2pt minus 1pt}
+\raggedbottom
+\Urlmuskip=0mu plus 1mu\relax
+\makeatletter
+\newcommand{\dest}[2]{\phantomsection\def\@currentlabel{#2}\label{#1}}
+\makeatother
+\setlength{\LTpost}{9pt}
 
-{\fontsize{16bp}{20bp}\selectfont\bfseries Explainable Machine Learning for Identifying Recurrent Falls in Adults Aged 45 Years and Older Using Large-Scale Healthcare Data\par}
-\vspace{4pt}
-{\fontsize{11bp}{13bp}\selectfont\bfseries Abdullah Alanazi\textsuperscript{1}, Ahmad Silmi Alofi\textsuperscript{1}, Hassan Hashem\textsuperscript{1}, Ahmed Aljohani\textsuperscript{1}, Sami Al-moadawi\textsuperscript{1}\par}
-\vspace{2pt}
-{\fontsize{9bp}{11bp}\selectfont\textsuperscript{1}Department of Information Systems (Big Data Analytics), Taibah University, Madinah, Saudi Arabia\par}
-\end{center}
-
-
-\input{section01.tex}
-\input{section02.tex}
-\input{section03.tex}
-\input{section04.tex}
-\input{section05.tex}
-\input{section06.tex}
-\input{section07.tex}
-\input{section08.tex}
-\input{section09.tex}
-\input{section10.tex}
-\input{section11.tex}
-\input{section12.tex}
-\input{section13.tex}
-\input{section14.tex}
-\clearpage\pdfbookmark[0]{References}{bmRefs}\section*{References}\begingroup\raggedright\fontsize{10bp}{12bp}\selectfont
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref1}{}\makebox[22bp][l]{[1]}Centers for Disease Control and Prevention. 2020 Behavioral Risk Factor Surveillance System survey data and documentation. Atlanta (GA): CDC. \ext{https://www.cdc.gov/brfss/annual_data/annual_2020.html}{Source}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref2}{}\makebox[22bp][l]{[2]}Centers for Disease Control and Prevention. 2023 Behavioral Risk Factor Surveillance System survey data and documentation. Atlanta (GA): CDC. \ext{https://www.cdc.gov/brfss/annual_data/annual_2023.html}{Source}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref3}{}\makebox[22bp][l]{[3]}World Health Organization. Falls [Internet]. Geneva: World Health Organization. 2021 Apr 26. \ext{https://www.who.int/news-room/fact-sheets/detail/falls}{Source}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref4}{}\makebox[22bp][l]{[4]}Amiri A, Dong X, Frith K. Risk of falls in adults 45–64 years old in the United States. Public Health Nurs. 2022;39:1235–1245. \ext{https://doi.org/10.1111/phn.13116}{doi:10.1111/phn.13116}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref5}{}\makebox[22bp][l]{[5]}Kakara R, Bergen G, Burns E, et al. Nonfatal and fatal falls among adults aged ≥65 years — United States, 2020–2021. MMWR Morb Mortal Wkly Rep. 2023;72:938–943. \ext{https://doi.org/10.15585/mmwr.mm7235a1}{doi:10.15585/mmwr.mm7235a1}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref6}{}\makebox[22bp][l]{[6]}Ankomah PO, Obeng-Gyasi I, Nyanteh SO, et al. Prevalence and risk factors of falls among older adults in the United States: a cross-sectional study. BMC Geriatr. 2026;26:1394. \ext{https://doi.org/10.1186/s12877-026-08091-5}{doi:10.1186/s12877-026-08091-5}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref7}{}\makebox[22bp][l]{[7]}Reyes-Ortiz CA, Payan-Villamizar CM, Campo-Arias A, et al. Adverse childhood experiences are associated with falling among middle-aged and older adults, US 2023 BRFSS data. J Gerontol A Biol Sci Med Sci. 2026;81(3):glaf292. \ext{https://doi.org/10.1093/gerona/glaf292}{doi:10.1093/gerona/glaf292}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref8}{}\makebox[22bp][l]{[8]}Santos DA, Duarte M. Human Balance Evaluation Database [dataset]. Version 1.0.0. PhysioNet. 2016. \ext{https://doi.org/10.13026/C2WW2W}{doi:10.13026/C2WW2W}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref9}{}\makebox[22bp][l]{[9]}Pennone J, Aguero NF, Martini DM, et al. Fall prediction in a quiet standing balance test via machine learning: is it possible? PLoS One. 2024;19:e0296355. \ext{https://doi.org/10.1371/journal.pone.0296355}{doi:10.1371/journal.pone.0296355}\quad \ext{https://doi.org/10.1371/journal.pone.0322963}{Funding correction}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref10}{}\makebox[22bp][l]{[10]}van den Goorbergh R, van Smeden M, Timmerman D, et al. The harm of class imbalance corrections for risk prediction models: illustration and simulation using logistic regression. J Am Med Inform Assoc. 2022;29:1525–1534. \ext{https://doi.org/10.1093/jamia/ocac093}{doi:10.1093/jamia/ocac093}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref11}{}\makebox[22bp][l]{[11]}Gao Y, Xu D, Li X, et al. Machine learning and deep learning models for predicting future falls in community-dwelling older adults: systematic review and meta-analysis of longitudinal evidence. J Med Internet Res. 2026;28:e84844. \ext{https://doi.org/10.2196/84844}{doi:10.2196/84844}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref12}{}\makebox[22bp][l]{[12]}Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. \ext{https://doi.org/10.1136/bmj-2023-078378}{doi:10.1136/bmj-2023-078378}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref13}{}\makebox[22bp][l]{[13]}Moons KGM, Damen JAA, Kaul T, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. BMJ. 2025;388:e082505. \ext{https://doi.org/10.1136/bmj-2024-082505}{doi:10.1136/bmj-2024-082505}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref14}{}\makebox[22bp][l]{[14]}Lundberg SM, Erion G, Chen H, et al. From local explanations to global understanding with explainable AI for trees. Nat Mach Intell. 2020;2:56–67. \ext{https://doi.org/10.1038/s42256-019-0138-9}{doi:10.1038/s42256-019-0138-9}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref15}{}\makebox[22bp][l]{[15]}Riley RD, Snell KIE, Archer L, et al. Evaluation of clinical prediction models (part 3): calculating the sample size required for an external validation study. BMJ. 2024;384:e074821. \ext{https://doi.org/10.1136/bmj-2023-074821}{doi:10.1136/bmj-2023-074821}\par\end{minipage}\par\vspace{3.5bp}
-\noindent\begin{minipage}{\linewidth}\raggedright\hangindent=22bp\hypertarget{Ref16}{}\makebox[22bp][l]{[16]}Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51:afac205. \ext{https://doi.org/10.1093/ageing/afac205}{doi:10.1093/ageing/afac205}\par\end{minipage}\par\vspace{3.5bp}
-\endgroup\end{document}
+\definecolor{bodytext}{HTML}{15191A}
+\definecolor{stripe}{HTML}{F5F8F7}
+\setlength{\parindent}{10bp}
+\setlength{\parskip}{2bp}
+\setlength{\footskip}{23bp}
+\setlength{\headsep}{13bp}
+\newlength{\usable}
+\newcommand{\heading}[3]{\par\addvspace{7bp}\noindent\dest{#1}{#2}{\bfseries\fontsize{13bp}{16bp}\selectfont #3\par}\vspace{2bp}}
+\newcommand{\subheading}[3]{\par\addvspace{5bp}\noindent\dest{#1}{#2}{\bfseries\fontsize{12bp}{15bp}\selectfont #3\par}\vspace{1bp}}
+\newcommand{\exhibit}[3]{\par\addvspace{2.5bp}\noindent\refstepcounter{#1}\label{#2}{\fontsize{9.5bp}{11.5bp}\selectfont\raggedright\textbf{\csname #1name\endcsname~\csname the#1\endcsname.} #3\par}\vspace{1.5bp}}
+\newcommand{\studyfigure}[3]{\par\addvspace{3bp}\noindent\begin{minipage}{\linewidth}\centering #1\par\exhibit{figure}{#2}{#3}\end{minipage}\par\addvspace{3bp}}
+\newcommand{\refentry}[2]{\par\noindent\begin{minipage}{\linewidth}\raggedright\fontsize{9.5bp}{11.45bp}\selectfont\hangindent=22bp\dest{Ref#1}{#1}\makebox[22bp][l]{[#1]}#2\par\end{minipage}\par\vspace{1.64bp}}
+\newcommand{\sheet}[1]{\clearpage\fontsize{12bp}{#1bp}\selectfont}
+\begin{document}
+\color{bodytext}
+\input{pages/page01.tex}
+\input{pages/page02.tex}
+\input{pages/page03.tex}
+\input{pages/page04.tex}
+\input{pages/page05.tex}
+\input{pages/page06.tex}
+\input{pages/page07.tex}
+\input{pages/page08.tex}
+\input{pages/page09.tex}
+\input{pages/page10.tex}
+\input{pages/page11.tex}
+\input{pages/page12.tex}
+\input{pages/page13.tex}
+\input{pages/page14.tex}
+\input{pages/page15.tex}
+\input{pages/page16.tex}
+\input{pages/page17.tex}
+\input{pages/page18.tex}
+\input{pages/page19.tex}
+\input{pages/page20.tex}
+\input{pages/page21.tex}
+\input{pages/page22.tex}
+\input{pages/page23.tex}
+\input{pages/page24.tex}
+\input{pages/page25.tex}
+\input{pages/page26.tex}
+\input{pages/page27.tex}
+\input{pages/page28.tex}
+\input{pages/page29.tex}
+\input{pages/page30.tex}
+\input{pages/page31.tex}
+\input{pages/page32.tex}
+\input{pages/page33.tex}
+\input{pages/page34.tex}
+\input{pages/page35.tex}
+\input{pages/page36.tex}
+\input{pages/page37.tex}
+\input{pages/page38.tex}
+\input{pages/page39.tex}
+\input{pages/page40.tex}
+\input{pages/page41.tex}
+\input{pages/page42.tex}
+\input{pages/page43.tex}
+\input{pages/page44.tex}
+\input{pages/page45.tex}
+\input{pages/page46.tex}
+\input{pages/page47.tex}
+\input{pages/page48.tex}
+\input{pages/page49.tex}
+\end{document}
