@@ -10,7 +10,7 @@ cfg=json.load(open(out/'linux-selected.json'))
 F=cfg['features']
 dct={}; desc=[];data=[]
 for yr in [2020,2023]:
- d=pd.read_pickle(pr/'analysis/features/rerun/private/%s.pkl'%yr)
+ d=pd.read_pickle(pr/f'analysis/features/rerun/private/{yr}.pkl')
  data.append(d)
  zp=orig/f'LLCP{yr}ASC.zip'
  with zipfile.ZipFile(zp) as z:
