@@ -1,0 +1,6 @@
+\sheet{16.8}
+\heading{SectionS10}{S10}{S10\hspace{9bp}Random oversampling}
+\hyperref[Figure27]{Figure~\ref*{Figure27}} uses the original scores at 0.20 for the same 288,978 adults. Duplicating minority records changed the score distribution. LightGBM achieved the highest AUROC in \hyperref[Figure21]{Figure~\ref*{Figure21}} but raised 234,776 false alerts here. Logistic regression and the decision tree identified no true negatives. A strong ranking can coexist with a poor cutoff.\par
+\studyfigure{\resizebox{\linewidth}{228.374bp}{\includegraphics[width=\linewidth]{figures/matrix-ROS.pdf}}}{Figure27}{Random oversampling. Unweighted counts by reported history and decision. Green identifies the XGBoost family for comparison across strategies.}
+\hyperref[Figure28]{Figure~\ref*{Figure28}} separates the scores assigned to the two types of error. Duplicating cases can raise the scores assigned to noncases. The false-alert distribution shows the cost of using the same numerical cutoff after oversampling.\par
+\studyfigure{\resizebox{\linewidth}{235.612bp}{\includegraphics[width=\linewidth]{figures/errors-ROS.pdf}}}{Figure28}{Random oversampling. Scores assigned to incorrect decisions, using the definition in \hyperref[SectionS3]{Section~\ref*{SectionS3}}. The vertical line marks 0.50. The panels use separate count scales.}

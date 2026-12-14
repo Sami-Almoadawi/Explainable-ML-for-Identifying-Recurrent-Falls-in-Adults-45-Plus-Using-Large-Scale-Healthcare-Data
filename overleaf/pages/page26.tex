@@ -1,0 +1,73 @@
+\sheet{17.5}
+\exhibit{table}{Table14}{Sixty fits by classifier and input set. CV denotes out-of-fold development estimates. AP denotes average precision.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-18\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.099978\usable}P{0.160005\usable}P{0.110016\usable}P{0.110016\usable}P{0.110016\usable}P{0.099978\usable}P{0.110016\usable}P{0.099978\usable}P{0.099978\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Model} & \centering\arraybackslash \textbf{\color{headerink}Inputs} & \centering\arraybackslash \textbf{\color{headerink}Cutoff} & \centering\arraybackslash \textbf{\color{headerink}CV AUROC} & \centering\arraybackslash \textbf{\color{headerink}AUROC} & \centering\arraybackslash \textbf{\color{headerink}AP} & \centering\arraybackslash \textbf{\color{headerink}Brier} & \centering\arraybackslash \textbf{\color{headerink}F1} & \centering\arraybackslash \textbf{\color{headerink}Recall}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+XGB & \centering\arraybackslash Base & \centering\arraybackslash 0.19920 & \centering\arraybackslash 0.7753 & \centering\arraybackslash 0.7855 & \centering\arraybackslash 0.4105 & \centering\arraybackslash 0.0933 & \centering\arraybackslash 0.4422 & \centering\arraybackslash 0.5671\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+XGB & \centering\arraybackslash Derived & \centering\arraybackslash 0.21033 & \centering\arraybackslash 0.7752 & \centering\arraybackslash 0.7858 & \centering\arraybackslash 0.4108 & \centering\arraybackslash 0.0933 & \centering\arraybackslash 0.4453 & \centering\arraybackslash 0.5461\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+XGB & \centering\arraybackslash Extended & \centering\arraybackslash 0.21750 & \centering\arraybackslash 0.7766 & \centering\arraybackslash 0.7858 & \centering\arraybackslash 0.4119 & \centering\arraybackslash 0.0932 & \centering\arraybackslash 0.4464 & \centering\arraybackslash 0.5389\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+XGB & \centering\arraybackslash Combined & \centering\arraybackslash 0.21597 & \centering\arraybackslash 0.7768 & \centering\arraybackslash 0.7870 & \centering\arraybackslash 0.4130 & \centering\arraybackslash 0.0930 & \centering\arraybackslash 0.4472 & \centering\arraybackslash 0.5417\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+XGB & \centering\arraybackslash PCA90 & \centering\arraybackslash 0.20885 & \centering\arraybackslash 0.7688 & \centering\arraybackslash 0.7808 & \centering\arraybackslash 0.4007 & \centering\arraybackslash 0.0940 & \centering\arraybackslash 0.4437 & \centering\arraybackslash 0.5438\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+LR & \centering\arraybackslash Base & \centering\arraybackslash 0.18959 & \centering\arraybackslash 0.7694 & \centering\arraybackslash 0.7809 & \centering\arraybackslash 0.4028 & \centering\arraybackslash 0.0941 & \centering\arraybackslash 0.4401 & \centering\arraybackslash 0.5416\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+LR & \centering\arraybackslash Derived & \centering\arraybackslash 0.19907 & \centering\arraybackslash 0.7697 & \centering\arraybackslash 0.7811 & \centering\arraybackslash 0.4025 & \centering\arraybackslash 0.0940 & \centering\arraybackslash 0.4409 & \centering\arraybackslash 0.5395\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+LR & \centering\arraybackslash Extended & \centering\arraybackslash 0.19597 & \centering\arraybackslash 0.7708 & \centering\arraybackslash 0.7806 & \centering\arraybackslash 0.4046 & \centering\arraybackslash 0.0939 & \centering\arraybackslash 0.4445 & \centering\arraybackslash 0.5368\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+LR & \centering\arraybackslash Combined & \centering\arraybackslash 0.20616 & \centering\arraybackslash 0.7713 & \centering\arraybackslash 0.7812 & \centering\arraybackslash 0.4029 & \centering\arraybackslash 0.0938 & \centering\arraybackslash 0.4459 & \centering\arraybackslash 0.5393\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.8500000000000001bp}{0.8500000000000001bp}
+LR & \centering\arraybackslash PCA90 & \centering\arraybackslash 0.19003 & \centering\arraybackslash 0.7686 & \centering\arraybackslash 0.7790 & \centering\arraybackslash 0.3991 & \centering\arraybackslash 0.0945 & \centering\arraybackslash 0.4409 & \centering\arraybackslash 0.5290\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+Base uses the original 17 predictors. Derived adds seven summaries computed from them. Extended adds seven measured fields instead. Combined uses all 24 measurements and nine summaries. PCA90 uses components explaining at least 90\% of measured variance. \hyperref[Section8_1]{Section~\ref*{Section8_1}} defines the counts. The walking products use cognition, depression, recorded female sex and age in decades above 45. Dual distress requires at least 14 unhealthy days in each domain.\par
+\hyperref[Table15]{Table~\ref*{Table15}} accounts for the other 18 fits. For 14 removals, the difference is the combined model’s AUROC minus that of the reduced model. For four additions, it is the augmented model’s AUROC minus its own reference. Removing walking also removed summaries containing it, so its loss measures the information removed as a group. We applied Holm correction separately to the two families.\par
+\exhibit{table}{Table15}{Targeted XGBoost refits on the development cohort. Intervals are pointwise. Limitations denotes the difficulty count and the burden product multiplies it by the eight-condition count.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-10\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.169998\usable}P{0.390058\usable}P{0.13994\usable}P{0.190003\usable}P{0.109981\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Change} & \textbf{\color{headerink}Inputs removed or added} & \centering\arraybackslash \textbf{\color{headerink}$\Delta$ AUROC} & \centering\arraybackslash \textbf{\color{headerink}95\% interval} & \centering\arraybackslash \textbf{\color{headerink}Holm p}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Remove & Walking, Walking × Age, Walking × Female, Walking × Cognition, Walking × Depression, Limitations, Burden product & \centering\arraybackslash 0.008373 & 0.006571 to 0.010176 & \centering\arraybackslash <0.0001\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Depression, 4-condition count, 8-condition count, Burden product, Walking × Depression & \centering\arraybackslash 0.004012 & 0.002803 to 0.005220 & \centering\arraybackslash <0.0001\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Limitations, Burden product & \centering\arraybackslash 0.000880 & 0.000322 to 0.001437 & \centering\arraybackslash 0.0237\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Asthma, 8-condition count, Burden product & \centering\arraybackslash 0.000795 & 0.000274 to 0.001316 & \centering\arraybackslash 0.0305\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Heart attack, Coronary, 8-condition count, Burden product & \centering\arraybackslash 0.000621 & 0.000174 to 0.001068 & \centering\arraybackslash 0.0647\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & 8-condition count, Burden product & \centering\arraybackslash 0.000545 & 0.000115 to 0.000976 & \centering\arraybackslash 0.1174\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Kidney, 8-condition count, Burden product & \centering\arraybackslash 0.000520 & 0.000072 to 0.000969 & \centering\arraybackslash 0.1827\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & COPD, 8-condition count, Burden product & \centering\arraybackslash 0.000389 & -0.000040 to 0.000817 & \centering\arraybackslash 0.5276\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & 4-condition count, 8-condition count, Burden product & \centering\arraybackslash 0.000324 & -0.000163 to 0.000810 & \centering\arraybackslash 1.0000\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Burden product & \centering\arraybackslash 0.000234 & -0.000182 to 0.000649 & \centering\arraybackslash 1.0000\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Partnered & \centering\arraybackslash 0.000147 & -0.000115 to 0.000409 & \centering\arraybackslash 1.0000\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Education & \centering\arraybackslash 0.000173 & -0.000338 to 0.000683 & \centering\arraybackslash 1.0000\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Walking × Age, Walking × Female, Walking × Cognition, Walking × Depression & \centering\arraybackslash 0.000046 & -0.000211 to 0.000304 & \centering\arraybackslash 1.0000\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Remove & Dual distress & \centering\arraybackslash 0.000034 & -0.000234 to 0.000301 & \centering\arraybackslash 1.0000\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Add to Extended & Difficulty count & \centering\arraybackslash 0.000864 & 0.000264 to 0.001464 & \centering\arraybackslash 0.0192\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Add to Base & Difficulty count & \centering\arraybackslash 0.000406 & -0.000086 to 0.000899 & \centering\arraybackslash 0.3174\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Add to Extended & Burden product & \centering\arraybackslash 0.000360 & -0.000234 to 0.000954 & \centering\arraybackslash 0.4708\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.9800000000000001bp}{0.9800000000000001bp}
+Add to Base & Walking × Depression & \centering\arraybackslash -0.000024 & -0.000286 to 0.000239 & \centering\arraybackslash 0.8604\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}

@@ -1,0 +1,30 @@
+\sheet{17.92}
+\heading{Section11}{11}{11\hspace{9bp}Demographic bias and representation}
+\subheading{Section11_1}{11.1}{11.1\hspace{9bp}Who is visible in the data?}
+Telephone coverage, nonresponse and the exclusion of institutional settings can change which histories enter BRFSS. Survey weights address measured differences in representation. They cannot reconstruct every missing response. The 2023 release excludes Kentucky and Pennsylvania [\hyperref[Ref2]{\ref*{Ref2}}]. Consequently, a change between waves can reflect differences in geographic coverage as well as time. We report subgroup performance because the same threshold can distribute errors unevenly across populations [\hyperref[Ref35]{\ref*{Ref35}}].\par
+We evaluated the same calibrated rule and cutoff for every group. Sensitivity was 53.7\% among men and 59.1\% among women. The difference calculated before rounding was 5.35 percentage points (95\% interval 3.13 to 7.57). Across eight age-by-sex groups, sensitivity ranged from 45.1\% for men aged 45 to 54 to 63.1\% for women aged 55 to 64. These extremes were identified after inspecting the results.\par
+\subheading{Section11_2}{11.2}{11.2\hspace{9bp}Audit of the BRFSS race and ethnicity field}
+The imputed race and ethnicity field (\_IMPRACE) combines reported and imputed categories [\hyperref[Ref2]{\ref*{Ref2}}]. We used it only for auditing. It was absent from training, calibration and threshold selection. \hyperref[Table11]{Table~\ref*{Table11}} uses non-Hispanic (NH) and American Indian or Alaska Native (AI/AN) labels. The labels describe survey coding and do not identify biological mechanisms. The sensitivity estimates in \hyperref[Table11]{Table~\ref*{Table11}} describe performance under a shared threshold. Counts help distinguish estimates based on a few hundred cases from those supported by thousands.\par
+\exhibit{table}{Table11}{2023 subgroup audit. Gap is mean predicted probability minus observed prevalence in percentage points.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.249995\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Survey group} & \centering\arraybackslash \textbf{\color{headerink}Sample} & \centering\arraybackslash \textbf{\color{headerink}Cases} & \centering\arraybackslash \textbf{\color{headerink}Recall} & \centering\arraybackslash \textbf{\color{headerink}Specificity} & \centering\arraybackslash \textbf{\color{headerink}Gap}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+White NH & \centering\arraybackslash 230,889 & \centering\arraybackslash 32,969 & \centering\arraybackslash 54.3\% & \centering\arraybackslash 86.1\% & \centering\arraybackslash -0.26\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}Black NH & \centering\arraybackslash 20,993 & \centering\arraybackslash 2,514 & \centering\arraybackslash 65.9\% & \centering\arraybackslash 82.4\% & \centering\arraybackslash +2.96\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+Asian NH & \centering\arraybackslash 5,140 & \centering\arraybackslash 277 & \centering\arraybackslash 40.9\% & \centering\arraybackslash 91.7\% & \centering\arraybackslash +4.62\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}AI/AN NH & \centering\arraybackslash 4,209 & \centering\arraybackslash 851 & \centering\arraybackslash 64.0\% & \centering\arraybackslash 79.8\% & \centering\arraybackslash -2.96\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+Hispanic & \centering\arraybackslash 18,881 & \centering\arraybackslash 2,462 & \centering\arraybackslash 59.1\% & \centering\arraybackslash 82.3\% & \centering\arraybackslash +2.44\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}Other NH & \centering\arraybackslash 8,866 & \centering\arraybackslash 1,636 & \centering\arraybackslash 65.8\% & \centering\arraybackslash 81.9\% & \centering\arraybackslash -2.83\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+The Asian NH sensitivity interval was wide (27.6\% to 54.3\%). Relative to White NH, the sensitivity contrast did not survive the subgroup audit’s 36-test Holm correction (p = 0.253). The 4.89-point difference in probability gaps did (p < 0.001). The largest group is a statistical reference only. Imputation, grouping, differential reporting and case mix limit interpretation.\par
+\heading{Section12}{12}{12\hspace{9bp}Clinical measurement and algorithmic bias}
+\subheading{Section12_1}{12.1}{12.1\hspace{9bp}How health status affects identification}
+A history of diagnosed disease depends partly on access to assessment. A respondent without a recorded diagnosis may still have symptoms. Memory, language and interpretation of a fall can affect the outcome. Recent injury or fear after a fall can also change mobility or activity. A model can exploit a consequence of recurrence without learning a prospective warning signal. \hyperref[Figure14]{Figure~\ref*{Figure14}} compares subgroup errors under a\par

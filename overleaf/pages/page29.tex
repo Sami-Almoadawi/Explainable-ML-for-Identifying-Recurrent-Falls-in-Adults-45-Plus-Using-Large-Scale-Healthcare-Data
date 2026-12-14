@@ -1,0 +1,22 @@
+\sheet{17.92}
+\subheading{SectionS3_2}{S3.2}{S3.2\hspace{9bp}Why errors accumulate near the ends of the scale}
+The cutoff explains part of the shape. A false alert can receive a recurrence score as low as 0.20. Every missed case must receive a score above 0.80 for the negative class. Consequently, two peaks can arise partly from the decision rule itself.\par
+Gaussian naive Bayes assigned a median score of 0.996 to its wrong decisions. Its relatively high recall coexisted with a Brier loss of 0.1832, almost twice that of logistic regression (0.0941). This combination illustrates why error counts, ranking and calibration need separate evaluation.\par
+\heading{SectionS4}{S4}{S4\hspace{9bp}Error analysis of the selected XGBoost rule}
+\subheading{SectionS4_1}{S4.1}{S4.1\hspace{9bp}What changed after calibration?}
+The development protocol minimized Brier loss over 108 candidates, then maximized F1 for the chosen scores. \hyperref[Figure19]{Figure~\ref*{Figure19}} reproduces \hyperref[Table9]{Table~\ref*{Table9}} from the predicted probabilities at the exact development cutoff, rounded here to 0.199205. We made no new threshold choices on the 2023 data.\par
+\studyfigure{\resizebox{\linewidth}{242.25bp}{\includegraphics[width=\linewidth]{figures/chosen.pdf}}}{Figure19}{Class-weighted XGBoost with Platt calibration. The matrix counts all 288,978 responses. The histogram includes only the 55,943 errors. The dashed line marks 0.50. The selected cutoff was 0.199205 on the recurrence probability.}
+The 19,053 missed cases in \hyperref[Table17]{Table~\ref*{Table17}} necessarily received a noncase probability above 80\% because their case probabilities fell below 0.199205. This follows from the cutoff. The median noncase probability of 90.4\% describes the distribution within that constraint.\par
+\exhibit{table}{Table17}{Unweighted distribution of probabilities assigned to the wrong class for the selected model.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.25002\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Error group} & \centering\arraybackslash \textbf{\color{headerink}Count} & \centering\arraybackslash \textbf{\color{headerink}Median} & \centering\arraybackslash \textbf{\color{headerink}At least 50\%} & \centering\arraybackslash \textbf{\color{headerink}At least 80\%} & \centering\arraybackslash \textbf{\color{headerink}Share of errors}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+False alerts & \centering\arraybackslash 36,890 & \centering\arraybackslash 0.2918 & \centering\arraybackslash 3,692 & \centering\arraybackslash 1 & \centering\arraybackslash 65.94\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}Missed cases & \centering\arraybackslash 19,053 & \centering\arraybackslash 0.9037 & \centering\arraybackslash 19,053 & \centering\arraybackslash 19,053 & \centering\arraybackslash 34.06\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+All errors & \centering\arraybackslash 55,943 & \centering\arraybackslash 0.3927 & \centering\arraybackslash 22,745 & \centering\arraybackslash 19,054 & \centering\arraybackslash 100.00\%\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}

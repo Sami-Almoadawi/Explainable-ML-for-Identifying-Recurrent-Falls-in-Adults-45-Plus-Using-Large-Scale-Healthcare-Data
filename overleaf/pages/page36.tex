@@ -1,0 +1,6 @@
+\sheet{16.8}
+\heading{SectionS11}{S11}{S11\hspace{9bp}Random undersampling}
+\hyperref[Figure29]{Figure~\ref*{Figure29}} uses the original scores at 0.20 for the same 288,978 adults. After discarding many comparison records, logistic regression and the decision tree again flagged everyone. The random forest missed 266 cases and raised 237,878 false alerts. These counts describe the original scores before any correction for the altered class distribution.\par
+\studyfigure{\resizebox{\linewidth}{244.035bp}{\includegraphics[width=\linewidth]{figures/matrix-RUS.pdf}}}{Figure29}{Random undersampling. Unweighted counts by reported history and decision. Green identifies the XGBoost family for comparison across strategies.}
+\hyperref[Figure30]{Figure~\ref*{Figure30}} separates the scores assigned to the two types of error. Reducing the comparison group changes which decisions appear in the error distribution. A model that flags everyone contributes no missed cases.\par
+\studyfigure{\resizebox{\linewidth}{235.248bp}{\includegraphics[width=\linewidth]{figures/errors-RUS.pdf}}}{Figure30}{Random undersampling. Scores assigned to incorrect decisions, using the definition in \hyperref[SectionS3]{Section~\ref*{SectionS3}}. The vertical line marks 0.50. The panels use separate count scales.}

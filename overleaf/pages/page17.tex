@@ -1,0 +1,26 @@
+\sheet{17.6}
+\noindent departure from an additive prevalence pattern. Depression history does not establish current symptoms or medication use. Neither the order of events nor a causal interaction can be inferred from these responses.\par
+\heading{Section9}{9}{9\hspace{9bp}Dimensionality and incremental value}
+\subheading{Section9_1}{9.1}{9.1\hspace{9bp}Principal component analysis}
+We centered and scaled the 24 measured inputs for weighted principal component analysis (PCA). \hyperref[Figure12]{Figure~\ref*{Figure12}} shows the loadings for the first principal component (PC1) through the fifth (PC5). Each training fold supplied its own means, scales and correlation matrix. We retained the fewest components explaining at least 90\% of variance. The first component mainly reflected general health, walking difficulty and poor physical health days. The 2020 refit required 20 of 24 components for 91.52\% variance retention. Components maximize variation in the inputs without using recurrence labels [\hyperref[Ref32]{\ref*{Ref32}}].\par
+\studyfigure{\resizebox{\linewidth}{204.75bp}{\includegraphics[width=\linewidth]{figures/pca.pdf}}}{Figure12}{Cumulative variance and selected component loadings. Red denotes positive and blue negative correlations with each component. The overall sign of any component is arbitrary.}
+\subheading{Section9_2}{9.2}{9.2\hspace{9bp}Is more information useful?}
+\hyperref[Table10]{Table~\ref*{Table10}} compares models at their development cutoffs. We calculated differences from unrounded estimates.\par
+\exhibit{table}{Table10}{Class-weighted XGBoost after Platt calibration. Each variant has its own 2020 F1 cutoff.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.25002\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Inputs} & \centering\arraybackslash \textbf{\color{headerink}AUROC} & \centering\arraybackslash \textbf{\color{headerink}AP} & \centering\arraybackslash \textbf{\color{headerink}Brier} & \centering\arraybackslash \textbf{\color{headerink}F1} & \centering\arraybackslash \textbf{\color{headerink}Recall}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Original 17 & \centering\arraybackslash 0.7855 & \centering\arraybackslash 0.4105 & \centering\arraybackslash 0.0933 & \centering\arraybackslash 0.4422 & \centering\arraybackslash 56.7\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}17 plus 7 derived & \centering\arraybackslash 0.7858 & \centering\arraybackslash 0.4108 & \centering\arraybackslash 0.0933 & \centering\arraybackslash 0.4453 & \centering\arraybackslash 54.6\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+24 measured & \centering\arraybackslash 0.7858 & \centering\arraybackslash 0.4119 & \centering\arraybackslash 0.0932 & \centering\arraybackslash 0.4464 & \centering\arraybackslash 53.9\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}33 combined & \centering\arraybackslash 0.7870 & \centering\arraybackslash 0.4130 & \centering\arraybackslash 0.0930 & \centering\arraybackslash 0.4472 & \centering\arraybackslash 54.2\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+20 components & \centering\arraybackslash 0.7808 & \centering\arraybackslash 0.4007 & \centering\arraybackslash 0.0940 & \centering\arraybackslash 0.4437 & \centering\arraybackslash 54.4\%\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+The combined model improved AUROC by 0.00157 (95\% interval 0.00068 to 0.00246, adjusted p = 0.0146). Its F1 gain did not survive correction across 36 comparisons (p = 0.0985). Sensitivity declined by 2.54 points. PCA reduced AUROC by 0.00504 versus the measured inputs. Retaining variance does not guarantee retention of outcome information. The 17-input rule therefore remains the primary reference. \hyperref[SectionS1_4]{Section~\ref*{SectionS1_4}} accounts for the 60 fits in \hyperref[Table14]{Table~\ref*{Table14}} and the 18 targeted refits in \hyperref[Table15]{Table~\ref*{Table15}}.\par

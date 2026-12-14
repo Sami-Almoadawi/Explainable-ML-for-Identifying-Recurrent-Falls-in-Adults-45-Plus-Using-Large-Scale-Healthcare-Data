@@ -1,0 +1,6 @@
+\sheet{16.8}
+\heading{SectionS8}{S8}{S8\hspace{9bp}Equal weight per training record}
+\hyperref[Figure23]{Figure~\ref*{Figure23}} uses the original scores at 0.20 for the same 288,978 adults. Without survey or class weights, each training response counted equally. Logistic regression raised 37,070 false alerts, compared with 32,092 under survey weighting. It also missed 1,473 fewer cases. The shift in both counts matters when interpreting a similar AUROC.\par
+\studyfigure{\resizebox{\linewidth}{253.328bp}{\includegraphics[width=\linewidth]{figures/matrix-raw.pdf}}}{Figure23}{Equal weight per training record. Unweighted counts by reported history and decision. Green identifies the XGBoost family for comparison across strategies.}
+\hyperref[Figure24]{Figure~\ref*{Figure24}} separates the scores assigned to the two types of error. Equal weighting leaves errors on both sides of the cutoff. Low case scores on misses and high case scores on false alerts can both produce high scores for the wrong class.\par
+\studyfigure{\resizebox{\linewidth}{212.584bp}{\includegraphics[width=\linewidth]{figures/errors-raw.pdf}}}{Figure24}{Equal weight per training record. Scores assigned to incorrect decisions, using the definition in \hyperref[SectionS3]{Section~\ref*{SectionS3}}. The vertical line marks 0.50. The panels use separate count scales.}

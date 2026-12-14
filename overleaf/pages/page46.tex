@@ -1,0 +1,39 @@
+\sheet{17.92}
+\setlength{\parskip}{4bp}
+\heading{SectionS20}{S20}{S20\hspace{9bp}Analysis sequence and conditional selection stability}
+\hyperref[Table25]{Table~\ref*{Table25}} separates the decisions fixed in code from questions developed after inspection of 2023. The original benchmark had already exposed 2023 outcomes before the extensions. Computational separation alone cannot establish a previously unseen evaluation.\par
+\exhibit{table}{Table25}{Evidence map for the two survey releases.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-6\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.239952\usable}P{0.359977\usable}P{0.400051\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Analysis} & \textbf{\color{headerink}Information used} & \textbf{\color{headerink}Interpretation}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Benchmark & Five 2020 folds and full refits & Reference comparison in the later wave\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.550000000000001bp}{5.550000000000001bp}
+\rowcolor{stripe}Calibration and cutoff & 2020 scores determine the rule within the pipeline & Development-locked rule, conditional performance intervals\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.550000000000001bp}{5.550000000000001bp}
+Input changes and subgroup audits & Questions informed by 2023 results & Exploratory, with adjustment within each stated family\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.550000000000001bp}{5.550000000000001bp}
+\rowcolor{stripe}Supplement and five-input removal & Designed after examining the later wave & Sensitivity analyses requiring new confirmation\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+We recalculated weighted Brier loss for all 108 development candidates. For each of 500 repetitions we multiplied each respondent’s survey weight by an independent exponential draw of mean one, shared across candidates. With the cross-fitted scores held fixed, the reference choice won 266 times (53.2\%). This measures sensitivity to development weights. It omits retraining and design-based resampling and does not provide a full selection-adjusted performance interval.\par
+\heading{SectionS21}{S21}{S21\hspace{9bp}Replication on Windows}
+The initial strict cross-platform comparison failed. On Windows, changing the three numerical thread settings together from one to three reproduced the Windows calibration scores across all six splits of the feature control. The two platforms still selected different candidates. \hyperref[Table26]{Table~\ref*{Table26}} compares each rule with its own development cutoff. This comparison cannot isolate an operating-system effect.\par
+\exhibit{table}{Table26}{Platt-calibrated XGBoost across runs. Development Brier determined selection within each run.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.250044\usable}P{0.149987\usable}P{0.149987\usable}P{0.149987\usable}P{0.149987\usable}P{0.149987\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Run and fit} & \centering\arraybackslash \textbf{\color{headerink}Dev. Brier} & \centering\arraybackslash \textbf{\color{headerink}Cutoff} & \centering\arraybackslash \textbf{\color{headerink}AUROC} & \centering\arraybackslash \textbf{\color{headerink}Recall} & \centering\arraybackslash \textbf{\color{headerink}F1}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Linux, weighted & \centering\arraybackslash 0.091968 & \centering\arraybackslash 0.19920 & \centering\arraybackslash 0.78545 & \centering\arraybackslash 56.71\% & \centering\arraybackslash 0.44218\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.550000000000001bp}{5.550000000000001bp}
+\rowcolor{stripe}Linux, raw & \centering\arraybackslash 0.092000 & \centering\arraybackslash 0.19920 & \centering\arraybackslash 0.78541 & \centering\arraybackslash 55.96\% & \centering\arraybackslash 0.44231\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.550000000000001bp}{5.550000000000001bp}
+Windows, weighted & \centering\arraybackslash 0.091987 & \centering\arraybackslash 0.19917 & \centering\arraybackslash 0.78547 & \centering\arraybackslash 56.79\% & \centering\arraybackslash 0.44242\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.550000000000001bp}{5.550000000000001bp}
+\rowcolor{stripe}Windows, raw & \centering\arraybackslash 0.091984 & \centering\arraybackslash 0.20299 & \centering\arraybackslash 0.78526 & \centering\arraybackslash 55.19\% & \centering\arraybackslash 0.44235\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+Windows selected unweighted training. Sensitivity was 17.25\% without reported walking difficulty and 88.78\% with difficulty. The corresponding specificity estimates were 96.48\% and 31.57\%. The combined feature gain in AUROC was 0.00132 (Holm-adjusted p = 0.0756), compared with 0.00157 (p = 0.0146) on Linux. Both estimates were small and the statistical conclusion depended on the run.\par
+\setlength{\parskip}{2bp}

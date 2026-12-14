@@ -1,0 +1,27 @@
+\sheet{17.92}
+\heading{Section4}{4}{4\hspace{9bp}Experimental design}
+\subheading{Section4_1}{4.1}{4.1\hspace{9bp}Training and evaluation boundaries}
+\hyperref[Table5]{Table~\ref*{Table5}} summarizes the workflow. The initial baseline analysis used a stratified 80/20 split within 2020. The internal test comprised 52,008 responses, including 7,220 cases. This holdout is 20.0\% of the 260,037 eligible 2020 responses, and its case share of 13.9\% matches the 13.9\% observed in the full 2020 cohort, indicating that stratification preserved outcome prevalence. Because this split informed only the initial baseline, it is not used for model selection, calibration, or the operating threshold in the main experiment. The main experiment used five stratified folds in 2020, followed by one full-development refit per configuration. The 2023 wave supplied the temporal assessment. No 2023 label set a calibration coefficient, training weight or operating threshold. Earlier inspections of 2023 informed the research questions, so these comparisons remain exploratory. The distinction between internal validation and evaluation in another sample follows published guidance. The evidence map in \hyperref[SectionS20]{Section~\ref*{SectionS20}} distinguishes decisions locked by the code from analyses prompted by the observed results.\par
+\exhibit{table}{Table5}{Analytical workflow and checks at the boundary of each step.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-6\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.16991\usable}P{0.430039\usable}P{0.400031\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Stage} & \textbf{\color{headerink}Operation} & \textbf{\color{headerink}Verification}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Input & Read the two CDC archives & Check digests and field offsets\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.45bp}{5.45bp}
+\rowcolor{stripe}Cohort & Decode age and past falls & Reconcile exclusions and events\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.45bp}{5.45bp}
+Training fold & Impute, scale and balance & Keep held-out rows unchanged\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.45bp}{5.45bp}
+\rowcolor{stripe}Development & Collect out-of-fold scores & One score per eligible record\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.45bp}{5.45bp}
+Calibration & Compare three score mappings & Freeze Brier choice and cutoff\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.45bp}{5.45bp}
+\rowcolor{stripe}Evaluation & Apply the 2020 refits to 2023 & Use common weights and rows\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.45bp}{5.45bp}
+Interpretation & Inspect contributions and errors & Compare subgroup denominators\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+Each stage in \hyperref[Table5]{Table~\ref*{Table5}} ends with a check that must pass before the next stage begins. Digest and field-offset checks confirm that the fixed-width archives were read as intended, and reconciling exclusions and events against the cohort counts ensures that the 835,281 records are accounted for before modeling. Imputation, scaling, and class balancing are fitted inside each training fold, so held-out rows remain unchanged and cannot influence preprocessing. Out-of-fold scores yield exactly one score per eligible record, which provides a single development score set for calibration. Applying the 2020 refits to 2023 with common weights and rows keeps the two waves comparable, and comparing subgroup denominators prevents small groups from being interpreted as stable differences.\par
+\hyperref[Figure5]{Figure~\ref*{Figure5}} traces the flow of information through model selection. Each fold used only its training partition to estimate preprocessing parameters. The held-out development scores determined calibration and the cutoff. We applied that rule to 2023 before examining the subgroup and sensitivity results. Six algorithms under six training strategies gave 36 configurations. Five folds per configuration produced 180 fits, and\par

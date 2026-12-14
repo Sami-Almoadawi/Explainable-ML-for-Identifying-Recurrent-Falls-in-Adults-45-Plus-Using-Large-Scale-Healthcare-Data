@@ -1,0 +1,57 @@
+\sheet{17.92}
+\subheading{SectionS1_3}{S1.3}{S1.3\hspace{9bp}Specification of the selected model}
+\hyperref[Table13]{Table~\ref*{Table13}} fixes the order of the 17 predictors and the replacement values estimated from the full 2020 cohort. A replacement is used only when a value is absent. The distinction between the Platt transformation fitted in development and the calibration diagnostics in \hyperref[SectionS14]{Section~\ref*{SectionS14}} matters because refitting on 2023 would change the evaluation.\par
+\exhibit{table}{Table13}{Linux reference specification. The last two rows apply to the original class-weighted score after fitting.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-6\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.199937\usable}P{0.339962\usable}P{0.460081\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Position or stage} & \textbf{\color{headerink}Input or operation} & \textbf{\color{headerink}Replacement or setting}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+1 & Age (\_AGE80) & \centering\arraybackslash 65\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+2 & Female (SEXVAR) & \centering\arraybackslash 1\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+3 & BMI (\_BMI5) & \centering\arraybackslash 27.44\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+4 & General health (GENHLTH) & \centering\arraybackslash 2\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+5 & Physical days (PHYSHLTH) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+6 & Mental days (MENTHLTH) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+7 & Inactivity (EXERANY2) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+8 & Stroke (CVDSTRK3) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+9 & Depression (ADDEPEV3) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+10 & Arthritis (HAVARTH4) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+11 & Diabetes (DIABETE4) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+12 & Hearing (DEAF) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+13 & Vision (BLIND) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+14 & Cognition (DECIDE) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+15 & Walking (DIFFWALK) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+16 & Dressing (DIFFDRES) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+17 & Errands (DIFFALON) & \centering\arraybackslash 0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+Training & Class-weighted XGBoost & Each record in class y receives n divided by twice the size of class y.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+Boosting & Histogram splits, logistic objective & 160 rounds, depth 4, minimum child weight 20, learning rate 0.05, row and column fractions 0.90, three jobs.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+Randomization & Stratified five-fold split & Shuffle seed 42. Fit seed 42 plus fold number, with 0 for the final fit.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+Calibration & Platt intercept and slope & $-$1.9835797784849603 and 1.054323554442104\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.91bp}{2.91bp}
+Decision & Flag at or above cutoff & 0.19920493615331025 (0.199205 rounded)\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+For a raw probability s, clip s to the interval from 0.0000001 to 0.9999999. Calculate the natural logarithm of the ratio s/(1 $-$ s), multiply the log odds by the slope and add the intercept. Apply the inverse logit to this sum before comparing it with the unrounded cutoff. A respondent at the cutoff receives a positive flag.\par
+\subheading{SectionS1_4}{S1.4}{S1.4\hspace{9bp}Accounting for the 78 feature-study fits}
+\hyperref[Table14]{Table~\ref*{Table14}} covers ten model and feature combinations. Each row summarizes five development fits and one final fit on the full 2020 wave. The first performance column uses held-out 2020 scores. The remaining performance columns use 2023. The combined inputs improved XGBoost discrimination slightly, but the corresponding operating point missed more cases than the base model.\par

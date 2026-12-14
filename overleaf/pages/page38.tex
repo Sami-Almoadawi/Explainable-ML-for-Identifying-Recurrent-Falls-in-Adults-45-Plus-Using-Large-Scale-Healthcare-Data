@@ -1,0 +1,11 @@
+\sheet{18.2}
+\setlength{\parskip}{4bp}
+\heading{SectionS13}{S13}{S13\hspace{9bp}Risk and coverage when the model defers a decision}
+\subheading{SectionS13_1}{S13.1}{S13.1\hspace{9bp}Which responses remain in the analysis?}
+Selective classification allows a model to defer decisions [\hyperref[Ref47]{\ref*{Ref47}}]. We ranked 2023 responses by absolute distance from the operating threshold. We retained the most distant scores first and kept ties together. Coverage is the proportion of survey weight retained. Risk is the weighted fraction of incorrect decisions among those retained. Distance measures proximity to the rule. It does not estimate the probability of being correct.\par
+\hyperref[Figure33]{Figure~\ref*{Figure33}} shows the selected model at its frozen cutoff of 0.199205 (rounded). We evaluated targets from 5\% to 100\% in one percentage point steps. The full set of cases remains the denominator for the right panel.\par
+\studyfigure{\resizebox{\linewidth}{222.0bp}{\includegraphics[width=\linewidth]{figures/retention.pdf}}}{Figure33}{Selective classification in 2023. The dotted line marks 80\% coverage. The blue curve counts only cases correctly flagged among retained decisions.}
+\subheading{SectionS13_2}{S13.2}{S13.2\hspace{9bp}The cost of fewer automatic decisions}
+At full coverage, 18.44\% of decisions were wrong. At approximately 80\% coverage, the error fraction fell to 13.77\%. The rule retained 72.49\% of all recurrent cases and identified 44.12\% of all cases, down from 56.71\%. Outcomes after possible human review remain unknown.\par
+At 5\% coverage, error reached 43.89\%. The low cutoff gave high positive scores more room to lie far from the boundary. This asymmetry helps explain why progressively deferring more decisions did not consistently improve accuracy. A service would need to measure the workload and outcomes of review before adopting such a rule.\par
+\setlength{\parskip}{2bp}

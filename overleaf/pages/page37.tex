@@ -1,0 +1,6 @@
+\sheet{16.8}
+\heading{SectionS12}{S12}{S12\hspace{9bp}Synthetic oversampling}
+\hyperref[Figure31]{Figure~\ref*{Figure31}} uses the original scores at 0.20 for the same 288,978 adults. Only logistic regression flagged everyone in this comparison. LightGBM missed 5,846 cases and raised 165,697 false alerts. Its lower false alert count than under random oversampling came with many more missed cases. These data do not establish the clinical value of synthetic records.\par
+\studyfigure{\resizebox{\linewidth}{210.545bp}{\includegraphics[width=\linewidth]{figures/matrix-SMOTENC.pdf}}}{Figure31}{Synthetic oversampling. Unweighted counts by reported history and decision. Green identifies the XGBoost family for comparison across strategies.}
+\hyperref[Figure32]{Figure~\ref*{Figure32}} separates the scores assigned to the two types of error. Synthetic observations enter training only. The distributions therefore describe errors on real respondents and reveal how far incorrect scores lie from the decision boundary.\par
+\studyfigure{\resizebox{\linewidth}{249.9bp}{\includegraphics[width=\linewidth]{figures/errors-SMOTENC.pdf}}}{Figure32}{Synthetic oversampling. Scores assigned to incorrect decisions, using the definition in \hyperref[SectionS3]{Section~\ref*{SectionS3}}. The vertical line marks 0.50. The panels use separate count scales.}

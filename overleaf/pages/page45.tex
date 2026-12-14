@@ -1,0 +1,36 @@
+\sheet{17.92}
+\setlength{\parskip}{4bp}
+\hyperref[Table23]{Table~\ref*{Table23}} gives the fold means and the spread of the held-out estimates. Overlapping training samples make this spread unsuitable as a confidence interval. The small gain at larger training fractions suggests that sample size alone explains little of the remaining error.\par
+\exhibit{table}{Table23}{Development performance by training fraction. Fold spread is the sample standard deviation of held-out AUROC across five folds. Mean fold sizes are rounded.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.25002\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}P{0.149992\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Training share} & \centering\arraybackslash \textbf{\color{headerink}Mean size} & \centering\arraybackslash \textbf{\color{headerink}Training} & \centering\arraybackslash \textbf{\color{headerink}Held out} & \centering\arraybackslash \textbf{\color{headerink}Gap} & \centering\arraybackslash \textbf{\color{headerink}Fold spread}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+10\% & \centering\arraybackslash 20,803 & \centering\arraybackslash 0.7927 & \centering\arraybackslash 0.7700 & \centering\arraybackslash 0.0227 & \centering\arraybackslash 0.0046\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}25\% & \centering\arraybackslash 52,007 & \centering\arraybackslash 0.7858 & \centering\arraybackslash 0.7732 & \centering\arraybackslash 0.0126 & \centering\arraybackslash 0.0053\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+50\% & \centering\arraybackslash 104,015 & \centering\arraybackslash 0.7813 & \centering\arraybackslash 0.7746 & \centering\arraybackslash 0.0067 & \centering\arraybackslash 0.0054\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}75\% & \centering\arraybackslash 156,022 & \centering\arraybackslash 0.7798 & \centering\arraybackslash 0.7751 & \centering\arraybackslash 0.0048 & \centering\arraybackslash 0.0053\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+100\% & \centering\arraybackslash 208,030 & \centering\arraybackslash 0.7792 & \centering\arraybackslash 0.7755 & \centering\arraybackslash 0.0036 & \centering\arraybackslash 0.0054\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+The mean held-out AUROC increased by 0.0055 across the observed range. The last doubling added about 0.0010. This pattern supports testing better measurements and prospective outcomes alongside further sample expansion. It does not establish an upper bound on performance or resolve the subgroup differences in \hyperref[Section12]{Section~\ref*{Section12}}. Extrapolating sample requirements beyond the observed sizes would require explicit assumptions about the curve shape [\hyperref[Ref52]{\ref*{Ref52}}].\par
+\heading{SectionS19}{S19}{S19\hspace{9bp}Exploratory cross-setting measurement check}
+\hyperref[Table24]{Table~\ref*{Table24}} compares reduced models across settings. The HBEDB workbook contains 1,930 trials from 163 participants [\hyperref[Ref8]{\ref*{Ref8}}]. We checked that age, sex, BMI, balance score and fall history were constant across repeated trials before retaining one record per person. Eighty participants met the age criterion. Four reported recurrent falls. We used age in completed years capped at 80 and the shared sex and BMI fields. The two reduced logistic models retained their US parameters. The brief database notice lists 193 people. The detailed abstract and the 163 unique workbook identifiers agree [\hyperref[Ref8]{\ref*{Ref8}}, \hyperref[Ref17]{\ref*{Ref17}}].\par
+\exhibit{table}{Table24}{Exploratory assessment across settings. The US evaluation is survey weighted. The Brazilian evaluation uses unweighted participant records.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-10\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.259979\usable}P{0.180008\usable}P{0.199976\usable}P{0.180008\usable}P{0.180008\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Model} & \centering\arraybackslash \textbf{\color{headerink}US AUROC} & \centering\arraybackslash \textbf{\color{headerink}Brazil AUROC} & \centering\arraybackslash \textbf{\color{headerink}Brazil AP} & \centering\arraybackslash \textbf{\color{headerink}Brazil Brier}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Age and sex & \centering\arraybackslash 0.5410 & \centering\arraybackslash 0.3372 & \centering\arraybackslash 0.0475 & \centering\arraybackslash 0.0562\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{5.65bp}{5.65bp}
+\rowcolor{stripe}Age, sex and BMI & \centering\arraybackslash 0.5654 & \centering\arraybackslash 0.4737 & \centering\arraybackslash 0.0723 & \centering\arraybackslash 0.0541\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+The two scores averaged 13.8\% and 12.9\% in Brazil against an observed 5.0\%. We omitted each of the four recurrent cases in turn while keeping both models fixed and retaining all 76 noncases. AUROC ranged from 0.200 to 0.441 for age and sex and from 0.333 to 0.588 after adding BMI. These ranges measure sensitivity to individual observations. They are not confidence intervals. The Brazilian sample provides no convincing evidence of transportability. It cannot validate the 17-input or 33-input models. A credible external study needs harmonized predictors and enough events for precise calibration assessment [\hyperref[Ref37]{\ref*{Ref37}}].\par
+\setlength{\parskip}{2bp}

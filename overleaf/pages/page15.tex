@@ -1,0 +1,21 @@
+\sheet{17.92}
+We selected class-weighted XGBoost with Platt scaling. In 2023, AUROC was 0.7855 (95\% interval 0.7793 to 0.7916) and AP was 0.4105. Calibration reduced Brier loss from 0.2016 to 0.0933 while preserving the ranking.\par
+\heading{Section7}{7}{7\hspace{9bp}Thresholds and statistical comparisons}
+\subheading{Section7_1}{7.1}{7.1\hspace{9bp}What does a positive flag mean?}
+\hyperref[Figure10]{Figure~\ref*{Figure10}} compares decision rules. We maximized F1 to give precision and recall equal weight in the comparison. This choice does not encode a clinical cost ratio. Each development record received a calibrated probability from a mapping fitted without its fold. We retained the highest maximizing cutoff (0.199205). We then fitted one Platt mapping to all out-of-fold scores and applied the unchanged cutoff to its 2023 outputs. Reoptimizing on the final mapping would give 0.199593. We did not use that value. \hyperref[Table9]{Table~\ref*{Table9}} gives the selected decisions.\par
+\studyfigure{\resizebox{\linewidth}{196.5bp}{\includegraphics[width=\linewidth]{figures/cutoffs.pdf}}}{Figure10}{Operating points for class-weighted XGBoost. Before and Platt use 0.20. The remaining rows use calibrated thresholds maximizing F1, maximizing Youden’s index or targeting 80\% development sensitivity.}
+\hyperref[Table9]{Table~\ref*{Table9}} counts each response once. Its off-diagonal cells show why even a rule that detects over half the cases can generate more false alerts than true positives.\par
+\exhibit{table}{Table9}{Raw 2023 counts for the development-selected rule. Percentages in the text use survey weights.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-8\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.310016\usable}P{0.239987\usable}P{0.239987\usable}P{0.209989\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Reported falls} & \centering\arraybackslash \textbf{\color{headerink}Flag negative} & \centering\arraybackslash \textbf{\color{headerink}Flag positive} & \centering\arraybackslash \textbf{\color{headerink}Total}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Zero or one & \centering\arraybackslash 211,379 & \centering\arraybackslash 36,890 & \centering\arraybackslash 248,269\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.45bp}{4.45bp}
+\rowcolor{stripe}At least two & \centering\arraybackslash 19,053 & \centering\arraybackslash 21,656 & \centering\arraybackslash 40,709\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.45bp}{4.45bp}
+Total & \centering\arraybackslash 230,432 & \centering\arraybackslash 58,546 & \centering\arraybackslash 288,978\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+Raw sensitivity was 53.2\%. Survey weighting gives 56.7\% sensitivity, 85.2\% specificity, 36.2\% precision, F1 of 0.4422 and a Matthews correlation coefficient (MCC) of 0.3502. The higher-sensitivity policy reached 84.1\% sensitivity while flagging 52.4\% of respondents. In 125 of 864 benchmark rows all scores cleared the cutoff. MCC and negative predictive value were undefined there. The calibrated F1 cutoff flagged 20.2\%, compared with 20.1\% at 0.20. The Youden and sensitivity-target cutoffs were 0.1094 and 0.0735.\par

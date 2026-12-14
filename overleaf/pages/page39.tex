@@ -1,0 +1,20 @@
+\sheet{17.85}
+\heading{SectionS14}{S14}{S14\hspace{9bp}Calibration intercept and slope}
+\subheading{SectionS14_1}{S14.1}{S14.1\hspace{9bp}Assessing the probability scale}
+For each original fit and the selected calibrated model we regressed the 2023 outcome on the log odds of the predicted probability using survey weights [\hyperref[Ref48]{\ref*{Ref48}}]. We clipped probabilities to the interval from 0.000001 to 0.999999. An ideal joint fit has intercept zero and slope one. A separate fit with slope fixed at one estimates calibration in the large. These diagnostic regressions did not update the predictions.\par
+\hyperref[Figure34]{Figure~\ref*{Figure34}} compares the six survey-trained classifiers with class-weighted XGBoost after Platt scaling. The low slope for Gaussian naive Bayes indicates that its original predictions varied too widely on the log-odds scale. All coefficients describe the temporal sample.\par
+\studyfigure{\resizebox{\linewidth}{238.5bp}{\input{figures/coefficients.tex}}}{Figure34}{Joint logistic calibration estimates. The dotted lines indicate ideal values. Green identifies the selected model. The other six rows use original scores.}
+\hyperref[Table20]{Table~\ref*{Table20}} compares the fitted intercept and slope with an offset estimated at a fixed slope. The two fits separate a shift in the overall probability level from a change in the spread of the scores.\par
+\exhibit{table}{Table20}{Calibration estimates for class-weighted XGBoost in 2023.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.249995\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Score scale} & \centering\arraybackslash \textbf{\color{headerink}Intercept} & \centering\arraybackslash \textbf{\color{headerink}Slope} & \centering\arraybackslash \textbf{\color{headerink}Fixed slope} & \centering\arraybackslash \textbf{\color{headerink}Offset fit} & \centering\arraybackslash \textbf{\color{headerink}Brier loss}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Original & \centering\arraybackslash $-$2.072 & \centering\arraybackslash 1.113 & \centering\arraybackslash 1.000 & \centering\arraybackslash $-$2.024 & \centering\arraybackslash 0.2016\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.25bp}{3.25bp}
+\rowcolor{stripe}Platt calibrated & \centering\arraybackslash 0.023 & \centering\arraybackslash 1.056 & \centering\arraybackslash 1.000 & \centering\arraybackslash $-$0.062 & \centering\arraybackslash 0.0933\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+\subheading{SectionS14_2}{S14.2}{S14.2\hspace{9bp}Residual overestimation}
+The large negative offset before calibration indicates systematic overestimation. Platt scaling reduced this discrepancy substantially. The remaining negative offset and slope above one can coexist because the joint intercept describes the fitted log odds at a predicted probability of 0.50. Estimates close to the ideal overall can still conceal errors in subgroups or at particular thresholds.\par

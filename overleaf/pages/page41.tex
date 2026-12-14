@@ -1,0 +1,36 @@
+\sheet{16.95}
+\heading{SectionS16}{S16}{S16\hspace{9bp}Which feature pairs influenced the score together?}
+\subheading{SectionS16_1}{S16.1}{S16.1\hspace{9bp}Interactions within the fitted trees}
+Using the same sample as \hyperref[SectionS15]{Section~\ref*{SectionS15}}, we computed exact tree SHAP interactions for all 136 distinct pairs of 17 inputs [\hyperref[Ref33]{\ref*{Ref33}}]. We checked matrix symmetry and verified that row sums reproduced individual feature contributions within numerical tolerance. We excluded diagonal main effects, added both symmetric entries for each pair and multiplied by the Platt slope. We then averaged the absolute pair contributions using survey weights.\par
+\hyperref[Figure36]{Figure~\ref*{Figure36}} ranks the seven largest values. Absolute magnitudes allow positive and negative contributions to count equally. They do not indicate whether a combination consistently raises the score.\par
+\studyfigure{\resizebox{\linewidth}{219.499bp}{\includegraphics[width=\linewidth]{figures/interact.pdf}}}{Figure36}{The seven largest pair contributions in calibrated log odds. Green highlights the two highest observed means. \hyperref[Table21]{Table~\ref*{Table21}} includes all pairs.}
+\hyperref[Table21]{Table~\ref*{Table21}} ranks all 136 pairs before rounding, with ranks 1–68 on the left and 69–136 on the right. The less prominent pairs provide a reference for the leading contributions. Magnitudes on the calibrated log-odds scale describe the fitted model and give neither the direction of an interaction nor its causal effect.\par
+\exhibit{table}{Table21}{Complete ranking by weighted mean absolute interaction in calibrated log odds. Physical and Mental denote unhealthy days. General denotes general health.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.069977\usable}P{0.290059\usable}P{0.139954\usable}P{0.069977\usable}P{0.290059\usable}P{0.139954\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Rank} & \textbf{\color{headerink}Predictor pair} & \centering\arraybackslash \textbf{\color{headerink}Magnitude} & \centering\arraybackslash \textbf{\color{headerink}Rank} & \textbf{\color{headerink}Predictor pair} & \centering\arraybackslash \textbf{\color{headerink}Magnitude}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+1 & Physical × Walking & \centering\arraybackslash 0.0470523 & \centering\arraybackslash 69 & Mental × Errands & \centering\arraybackslash 0.0029093\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+2 & Arthritis × Walking & \centering\arraybackslash 0.0462936 & \centering\arraybackslash 70 & Age × Dressing & \centering\arraybackslash 0.0029060\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+3 & Depression × Walking & \centering\arraybackslash 0.0225836 & \centering\arraybackslash 71 & Depression × Errands & \centering\arraybackslash 0.0027738\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+4 & Cognition × Walking & \centering\arraybackslash 0.0222457 & \centering\arraybackslash 72 & BMI × Errands & \centering\arraybackslash 0.0026568\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+5 & Female × Depression & \centering\arraybackslash 0.0219219 & \centering\arraybackslash 73 & Mental × Stroke & \centering\arraybackslash 0.0025694\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+6 & Age × Female & \centering\arraybackslash 0.0197242 & \centering\arraybackslash 74 & Stroke × Arthritis & \centering\arraybackslash 0.0025086\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+7 & Physical × Cognition & \centering\arraybackslash 0.0175248 & \centering\arraybackslash 75 & BMI × Diabetes & \centering\arraybackslash 0.0025064\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+8 & Walking × Dressing & \centering\arraybackslash 0.0172542 & \centering\arraybackslash 76 & Diabetes × Cognition & \centering\arraybackslash 0.0024674\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+9 & Mental × Arthritis & \centering\arraybackslash 0.0163360 & \centering\arraybackslash 77 & Hearing × Cognition & \centering\arraybackslash 0.0023684\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+10 & Age × Arthritis & \centering\arraybackslash 0.0144476 & \centering\arraybackslash 78 & Physical × Dressing & \centering\arraybackslash 0.0023639\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{0.48bp}{0.48bp}
+11 & Mental × Walking & \centering\arraybackslash 0.0143083 & \centering\arraybackslash 79 & Stroke × Errands & \centering\arraybackslash 0.0023609\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}

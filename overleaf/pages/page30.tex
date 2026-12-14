@@ -1,0 +1,21 @@
+\sheet{17.85}
+\subheading{SectionS4_2}{S4.2}{S4.2\hspace{9bp}Interpreting a high score on an error}
+The 0.9037 median describes the probability of zero or one fall among people who actually reported recurrence and whom the model missed. It does not estimate the probability that a negative decision is correct. That separate measure uses all negative decisions. The survey-weighted negative predictive value was 93.0\%. The 95\% intervals in \hyperref[Figure16]{Figure~\ref*{Figure16}} answer a different question about the precision of population estimates.\par
+\heading{SectionS5}{S5}{S5\hspace{9bp}How often did the algorithms make the same mistake?}
+\subheading{SectionS5_1}{S5.1}{S5.1\hspace{9bp}Matched errors on the same respondents}
+We matched the six decisions in \hyperref[Figure17]{Figure~\ref*{Figure17}} within each 2023 response and counted how many classifiers made an error. \hyperref[Figure20]{Figure~\ref*{Figure20}} shows how often these errors coincided. Each respondent contributes to one count. Cases that every classifier misses cannot be recovered by a majority vote. We excluded the separately calibrated rule to avoid giving XGBoost two votes.\par
+\studyfigure{\resizebox{\linewidth}{230.25bp}{\includegraphics[width=\linewidth]{figures/common.pdf}}}{Figure20}{Numbers of comparison respondents receiving a false alert and recurrent cases missed by one to six classifiers. The plot omits respondents classified correctly by all six models.}
+\hyperref[Table18]{Table~\ref*{Table18}} includes unanimous correct decisions. All six models missed 14,591 of 40,709 recurrent cases (35.84\%). They also flagged 24,253 of 248,269 comparison respondents (9.77\%). The shared predictors and common decision threshold may contribute to this agreement.\par
+\exhibit{table}{Table18}{Respondents by number of incorrect decisions. Each row sums to its group size.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.250094\usable}P{0.149977\usable}P{0.149977\usable}P{0.149977\usable}P{0.149977\usable}P{0.149977\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Reported falls} & \centering\arraybackslash \textbf{\color{headerink}None wrong} & \centering\arraybackslash \textbf{\color{headerink}One or two} & \centering\arraybackslash \textbf{\color{headerink}Three or four} & \centering\arraybackslash \textbf{\color{headerink}Five or six} & \centering\arraybackslash \textbf{\color{headerink}Total}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Zero or one & \centering\arraybackslash 186,855 & \centering\arraybackslash 22,386 & \centering\arraybackslash 8,214 & \centering\arraybackslash 30,814 & \centering\arraybackslash 248,269\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}Two or more & \centering\arraybackslash 17,185 & \centering\arraybackslash 3,897 & \centering\arraybackslash 2,154 & \centering\arraybackslash 17,473 & \centering\arraybackslash 40,709\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+\subheading{SectionS5_2}{S5.2}{S5.2\hspace{9bp}Implications for a future ensemble}
+A majority vote among these six binary decisions would preserve every unanimous error. Combining continuous scores or changing a cutoff might change individual decisions, but the overlap alone cannot\par

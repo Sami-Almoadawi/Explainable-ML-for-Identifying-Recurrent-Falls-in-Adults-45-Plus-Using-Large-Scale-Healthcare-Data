@@ -1,0 +1,22 @@
+\sheet{17.92}
+\exhibit{table}{Table22}{Empirical coverage by reported history and average number of labels.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.249995\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Rule} & \centering\arraybackslash \textbf{\color{headerink}Year} & \centering\arraybackslash \textbf{\color{headerink}Noncases} & \centering\arraybackslash \textbf{\color{headerink}Cases} & \centering\arraybackslash \textbf{\color{headerink}Overall} & \centering\arraybackslash \textbf{\color{headerink}Mean size}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Pooled & \centering\arraybackslash 2020 & \centering\arraybackslash 90.53\% & \centering\arraybackslash 86.25\% & \centering\arraybackslash 89.92\% & \centering\arraybackslash 1.499\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}Pooled & \centering\arraybackslash 2023 & \centering\arraybackslash 89.00\% & \centering\arraybackslash 91.10\% & \centering\arraybackslash 89.29\% & \centering\arraybackslash 1.538\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+By class & \centering\arraybackslash 2020 & \centering\arraybackslash 90.07\% & \centering\arraybackslash 89.26\% & \centering\arraybackslash 89.96\% & \centering\arraybackslash 1.556\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.85bp}{1.85bp}
+\rowcolor{stripe}By class & \centering\arraybackslash 2023 & \centering\arraybackslash 88.42\% & \centering\arraybackslash 93.37\% & \centering\arraybackslash 89.12\% & \centering\arraybackslash 1.588\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+In 2023, class-specific cutoffs improved case coverage but returned both labels for 58.78\% of responses, up from 53.76\%. No set was empty. Coverage measures inclusion, so an ambiguous set always counts as covered. Prior model selection used the development wave. Survey sampling and temporal change also limit exchangeability. These exploratory estimates carry no guaranteed coverage in a future population. Finite calibration samples add variability to the observed coverage [\hyperref[Ref50]{\ref*{Ref50}}].\par
+\heading{SectionS18}{S18}{S18\hspace{9bp}Learning curves and the value of additional records}
+\subheading{SectionS18_1}{S18.1}{S18.1\hspace{9bp}Twenty-five development fits}
+Within each of the five original 2020 folds, we shuffled the training partition once using seed 42 plus the fold number. We trained on nested fractions of 10\%, 25\%, 50\%, 75\% and 100\%. Each fit recomputed imputation values and inverse class weights using its own subset. We held tree settings and model seed fixed. The validation partition stayed the same at every size within a fold. No 2023 outcomes entered these fits.\par
+\hyperref[Figure38]{Figure~\ref*{Figure38}} contrasts survey-weighted training and validation AUROC [\hyperref[Ref51]{\ref*{Ref51}}]. The gap between the curves narrows at larger sample sizes. A smaller gap reflects both lower training performance and slightly higher validation performance.\par
+\studyfigure{\resizebox{\linewidth}{250.5bp}{\includegraphics[width=\linewidth]{figures/samplecurve.pdf}}}{Figure38}{Learning curves for the 17-input class-weighted model. Vertical bars show one sample standard deviation across the five folds at each size.}

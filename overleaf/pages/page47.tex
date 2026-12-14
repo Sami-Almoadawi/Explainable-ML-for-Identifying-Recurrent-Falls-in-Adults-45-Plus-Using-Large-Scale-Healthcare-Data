@@ -1,0 +1,9 @@
+\sheet{18.2}
+\setlength{\parskip}{4bp}
+\heading{SectionS22}{S22}{S22\hspace{9bp}Threshold analysis for hypothetical review}
+\hyperref[Figure39]{Figure~\ref*{Figure39}} compares hypothetical review strategies across thresholds from 0.05 to 0.40 in steps of 0.01. We calculated net benefit at each threshold t using the reported survey response as the outcome.\par
+\vspace{7bp}\[\operatorname{Net\ benefit}(t)=\mathrm{TP}_{w}-\mathrm{FP}_{w}\cdot\frac{t}{1-t}\]\vspace{7bp}
+$\mathrm{TP}_{w}$ and $\mathrm{FP}_{w}$ denote the survey-weighted fractions of all respondents who were true positives and false positives, respectively. The ratio $t/(1-t)$ gives the relative penalty for a false alert. We assumed no treatment effect.\par
+\studyfigure{\resizebox{\linewidth}{214.5bp}{\input{figures/decision.tex}}}{Figure39}{Exploratory decision curves on the 2023 wave. The left panel shows net benefit per 1,000 respondents. Values below zero fall outside the plotted range. The right panel shows the incremental net benefit of the full model over survey-weighted LR.}
+At 0.20, the full model yielded 40.90 net true-positive equivalents per 1,000, compared with 40.09 for survey-weighted LR and 31.95 for the reduced XGBoost model. Reviewing everyone yielded $-$88.88 and reviewing nobody yielded zero. The incremental difference of 0.81 per 1,000 is descriptive. Direct questioning provides the outcome whenever a reliable answer is available. No clinical benefit was measured.\par
+\setlength{\parskip}{2bp}

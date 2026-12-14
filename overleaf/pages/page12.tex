@@ -1,0 +1,18 @@
+\sheet{17.92}
+\studyfigure{\resizebox{\linewidth}{385.3bp}{\input{figures/correlation.tex}}}{Figure7}{Development correlations using numeric survey codes after recoding. The outcome is shown separately from the 17 model inputs.}
+\subheading{Section4_3}{4.3}{4.3\hspace{9bp}Computing scale}
+We processed 835,281 survey responses using central processing units (CPUs). We read only the byte ranges needed for the analysis and kept the resulting matrices in memory. Python 3.12 handled model fitting and evaluation on Linux. The full workflow also uses Node.js for two supplementary checks of age patterns and the relative cost of missed cases versus false alerts.\par
+\hyperref[Table7]{Table~\ref*{Table7}} distinguishes the benchmark runs from the broader Linux environment. Summing the 36 recorded configuration times gives 104.46 seconds on Linux and 67.13 seconds on Windows. These sums exclude other stages of the workflow and cannot establish a platform speed advantage. The logs identify logical processors but omit CPU model names and physical core counts.\par
+\exhibit{table}{Table7}{Recorded execution environments. RAM is in bytes. Timings refer only to the final benchmark configurations.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.230024\usable}P{0.18001\usable}P{0.109952\usable}P{0.210077\usable}P{0.129898\usable}P{0.140019\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Run} & \centering\arraybackslash \textbf{\color{headerink}OS and CPU} & \centering\arraybackslash \textbf{\color{headerink}Logical CPUs} & \centering\arraybackslash \textbf{\color{headerink}RAM} & \centering\arraybackslash \textbf{\color{headerink}Python} & \centering\arraybackslash \textbf{\color{headerink}Node.js}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Benchmark & \centering\arraybackslash Linux x86\_64 & \centering\arraybackslash 2 & 8,344,281,088 & \centering\arraybackslash 3.12.15 & \centering\arraybackslash 20.20.2\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.4000000000000004bp}{2.4000000000000004bp}
+Study analyses & \centering\arraybackslash Linux x86\_64 & \centering\arraybackslash 9 & 10,451,402,752 & \centering\arraybackslash 3.12.16 & \centering\arraybackslash 24.24.0\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{2.4000000000000004bp}{2.4000000000000004bp}
+Replication & Windows AMD64 & \centering\arraybackslash 16 & 16,808,742,912 & \centering\arraybackslash 3.12.10 & \centering\arraybackslash 26.15.0\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}

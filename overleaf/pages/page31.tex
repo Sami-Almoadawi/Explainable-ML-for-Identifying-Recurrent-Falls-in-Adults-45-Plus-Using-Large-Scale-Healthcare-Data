@@ -1,0 +1,11 @@
+\sheet{17.92}
+\noindent establish an ensemble benefit. A future study could examine whether new information helps the people missed by all six models.\par
+\heading{SectionS6}{S6}{S6\hspace{9bp}How training strategy affected the six algorithms}
+\subheading{SectionS6_1}{S6.1}{S6.1\hspace{9bp}Thirty-six comparisons before recalibration}
+The labels XGB and LGBM denote XGBoost and LightGBM. \hyperref[Figure21]{Figure~\ref*{Figure21}} compares each classifier under all six training strategies described in \hyperref[Section5]{Section~\ref*{Section5}}. We used the original 2023 scores for both measures. Survey weights enter the evaluation of every cell, including fits that gave every training record equal weight.\par
+\studyfigure{\resizebox{\linewidth}{260.25bp}{\input{figures/sweep.tex}}}{Figure21}{All 36 combinations of algorithm and training strategy. Darker cells indicate better performance within a panel. Higher AUROC and lower Brier loss are preferable. Raw denotes unweighted training and Weighted denotes inverse class-frequency weights.}
+\subheading{SectionS6_2}{S6.2}{S6.2\hspace{9bp}Why the best cell depends on the question}
+Random oversampling with LightGBM produced the highest observed AUROC (0.7856), but its Brier loss was 0.2017. Unweighted XGBoost achieved a nearly identical AUROC of 0.7854 and a much lower loss of 0.0937. In this setting, changing the class distribution could affect probability accuracy substantially while leaving ranking almost unchanged.\par
+The green labels in \hyperref[Figure17]{Figure~\ref*{Figure17}} and \hyperref[Figure18]{Figure~\ref*{Figure18}} refer to the comparison within the survey-weighted row. The primary model in \hyperref[SectionS4]{Section~\ref*{SectionS4}} came from the 2020 selection procedure, which also considered probability calibration. The exploratory 2023 rankings did not change that selection.\par
+\subheading{SectionS6_3}{S6.3}{S6.3\hspace{9bp}Checks of classification errors}
+We recomputed the four confusion counts, AUROC, average precision and Brier loss for each configuration and the selected rule. At 0.20, seven of the 36 original fits flagged everyone, yielding 100\%\par

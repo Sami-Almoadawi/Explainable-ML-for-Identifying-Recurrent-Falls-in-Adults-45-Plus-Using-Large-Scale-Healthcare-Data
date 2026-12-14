@@ -1,0 +1,23 @@
+\sheet{18.25}
+\setlength{\parskip}{4bp}
+\exhibit{table}{Table12}{Temporal sensitivity analysis. Each XGBoost model uses its own development threshold. LR uses 0.20.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.249995\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Model} & \centering\arraybackslash \textbf{\color{headerink}AUROC} & \centering\arraybackslash \textbf{\color{headerink}AP} & \centering\arraybackslash \textbf{\color{headerink}Brier} & \centering\arraybackslash \textbf{\color{headerink}Recall} & \centering\arraybackslash \textbf{\color{headerink}Precision}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+17-input XGBoost & \centering\arraybackslash 0.7855 & \centering\arraybackslash 0.4105 & \centering\arraybackslash 0.0933 & \centering\arraybackslash 56.7\% & \centering\arraybackslash 36.2\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.4000000000000001bp}{1.4000000000000001bp}
+\rowcolor{stripe}12-input XGBoost & \centering\arraybackslash 0.7542 & \centering\arraybackslash 0.3568 & \centering\arraybackslash 0.0981 & \centering\arraybackslash 51.3\% & \centering\arraybackslash 32.7\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.4000000000000001bp}{1.4000000000000001bp}
+17-input LR & \centering\arraybackslash 0.7804 & \centering\arraybackslash 0.4015 & \centering\arraybackslash 0.0941 & \centering\arraybackslash 53.0\% & \centering\arraybackslash 37.7\%\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+Removing the five inputs reduced AUROC by 0.0312 (paired pointwise 95\% interval 0.0277–0.0348). The reduced cutoff was 0.1830. Both models flagged about 20.2\% of the weighted sample. The difference quantifies the information these measures carry together. Other responses may also follow a fall, so even the reduced model cannot establish temporal order.\par
+The Brazilian comparison had only four recurrent cases. \hyperref[SectionS19]{Section~\ref*{SectionS19}} reports this measurement check separately. A transportability study would require compatible inputs and enough events for precise evaluation [\hyperref[Ref37]{\ref*{Ref37}}].\par
+\subheading{Section13_2}{13.2}{13.2\hspace{9bp}Remaining clinical and statistical limitations}
+Depression and mentally unhealthy days do not establish medication exposure. Neither release provided a comparable measure of fall-risk-increasing drugs (FRIDs), dose changes or polypharmacy. We also lacked measures of orthostatic hypotension, nocturia or urinary incontinence, and sarcopenia. Future studies should assess these factors, home hazards and balance before follow-up.\par
+Our approximate variance estimator treats respondents as sampling units and does not incorporate refitting, selection or the entire survey process. Corrected tests control multiplicity within defined families only. We inspected the later release before designing extensions. New confirmation requires data that played no role in any research decision. Selective recall of severe falls could strengthen associations with disability. Omission of milder events could move some recurrent cases into the comparison group. The net direction of bias is uncertain.\par
+\subheading{Section13_3}{13.3}{13.3\hspace{9bp}Appropriate use}
+As defined in \hyperref[Section1]{Section~\ref*{Section1}}, the outcome is reported history. The score cannot determine eligibility for care. Under the 2022 World Falls Guidelines, an older adult with a single fall causing injury that requires medical treatment warrants multifactorial assessment. A single non-severe fall with gait or balance impairment indicates intermediate risk and calls for targeted strength and balance exercise [\hyperref[Ref14]{\ref*{Ref14}}, \hyperref[Ref38]{\ref*{Ref38}}].\par
+\setlength{\parskip}{2bp}

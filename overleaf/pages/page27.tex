@@ -1,0 +1,20 @@
+\sheet{17.45}
+\subheading{SectionS1_5}{S1.5}{S1.5\hspace{9bp}Scoring policies for the subgroup audit}
+\hyperref[Table16]{Table~\ref*{Table16}} holds the classifier fixed and changes the probability mapping or the decision threshold. At 0.20 the original scores flagged almost everyone. Recalibration removed most of those alerts. Changing the calibrated cutoff then added 242 flags without changing the Brier loss because the probabilities stayed the same.\par
+\exhibit{table}{Table16}{Three 2023 policies for class-weighted XGBoost. Counts are unweighted. Percentages and Brier loss use survey weights.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-20\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.110006\usable}P{0.110006\usable}P{0.099978\usable}P{0.099978\usable}P{0.099978\usable}P{0.099978\usable}P{0.090049\usable}P{0.110006\usable}P{0.099978\usable}P{0.080022\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Score} & \centering\arraybackslash \textbf{\color{headerink}Cutoff} & \centering\arraybackslash \textbf{\color{headerink}Flags} & \textbf{\color{headerink}True positives} & \textbf{\color{headerink}False positives} & \centering\arraybackslash \textbf{\color{headerink}Flagged} & \centering\arraybackslash \textbf{\color{headerink}Recall} & \centering\arraybackslash \textbf{\color{headerink}Specificity} & \centering\arraybackslash \textbf{\color{headerink}Precision} & \centering\arraybackslash \textbf{\color{headerink}Brier}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Original & \centering\arraybackslash 0.200000 & \centering\arraybackslash 279,731 & \centering\arraybackslash 40,509 & \centering\arraybackslash 239,222 & \centering\arraybackslash 96.32\% & \centering\arraybackslash 99.51\% & \centering\arraybackslash 4.15\% & \centering\arraybackslash 13.32\% & \centering\arraybackslash 0.2016\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.35bp}{1.35bp}
+Platt fixed & \centering\arraybackslash 0.200000 & \centering\arraybackslash 58,304 & \centering\arraybackslash 21,607 & \centering\arraybackslash 36,697 & \centering\arraybackslash 20.10\% & \centering\arraybackslash 56.57\% & \centering\arraybackslash 85.30\% & \centering\arraybackslash 36.28\% & \centering\arraybackslash 0.0933\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.35bp}{1.35bp}
+Platt F1 & \centering\arraybackslash 0.199205 & \centering\arraybackslash 58,546 & \centering\arraybackslash 21,656 & \centering\arraybackslash 36,890 & \centering\arraybackslash 20.17\% & \centering\arraybackslash 56.71\% & \centering\arraybackslash 85.23\% & \centering\arraybackslash 36.23\% & \centering\arraybackslash 0.0933\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+\heading{SectionS2}{S2}{S2\hspace{9bp}Which errors did each classifier make?}
+\subheading{SectionS2_1}{S2.1}{S2.1\hspace{9bp}A common decision threshold}
+\hyperref[Figure17]{Figure~\ref*{Figure17}} uses the six original survey-weighted classifiers from \hyperref[SectionS1]{Section~\ref*{SectionS1}} at a common score cutoff of 0.20. We counted each respondent once per model. True negatives (TN) and true positives (TP) appear on the diagonal. False positives (FP) represent alerts among people with zero or one fall. False negatives (FN) represent missed cases of recurrent falls.\par
+\studyfigure{\resizebox{\linewidth}{348.75bp}{\includegraphics[width=\linewidth]{figures/matrix-survey.pdf}}}{Figure17}{Confusion matrices for the six algorithms before recalibration. Rows represent reported falls and columns represent decisions. Each matrix contains 248,269 comparison respondents and 40,709 recurrent cases. All panels use the same blue scale.}

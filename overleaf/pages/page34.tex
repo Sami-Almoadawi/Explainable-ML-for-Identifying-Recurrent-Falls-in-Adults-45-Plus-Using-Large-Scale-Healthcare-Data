@@ -1,0 +1,6 @@
+\sheet{16.8}
+\heading{SectionS9}{S9}{S9\hspace{9bp}Inverse class-frequency weights}
+\hyperref[Figure25]{Figure~\ref*{Figure25}} uses the original scores at 0.20 for the same 288,978 adults. Logistic regression and the decision tree flagged everyone. XGBoost missed only 200 cases but produced 239,222 false alerts. By contrast, the calibrated rule in \hyperref[Figure19]{Figure~\ref*{Figure19}} produced 36,890 false alerts. Its probability scale and threshold both differ from this comparison.\par
+\studyfigure{\resizebox{\linewidth}{214.385bp}{\includegraphics[width=\linewidth]{figures/matrix-weighted.pdf}}}{Figure25}{Inverse class-frequency weights. Unweighted counts by reported history and decision. Green identifies the XGBoost family for comparison across strategies.}
+\hyperref[Figure26]{Figure~\ref*{Figure26}} separates the scores assigned to the two types of error. When a classifier flags everyone, only false alerts contribute to its error distribution. An absent group of misses cannot establish accurate probabilities.\par
+\studyfigure{\resizebox{\linewidth}{247.59bp}{\includegraphics[width=\linewidth]{figures/errors-weighted.pdf}}}{Figure26}{Inverse class-frequency weights. Scores assigned to incorrect decisions, using the definition in \hyperref[SectionS3]{Section~\ref*{SectionS3}}. The vertical line marks 0.50. The panels use separate count scales.}

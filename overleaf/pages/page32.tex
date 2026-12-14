@@ -1,0 +1,29 @@
+\sheet{16.8}
+\noindent sensitivity and zero specificity. \hyperref[SectionS8]{Sections~\ref*{SectionS8}}–\hyperref[SectionS12]{\ref*{SectionS12}} compare the counts and error distributions across the five alternatives to survey weighting.\par
+\heading{SectionS7}{S7}{S7\hspace{9bp}How many recurrent cases appear near the top of the list?}
+\subheading{SectionS7_1}{S7.1}{S7.1\hspace{9bp}Cumulative gains and lift}
+\hyperref[Figure22]{Figure~\ref*{Figure22}} ranks respondents by decreasing score and asks what fraction of recurrent cases falls within a given fraction of the survey-weighted population [\hyperref[Ref46]{\ref*{Ref46}}]. We call this case fraction cumulative gain. Dividing it by the fraction reviewed gives lift relative to a random ordering. At a tied score boundary we included the same fraction of each tied respondent’s weight.\par
+\studyfigure{\resizebox{\linewidth}{253.5bp}{\includegraphics[width=\linewidth]{figures/capacity.pdf}}}{Figure22}{Cumulative gain and lift for the six survey-weighted models and the separately calibrated XGBoost rule. The dotted reference represents random ordering. The curves start at 1\% coverage. Closely overlapping lines reflect similar rankings.}
+\hyperref[Table19]{Table~\ref*{Table19}} compares fixed review fractions. Among the highest-scoring 20\% under the selected rule, 36.4\% reported recurrence. This group contained 56.4\% of all recurrent cases, about 2.82 times the fraction expected under random review.\par
+\exhibit{table}{Table19}{Survey-weighted performance at fixed review fractions in 2023. The last row uses the selected calibrated model.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-12\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.249995\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}P{0.149997\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Classifier} & \centering\arraybackslash \textbf{\color{headerink}Gain at 10\%} & \centering\arraybackslash \textbf{\color{headerink}Gain at 20\%} & \centering\arraybackslash \textbf{\color{headerink}Lift at 20\%} & \centering\arraybackslash \textbf{\color{headerink}Precision} & \centering\arraybackslash \textbf{\color{headerink}Cases outside}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Logistic regression & \centering\arraybackslash 35.9\% & \centering\arraybackslash 55.9\% & \centering\arraybackslash 2.79 & \centering\arraybackslash 36.0\% & \centering\arraybackslash 44.1\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.8bp}{1.8bp}
+\rowcolor{stripe}Decision tree & \centering\arraybackslash 34.3\% & \centering\arraybackslash 53.7\% & \centering\arraybackslash 2.69 & \centering\arraybackslash 34.6\% & \centering\arraybackslash 46.3\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.8bp}{1.8bp}
+Random forest & \centering\arraybackslash 36.0\% & \centering\arraybackslash 55.6\% & \centering\arraybackslash 2.78 & \centering\arraybackslash 35.9\% & \centering\arraybackslash 44.4\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.8bp}{1.8bp}
+\rowcolor{stripe}Naive Bayes & \centering\arraybackslash 34.4\% & \centering\arraybackslash 54.2\% & \centering\arraybackslash 2.71 & \centering\arraybackslash 34.9\% & \centering\arraybackslash 45.8\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.8bp}{1.8bp}
+XGBoost & \centering\arraybackslash 36.7\% & \centering\arraybackslash 56.2\% & \centering\arraybackslash 2.81 & \centering\arraybackslash 36.2\% & \centering\arraybackslash 43.8\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.8bp}{1.8bp}
+\rowcolor{stripe}LightGBM & \centering\arraybackslash 36.5\% & \centering\arraybackslash 56.0\% & \centering\arraybackslash 2.80 & \centering\arraybackslash 36.1\% & \centering\arraybackslash 44.0\%\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{1.8bp}{1.8bp}
+Selected XGBoost & \centering\arraybackslash 36.9\% & \centering\arraybackslash 56.4\% & \centering\arraybackslash 2.82 & \centering\arraybackslash 36.4\% & \centering\arraybackslash 43.6\%\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+Precision and the fraction of recurrent cases outside the review group use 20\% coverage. A fixed review fraction differs from the fixed probability cutoff in \hyperref[Table9]{Table~\ref*{Table9}}. These results describe past survey responses. They cannot establish clinical benefit or justify withholding assessment from respondents with lower scores.\par

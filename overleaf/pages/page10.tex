@@ -1,0 +1,49 @@
+\sheet{17.92}
+\exhibit{table}{Table6}{Data dictionary in model order, followed by outcome, weight and audit field. Starts are one-based byte positions. Percentages measure missingness among eligible respondents before imputation.}
+\par\begingroup\color{ink}\fontsize{9.0bp}{10.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-14\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.139972\usable}P{0.150012\usable}P{0.11999\usable}P{0.129931\usable}P{0.069986\usable}P{0.069986\usable}P{0.320104\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Field} & \textbf{\color{headerink}Code in both waves} & \textbf{\color{headerink}Start 2020 / 2023} & \centering\arraybackslash \textbf{\color{headerink}Type} & \centering\arraybackslash \textbf{\color{headerink}2020 \%} & \centering\arraybackslash \textbf{\color{headerink}2023 \%} & \textbf{\color{headerink}Valid values and recoding}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Age & \centering\arraybackslash \_AGE80 & \centering\arraybackslash 1983 / 2068 & \centering\arraybackslash Continuous & \centering\arraybackslash 0.00 & \centering\arraybackslash 0.00 & 45–80 retained. Ages $\geq$80 share code 80.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Female & \centering\arraybackslash SEXVAR & \centering\arraybackslash 91 / 88 & \centering\arraybackslash Binary & \centering\arraybackslash 0.00 & \centering\arraybackslash 0.00 & 1 male $\rightarrow$ 0, 2 female $\rightarrow$ 1.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+BMI & \centering\arraybackslash \_BMI5 & \centering\arraybackslash 1997 / 2082 & \centering\arraybackslash Continuous & \centering\arraybackslash 7.11 & \centering\arraybackslash 6.25 & Divide by 100. Observed 12.02–94.66 and 12.02–99.82.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+General health & \centering\arraybackslash GENHLTH & \centering\arraybackslash 101 / 101 & \centering\arraybackslash Ordinal & \centering\arraybackslash 0.24 & \centering\arraybackslash 0.30 & 1 excellent through 5 poor. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Physical days & \centering\arraybackslash PHYSHLTH & \centering\arraybackslash 102 / 102 & \centering\arraybackslash Continuous & \centering\arraybackslash 2.23 & \centering\arraybackslash 2.60 & 1–30 days, 88 $\rightarrow$ 0. Exclude 77 and 99 from the median.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Mental days & \centering\arraybackslash MENTHLTH & \centering\arraybackslash 104 / 104 & \centering\arraybackslash Continuous & \centering\arraybackslash 1.84 & \centering\arraybackslash 1.80 & 1–30 days, 88 $\rightarrow$ 0. Exclude 77 and 99 from the median.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Inactivity & \centering\arraybackslash EXERANY2 & \centering\arraybackslash 112 / 113 & \centering\arraybackslash Binary & \centering\arraybackslash 0.17 & \centering\arraybackslash 0.28 & 1 active $\rightarrow$ 0, 2 inactive $\rightarrow$ 1. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Stroke & \centering\arraybackslash CVDSTRK3 & \centering\arraybackslash 117 / 140 & \centering\arraybackslash Binary & \centering\arraybackslash 0.30 & \centering\arraybackslash 0.36 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Depression & \centering\arraybackslash ADDEPEV3 & \centering\arraybackslash 124 / 146 & \centering\arraybackslash Binary & \centering\arraybackslash 0.43 & \centering\arraybackslash 0.48 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Arthritis & \centering\arraybackslash HAVARTH4 & \centering\arraybackslash 123 / 148 & \centering\arraybackslash Binary & \centering\arraybackslash 0.57 & \centering\arraybackslash 0.58 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Diabetes & \centering\arraybackslash DIABETE4 & \centering\arraybackslash 126 / 149 & \centering\arraybackslash Binary & \centering\arraybackslash 0.17 & \centering\arraybackslash 0.18 & 1 $\rightarrow$ 1. Gestational (2), no (3) and borderline (4) $\rightarrow$ 0. Exclude 7 and 9 from the median.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Hearing & \centering\arraybackslash DEAF & \centering\arraybackslash 196 / 215 & \centering\arraybackslash Binary & \centering\arraybackslash 0.39 & \centering\arraybackslash 0.41 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Vision & \centering\arraybackslash BLIND & \centering\arraybackslash 197 / 216 & \centering\arraybackslash Binary & \centering\arraybackslash 0.33 & \centering\arraybackslash 0.37 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Cognition & \centering\arraybackslash DECIDE & \centering\arraybackslash 198 / 217 & \centering\arraybackslash Binary & \centering\arraybackslash 0.57 & \centering\arraybackslash 0.62 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Walking & \centering\arraybackslash DIFFWALK & \centering\arraybackslash 199 / 218 & \centering\arraybackslash Binary & \centering\arraybackslash 0.40 & \centering\arraybackslash 0.43 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Dressing & \centering\arraybackslash DIFFDRES & \centering\arraybackslash 200 / 219 & \centering\arraybackslash Binary & \centering\arraybackslash 0.14 & \centering\arraybackslash 0.15 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Errands & \centering\arraybackslash DIFFALON & \centering\arraybackslash 201 / 220 & \centering\arraybackslash Binary & \centering\arraybackslash 0.32 & \centering\arraybackslash 0.34 & 1 yes $\rightarrow$ 1, 2 no $\rightarrow$ 0. Set 7 and 9 to missing.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Recurrent falls & \centering\arraybackslash FALL12MN & \centering\arraybackslash 226 / 221 & \centering\arraybackslash Binary & \centering\arraybackslash 0.00 & \centering\arraybackslash 0.00 & 1–76 falls, 88 $\rightarrow$ 0. At least two $\rightarrow$ 1. Exclude 77, 99 and blanks.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Weight & \centering\arraybackslash \_LLCPWT & \centering\arraybackslash 1751 / 1749 & \centering\arraybackslash Continuous & \centering\arraybackslash 0.00 & \centering\arraybackslash 0.00 & Positive final respondent weight. Never imputed.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{3.0bp}{3.0bp}
+Race and ethnicity & \centering\arraybackslash \_IMPRACE & \centering\arraybackslash 1471 / 1471 & \centering\arraybackslash Categorical & \centering\arraybackslash 0.00 & \centering\arraybackslash 0.00 & 1–6, CDC imputation retained. Audit only.\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}
+A blank or skipped predictor is missing. Codes 7 and 77 indicate uncertainty and 9 and 99 indicate refusal only where listed. Age, the two unhealthy-day counts, the fall count and the audit field occupy two bytes each, BMI four and the weight ten. Other fields occupy one byte each. Before eligibility screening, 35.15\% of 2020 records and 33.19\% of 2023 records lacked a valid fall count, including skips. We never imputed that outcome. \hyperref[Table13]{Table~\ref*{Table13}} gives the final replacement values for the first 17 rows of \hyperref[Table6]{Table~\ref*{Table6}}.\par

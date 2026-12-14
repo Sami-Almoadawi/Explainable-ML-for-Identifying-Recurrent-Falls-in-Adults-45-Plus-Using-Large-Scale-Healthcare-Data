@@ -1,0 +1,30 @@
+\sheet{17.92}
+Our second question concerns a feature that can be important in one fitted tree ensemble yet replaceable after refitting. We compare contributions to individual scores, permutation losses, grouped removal and single-feature additions. We also ask whether errors concentrate among people without obvious mobility limitations (\hyperref[Section12]{Section~\ref*{Section12}}).\par
+Earlier BRFSS analyses already examined repeat falls in relation to arthritis and any fall in relation to vision impairment [\hyperref[Ref11]{\ref*{Ref11}}, \hyperref[Ref12]{\ref*{Ref12}}]. The remaining question is whether the same decision rule identifies respondents equally well across functional groups. We report both errors within each group and the effect of changing the training distribution. A systematic review of recurrent falls supports examining several domains together [\hyperref[Ref13]{\ref*{Ref13}}].\par
+\subheading{Section2_3}{2.3}{2.3\hspace{9bp}Boundaries of the contribution}
+Longitudinal studies observe falls after baseline and can address future outcomes [\hyperref[Ref14]{\ref*{Ref14}}]. Our repeated cross-sections cannot. The study contribution is a reproducible comparison of classification, calibration and subgroup behavior within these specific survey releases. We make no first-discovery claim. We used reporting and bias-assessment guidance [\hyperref[Ref15]{\ref*{Ref15}}, \hyperref[Ref16]{\ref*{Ref16}}] to separate development choices, temporal evaluation and exploratory comparisons.\par
+\subheading{Section2_4}{2.4}{2.4\hspace{9bp}Comparing studies with different outcomes}
+\hyperref[Table1]{Table~\ref*{Table1}} distinguishes past-year counts from high-risk categories and prospectively recorded falls. The balance data descriptor documents the repeated measurements available for each participant [\hyperref[Ref17]{\ref*{Ref17}}]. In contrast, the European development and validation cohorts followed participants for incident events [\hyperref[Ref18]{\ref*{Ref18}}, \hyperref[Ref19]{\ref*{Ref19}}]. Zhou and colleagues classified a high-risk category [\hyperref[Ref20]{\ref*{Ref20}}]. Khani and colleagues compared prediction windows in matched health records [\hyperref[Ref21]{\ref*{Ref21}}].\par
+\exhibit{table}{Table1}{Selected studies and the question each estimate answers. The last row reports this analysis.}
+\par\begingroup\color{ink}\fontsize{9.5bp}{11.4bp}\selectfont
+\setlength{\tabcolsep}{2.4bp}\setlength{\usable}{\dimexpr\linewidth-8\tabcolsep\relax}
+\renewcommand{\arraystretch}{1.0}\arrayrulecolor{headrulegreen}
+\noindent\begin{tabular}{P{0.189995\usable}P{0.239999\usable}P{0.279983\usable}P{0.290003\usable}}\toprule
+\rowcolor{headerfill}\textbf{\color{headerink}Study} & \textbf{\color{headerink}Analytic sample} & \textbf{\color{headerink}Method and outcome} & \textbf{\color{headerink}Main finding}\\
+\arrayrulecolor{headrulegreen}\specialrule{.45bp}{1bp}{1bp}
+Kakara et al. [\hyperref[Ref5]{\ref*{Ref5}}] & 127,724 adults aged 65+ in 2020 BRFSS & Age-adjusted prevalence of any fall & 27.6\% reported a fall in the prior year.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+\rowcolor{stripe}Reyes-Ortiz et al. [\hyperref[Ref7]{\ref*{Ref7}}] & 38,437 adults, 2023 BRFSS & Regression of any fall on childhood adversity & 22.3\% reported a fall at ages 45–64 and 27.7\% at 65+.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+Pennone et al. [\hyperref[Ref9]{\ref*{Ref9}}] & 163 balance participants & Six classifiers using quiet standing measures & Age groups separated more clearly than fall history.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+\rowcolor{stripe}van de Loo et al. [\hyperref[Ref18]{\ref*{Ref18}}], development & 5,722 participants in three cohorts & Logistic models for any and recurrent falls & Average C-statistic of 0.70 for recurrence.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+van de Loo et al. [\hyperref[Ref19]{\ref*{Ref19}}], validation & 1,125 outpatients included & One-year follow-up for recurrent falls & C-statistic of 0.69 with a 95\% interval of 0.65–0.72.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+\rowcolor{stripe}Zhou et al. [\hyperref[Ref20]{\ref*{Ref20}}] & 459 community participants & Three models for a high-risk label rather than observed falls & Logistic regression led with test AUROC of 0.856.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+Khani et al. [\hyperref[Ref21]{\ref*{Ref21}}] & 99,078 cases and 99,078 controls & Seven prediction windows in health records & XGBoost led across the studied windows.\\
+\arrayrulecolor{rowline}\specialrule{.25bp}{4.0bp}{4.0bp}
+\rowcolor{stripe}Present study & 260,037 development and 288,978 evaluation records & Six classifiers for two or more recalled falls & Temporal AUROC of 0.7855 for the selected model.\\
+\arrayrulecolor{headrulegreen}\bottomrule\end{tabular}\par\endgroup\addvspace{9bp}

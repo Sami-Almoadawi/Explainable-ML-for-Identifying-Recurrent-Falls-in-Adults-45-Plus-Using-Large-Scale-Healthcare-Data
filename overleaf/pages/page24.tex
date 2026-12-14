@@ -1,0 +1,9 @@
+\sheet{17.35}
+\heading{SectionSupplement}{Supplement:}{Supplement: Exploratory Analyses}
+\heading{SectionS1}{S1}{S1\hspace{9bp}Supplementary analysis of classifier performance}
+\subheading{SectionS1_1}{S1.1}{S1.1\hspace{9bp}Ranking and precision across thresholds}
+\hyperref[Figure15]{Figure~\ref*{Figure15}} extends \hyperref[Table8]{Table~\ref*{Table8}} across the full range of decision thresholds. We used the same 288,978 responses from 2023 and the original survey-weighted fits. XGBoost ranked first in this comparison, but its AUROC exceeded that of LightGBM by only 0.00046. At high recall, all six models lost precision.\par
+\studyfigure{\resizebox{\linewidth}{205.63bp}{\includegraphics[width=\linewidth]{figures/ranking.pdf}}}{Figure15}{Survey-weighted ROC and precision–recall curves. The dotted lines show chance ranking and the weighted prevalence of 12.9\%. Green identifies survey-weighted XGBoost.}
+\subheading{SectionS1_2}{S1.2}{S1.2\hspace{9bp}Uncertainty and agreement with observed rates}
+\hyperref[Figure16]{Figure~\ref*{Figure16}} adds the class-weighted, calibrated model from \hyperref[Section6]{Section~\ref*{Section6}}. Its AUROC was 0.7855 (95\% interval 0.7793 to 0.7916). The intervals describe sampling uncertainty conditional on the fitted models. Comparing two models requires a paired analysis as in \hyperref[Section7]{Section~\ref*{Section7}}.\par
+\studyfigure{\resizebox{\linewidth}{206.35bp}{\includegraphics[width=\linewidth]{figures/uncertainty.pdf}}}{Figure16}{Pointwise 95\% intervals and calibration by tenths of the score range. The labels identify the line colors. The dashed line represents the selected model and the dotted diagonal shows perfect calibration.}
