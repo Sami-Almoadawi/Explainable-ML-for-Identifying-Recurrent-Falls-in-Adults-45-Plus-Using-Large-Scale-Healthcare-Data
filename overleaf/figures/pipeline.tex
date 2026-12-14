@@ -1,0 +1,48 @@
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[x=1bp,y=-1bp]
+\fill[fill={rgb,255:red,255;green,255;blue,255}] (0,0) rectangle (1000,623);
+\fill[fill={rgb,255:red,232;green,244;blue,239}] (10,5) rectangle (990,87);
+\fill[fill={rgb,255:red,0;green,108;blue,89}] (10,5) rectangle (75,87);
+\node[inner sep=0pt,anchor=base] at (43,54.0){\color[HTML]{FFFFFF}\fontsize{25bp}{27bp}\selectfont \bfseries 1};
+\node[inner sep=0pt,anchor=base west] at (92,35){\color[HTML]{006C59}\fontsize{25bp}{27bp}\selectfont \bfseries Read fixed-width survey fields};
+\node[inner sep=0pt,anchor=base west] at (92,65){\color[HTML]{102E48}\fontsize{21bp}{23bp}\selectfont 835,281 records across 2020 and 2023. Decode fall counts and retain adults aged 45 or older.};
+{\color[HTML]{006C59}\draw[line width=3bp] (500,88) -- (500,105);}
+{\color[HTML]{006C59}\draw[line width=3bp] (494,99) -- (500,106);}
+{\color[HTML]{006C59}\draw[line width=3bp] (506,99) -- (500,106);}
+\fill[fill={rgb,255:red,232;green,244;blue,239}] (10,109) rectangle (990,191);
+\fill[fill={rgb,255:red,0;green,108;blue,89}] (10,109) rectangle (75,191);
+\node[inner sep=0pt,anchor=base] at (43,158.0){\color[HTML]{FFFFFF}\fontsize{25bp}{27bp}\selectfont \bfseries 2};
+\node[inner sep=0pt,anchor=base west] at (92,139){\color[HTML]{006C59}\fontsize{25bp}{27bp}\selectfont \bfseries Prepare inputs inside each training fold};
+\node[inner sep=0pt,anchor=base west] at (92,169){\color[HTML]{102E48}\fontsize{21bp}{23bp}\selectfont 17 core inputs. Exploratory models add 7 measured and 9 derived inputs. Fit imputation and scaling.};
+{\color[HTML]{006C59}\draw[line width=3bp] (500,192) -- (500,209);}
+{\color[HTML]{006C59}\draw[line width=3bp] (494,203) -- (500,210);}
+{\color[HTML]{006C59}\draw[line width=3bp] (506,203) -- (500,210);}
+\fill[fill={rgb,255:red,232;green,244;blue,239}] (10,213) rectangle (990,295);
+\fill[fill={rgb,255:red,0;green,108;blue,89}] (10,213) rectangle (75,295);
+\node[inner sep=0pt,anchor=base] at (43,262.0){\color[HTML]{FFFFFF}\fontsize{25bp}{27bp}\selectfont \bfseries 3};
+\node[inner sep=0pt,anchor=base west] at (92,243){\color[HTML]{006C59}\fontsize{25bp}{27bp}\selectfont \bfseries Compare six algorithms under six training strategies};
+\node[inner sep=0pt,anchor=base west] at (92,273){\color[HTML]{102E48}\fontsize{21bp}{23bp}\selectfont Five stratified folds in 2020 yield 180 fits. Refit each of the 36 configurations on all 260,037 records.};
+{\color[HTML]{006C59}\draw[line width=3bp] (500,296) -- (500,313);}
+{\color[HTML]{006C59}\draw[line width=3bp] (494,307) -- (500,314);}
+{\color[HTML]{006C59}\draw[line width=3bp] (506,307) -- (500,314);}
+\fill[fill={rgb,255:red,232;green,244;blue,239}] (10,317) rectangle (990,399);
+\fill[fill={rgb,255:red,0;green,108;blue,89}] (10,317) rectangle (75,399);
+\node[inner sep=0pt,anchor=base] at (43,366.0){\color[HTML]{FFFFFF}\fontsize{25bp}{27bp}\selectfont \bfseries 4};
+\node[inner sep=0pt,anchor=base west] at (92,347){\color[HTML]{006C59}\fontsize{25bp}{27bp}\selectfont \bfseries Choose the probability mapping and freeze the decision rule};
+\node[inner sep=0pt,anchor=base west] at (92,377){\color[HTML]{102E48}\fontsize{21bp}{23bp}\selectfont Compare 108 candidates by Brier loss. Linux selected Platt scaling and an F1 cutoff of 0.199205.};
+{\color[HTML]{006C59}\draw[line width=3bp] (500,400) -- (500,417);}
+{\color[HTML]{006C59}\draw[line width=3bp] (494,411) -- (500,418);}
+{\color[HTML]{006C59}\draw[line width=3bp] (506,411) -- (500,418);}
+\fill[fill={rgb,255:red,234;green,242;blue,250}] (10,421) rectangle (990,503);
+\fill[fill={rgb,255:red,34;green,94;blue,151}] (10,421) rectangle (75,503);
+\node[inner sep=0pt,anchor=base] at (43,470.0){\color[HTML]{FFFFFF}\fontsize{25bp}{27bp}\selectfont \bfseries 5};
+\node[inner sep=0pt,anchor=base west] at (92,451){\color[HTML]{225E97}\fontsize{25bp}{27bp}\selectfont \bfseries Evaluate 288,978 responses from 2023};
+\node[inner sep=0pt,anchor=base west] at (92,481){\color[HTML]{102E48}\fontsize{21bp}{23bp}\selectfont Audit subgroup errors, SHAP interactions, selective decisions, conformal sets and decision curves.};
+{\color[HTML]{006C59}\draw[line width=3bp] (500,504) -- (500,521);}
+{\color[HTML]{006C59}\draw[line width=3bp] (494,515) -- (500,522);}
+{\color[HTML]{006C59}\draw[line width=3bp] (506,515) -- (500,522);}
+\fill[fill={rgb,255:red,234;green,242;blue,250}] (10,525) rectangle (990,607);
+\fill[fill={rgb,255:red,34;green,94;blue,151}] (10,525) rectangle (75,607);
+\node[inner sep=0pt,anchor=base] at (43,574.0){\color[HTML]{FFFFFF}\fontsize{25bp}{27bp}\selectfont \bfseries 6};
+\node[inner sep=0pt,anchor=base west] at (92,555){\color[HTML]{225E97}\fontsize{25bp}{27bp}\selectfont \bfseries Check reproducibility and scope};
+\node[inner sep=0pt,anchor=base west] at (92,585){\color[HTML]{102E48}\fontsize{21bp}{23bp}\selectfont Linux and Windows used Python 3.12 and Node.js. HBEDB supports a separate reduced-input check.};
+\end{tikzpicture}}
