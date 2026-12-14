@@ -1,0 +1,8 @@
+{
+  "checks": "PASS",
+  "original": "FAILED at analyze",
+  "tolerance": "abs(delta) < 1e-7",
+  "stage": "verify",
+  "one_reproduces_original": true,
+  "three_reproduces_calibration": true
+}

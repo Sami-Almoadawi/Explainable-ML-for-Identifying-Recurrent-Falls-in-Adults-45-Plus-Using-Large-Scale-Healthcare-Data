@@ -1,0 +1,8 @@
+Stage,Operation,Verification
+Input,Read the two CDC archives,Check digests and field offsets
+Cohort,Decode age and past falls,Reconcile exclusions and events
+Training fold,"Impute, scale and balance",Keep held‑out rows unchanged
+Development,Collect out‑of‑fold scores,One score per eligible record
+Calibration,Compare three score mappings,Freeze Brier choice and cutoff
+Evaluation,Apply the 2020 refits to 2023,Use common weights and rows
+Interpretation,Inspect contributions and errors,Compare subgroup denominators

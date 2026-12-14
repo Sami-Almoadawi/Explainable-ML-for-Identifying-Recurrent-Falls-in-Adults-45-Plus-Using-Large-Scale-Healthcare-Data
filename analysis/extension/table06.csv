@@ -1,0 +1,21 @@
+Field,Code in both waves,Start 2020 / 2023,Type,2020 %,2023 %,Valid values and recoding
+Age,_AGE80,1983 / 2068,Continuous,0.00,0.00,45–80 retained. Ages ≥80 share code 80.
+Female,SEXVAR,91 / 88,Binary,0.00,0.00,"1 male → 0, 2 female → 1."
+BMI,_BMI5,1997 / 2082,Continuous,7.11,6.25,Divide by 100. Observed 12.02–94.66 and 12.02–99.82.
+General health,GENHLTH,101 / 101,Ordinal,0.24,0.30,1 excellent through 5 poor. Set 7 and 9 to missing.
+Physical days,PHYSHLTH,102 / 102,Continuous,2.23,2.60,"1–30 days, 88 → 0. Exclude 77 and 99 from the median."
+Mental days,MENTHLTH,104 / 104,Continuous,1.84,1.80,"1–30 days, 88 → 0. Exclude 77 and 99 from the median."
+Inactivity,EXERANY2,112 / 113,Binary,0.17,0.28,"1 active → 0, 2 inactive → 1. Set 7 and 9 to missing."
+Stroke,CVDSTRK3,117 / 140,Binary,0.30,0.36,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Depression,ADDEPEV3,124 / 146,Binary,0.43,0.48,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Arthritis,HAVARTH4,123 / 148,Binary,0.57,0.58,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Diabetes,DIABETE4,126 / 149,Binary,0.17,0.18,"1 → 1. Gestational (2), no (3) and borderline (4) → 0. Exclude 7 and 9 from the median."
+Hearing,DEAF,196 / 215,Binary,0.39,0.41,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Vision,BLIND,197 / 216,Binary,0.33,0.37,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Cognition,DECIDE,198 / 217,Binary,0.57,0.62,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Walking,DIFFWALK,199 / 218,Binary,0.40,0.43,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Dressing,DIFFDRES,200 / 219,Binary,0.14,0.15,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Errands,DIFFALON,201 / 220,Binary,0.32,0.34,"1 yes → 1, 2 no → 0. Set 7 and 9 to missing."
+Recurrent falls,FALL12MN,226 / 221,Binary,0.00,0.00,"1–76 falls, 88 → 0. At least two → 1. Exclude 77, 99 and blanks."
+Weight,_LLCPWT,1751 / 1749,Continuous,0.00,0.00,Positive final respondent weight. Never imputed.
+Race and ethnicity,_IMPRACE,1471 / 1471,Categorical,0.00,0.00,"1–6, CDC imputation retained. Audit only."

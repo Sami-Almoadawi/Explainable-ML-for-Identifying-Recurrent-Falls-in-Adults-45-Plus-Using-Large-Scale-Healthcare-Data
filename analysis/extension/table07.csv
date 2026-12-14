@@ -1,0 +1,4 @@
+Run,OS and CPU,Logical CPUs,RAM,Python,Node.js
+Benchmark,Linux x86_64,2,"8,344,281,088",3.12.15,20.20.2
+Study analyses,Linux x86_64,9,"10,451,402,752",3.12.16,24.24.0
+Replication,Windows AMD64,16,"16,808,742,912",3.12.10,26.15.0

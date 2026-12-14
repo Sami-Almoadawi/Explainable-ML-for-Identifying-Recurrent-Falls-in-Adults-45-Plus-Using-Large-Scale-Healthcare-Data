@@ -1,0 +1,4 @@
+Error group,Count,Median,At least 50%,At least 80%,Share of errors
+False alerts,"36,890",0.2918,"3,692",1,65.94%
+Missed cases,"19,053",0.9037,"19,053","19,053",34.06%
+All errors,"55,943",0.3927,"22,745","19,054",100.00%

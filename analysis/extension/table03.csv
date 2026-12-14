@@ -1,0 +1,13 @@
+Measure,BRFSS 2020,BRFSS 2023,US total,"Brazil, HBEDB"
+Raw format,Fixed ASCII,Fixed ASCII,Two layouts,XLSX
+Size in bytes,"819,592,362","915,611,499","1,735,203,861","438,648"
+Decimal MB,819.592,915.611,"1,735.204",0.439
+Rows × fields,"401,958 × 279","433,323 × 345","835,281 × 279 or 345","1,930 × 64"
+Eligible,"260,037","288,978","549,015",80 of 163 people
+Recurrent,"36,102","40,709","76,811",4
+Nonrecurrent,"223,935","248,269","472,204",76
+Target,FALL12MN,FALL12MN,FALL12MN,Falls12m
+Weight,_LLCPWT,_LLCPWT,_LLCPWT,None
+Audit only,_IMPRACE,_IMPRACE,_IMPRACE,None
+Core,"260,037 × 17 (33.73 MiB)","288,978 × 17 (37.48 MiB)","549,015 × 17 (71.21 MiB)","80 × 2 (1,280 B)"
+Expanded,"260,037 × 33 (65.47 MiB)","288,978 × 33 (72.76 MiB)","549,015 × 33 (138.23 MiB)","80 × 3 (1,920 B)"

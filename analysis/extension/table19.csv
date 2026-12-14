@@ -1,0 +1,8 @@
+Classifier,Gain at 10%,Gain at 20%,Lift at 20%,Precision,Cases outside
+Logistic regression,35.9%,55.9%,2.79,36.0%,44.1%
+Decision tree,34.3%,53.7%,2.69,34.6%,46.3%
+Random forest,36.0%,55.6%,2.78,35.9%,44.4%
+Naive Bayes,34.4%,54.2%,2.71,34.9%,45.8%
+XGBoost,36.7%,56.2%,2.81,36.2%,43.8%
+LightGBM,36.5%,56.0%,2.80,36.1%,44.0%
+Selected XGBoost,36.9%,56.4%,2.82,36.4%,43.6%

@@ -1,0 +1,9 @@
+Study,Analytic sample,Method and outcome,Main finding
+Kakara et al. [5],"127,724 adults aged 65+ in 2020 BRFSS",Age-adjusted prevalence of any fall,27.6% reported a fall in the prior year.
+Reyes-Ortiz et al. [7],"38,437 adults, 2023 BRFSS",Regression of any fall on childhood adversity,22.3% reported a fall at ages 45–64 and 27.7% at 65+.
+Pennone et al. [9],163 balance participants,Six classifiers using quiet standing measures,Age groups separated more clearly than fall history.
+"van de Loo et al. [18], development","5,722 participants in three cohorts",Logistic models for any and recurrent falls,Average C-statistic of 0.70 for recurrence.
+"van de Loo et al. [19], validation","1,125 outpatients included",One-year follow-up for recurrent falls,C-statistic of 0.69 with a 95% interval of 0.65–0.72.
+Zhou et al. [20],459 community participants,Three models for a high-risk label rather than observed falls,Logistic regression led with test AUROC of 0.856.
+Khani et al. [21],"99,078 cases and 99,078 controls",Seven prediction windows in health records,XGBoost led across the studied windows.
+Present study,"260,037 development and 288,978 evaluation records",Six classifiers for two or more recalled falls,Temporal AUROC of 0.7855 for the selected model.

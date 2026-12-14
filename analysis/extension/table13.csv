@@ -1,0 +1,23 @@
+Position or stage,Input or operation,Replacement or setting
+1,Age (_AGE80),65
+2,Female (SEXVAR),1
+3,BMI (_BMI5),27.44
+4,General health (GENHLTH),2
+5,Physical days (PHYSHLTH),0
+6,Mental days (MENTHLTH),0
+7,Inactivity (EXERANY2),0
+8,Stroke (CVDSTRK3),0
+9,Depression (ADDEPEV3),0
+10,Arthritis (HAVARTH4),0
+11,Diabetes (DIABETE4),0
+12,Hearing (DEAF),0
+13,Vision (BLIND),0
+14,Cognition (DECIDE),0
+15,Walking (DIFFWALK),0
+16,Dressing (DIFFDRES),0
+17,Errands (DIFFALON),0
+Training,Class-weighted XGBoost,Each record in class y receives n divided by twice the size of class y.
+Boosting,"Histogram splits, logistic objective","160 rounds, depth 4, minimum child weight 20, learning rate 0.05, row and column fractions 0.90, three jobs."
+Randomization,Stratified five-fold split,"Shuffle seed 42. Fit seed 42 plus fold number, with 0 for the final fit."
+Calibration,Platt intercept and slope,−1.9835797784849603 and 1.054323554442104
+Decision,Flag at or above cutoff,0.19920493615331025 (0.199205 rounded)

@@ -1,0 +1,4 @@
+{
+  "cross_platform": "FAIL ['calibration.csv', 'intervals.csv', 'metrics.csv', 'sensitivity.csv', 'shap.csv', 'thresholds.csv']",
+  "within_windows": "PASS"
+}

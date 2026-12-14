@@ -1,0 +1,12 @@
+{
+  "within_windows": "PASS",
+  "linux_match": "Not assessed by this script",
+  "stage": "verify",
+  "selection": {
+    "tag": "raw_XGB",
+    "calibration": "platt",
+    "policy": "f1_opt",
+    "threshold": 0.20298669860139631,
+    "sha256": "431e61f0be3c97de98afc7eb1ebd4c9d5def84eb91aec742dfb715c3f67475af"
+  }
+}

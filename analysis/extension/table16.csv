@@ -1,0 +1,4 @@
+Score,Cutoff,Flags,True positives,False positives,Flagged,Recall,Specificity,Precision,Brier
+Original,0.200000,"279,731","40,509","239,222",96.32%,99.51%,4.15%,13.32%,0.2016
+Platt fixed,0.200000,"58,304","21,607","36,697",20.10%,56.57%,85.30%,36.28%,0.0933
+Platt F1,0.199205,"58,546","21,656","36,890",20.17%,56.71%,85.23%,36.23%,0.0933

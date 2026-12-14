@@ -1,0 +1,5 @@
+Analysis,Information used,Interpretation
+Benchmark,Five 2020 folds and full refits,Reference comparison in the later wave
+Calibration and cutoff,2020 scores determine the rule within the pipeline,"Development-locked rule, conditional performance intervals"
+Input changes and subgroup audits,Questions informed by 2023 results,"Exploratory, with adjustment within each stated family"
+Supplement and five-input removal,Designed after examining the later wave,Sensitivity analyses requiring new confirmation

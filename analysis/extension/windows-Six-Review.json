@@ -1,0 +1,20 @@
+{
+  "checks": "PASS",
+  "stage": "check_six.py",
+  "secondary": "Class-weighted XGB for learning and prediction sets only",
+  "selected": {
+    "tag": "raw_XGB",
+    "calibration": "platt",
+    "policy": "f1_opt",
+    "threshold": 0.20298669860139631,
+    "sha256": "431e61f0be3c97de98afc7eb1ebd4c9d5def84eb91aec742dfb715c3f67475af"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}
